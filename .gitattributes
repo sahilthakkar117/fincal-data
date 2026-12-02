@@ -1,0 +1,3 @@
+# Verify the exact downloaded bytes on Windows as well as Linux.
+*.json -text
+*.ics -text
