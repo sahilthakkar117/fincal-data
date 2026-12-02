@@ -1,0 +1,944 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//FinCal//FinCal U.S. Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FinCal CME Futures & Holidays
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2026-12-03@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261203T153000Z
+DTEND:20261203T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-04@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261204T180000Z
+DTEND:20261204T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2026-12-04@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261204T203000Z
+DTEND:20261204T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2026-12-10@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261210T153000Z
+DTEND:20261210T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-11@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261211T180000Z
+DTEND:20261211T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2026-12-11@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261211T203000Z
+DTEND:20261211T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_equity_roll:ES:2026-12-14@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261214T143000Z
+DTEND:20261214T153000Z
+SUMMARY:CME equity futures roll (Z6 to H7)
+DESCRIPTION:Lead volume and institutional open interest roll from Dec 2026 
+ equity contracts (ESZ6\, NQZ6) into the next quarter on the Monday before 
+ expiration.\nTiming: 9:30 AM New York (Customary Roll Open)\nSource: CME G
+ roup\nOfficial link: https://www.cmegroup.com/trading/equity-index/rolldat
+ es.html
+URL:https://www.cmegroup.com/trading/equity-index/rolldates.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:LO:2026-12-16@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261216T193000Z
+DTEND:20261216T203000Z
+SUMMARY:CME WTI Crude (Jan 2027) options expiry (LO)
+DESCRIPTION:Monthly WTI Crude Oil American-style options (LOF7) expire at 2
+ :30 PM ET three business days before underlying CLF7 futures close.\nTimin
+ g: 2:30 PM New York (NYMEX Options Close)\nSource: NYMEX (CME)\nOfficial l
+ ink: https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.c
+ alendar.options.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.options.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2026-12-17@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261217T153000Z
+DTEND:20261217T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261218T180000Z
+DTEND:20261218T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2026-12-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261218T203000Z
+DTEND:20261218T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_equity_futures_expiry:NQ:2026-12-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261218T143000Z
+DTEND:20261218T153000Z
+SUMMARY:CME E-mini Nasdaq-100 (Dec 2026) expiry (NQ)
+DESCRIPTION:Quarterly CME E-mini Nasdaq-100 futures (NQZ6) stop trading at 
+ 9:30 AM ET on Quad Witching Friday and cash-settle to the Nasdaq-100 SOQ p
+ rint.\nTiming: 9:30 AM New York (SOQ Opening Settlement)\nSource: CME Grou
+ p\nOfficial link: https://www.cmegroup.com/markets/equities/nasdaq/e-mini-
+ nasdaq-100.calendar.html
+URL:https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.cale
+ ndar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_equity_futures_expiry:ES:2026-12-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261218T143000Z
+DTEND:20261218T153000Z
+SUMMARY:CME E-mini S&P 500 (Dec 2026) expiry (ES)
+DESCRIPTION:Quarterly CME E-mini S&P 500 futures (ESZ6) stop trading at 9:3
+ 0 AM ET on Quad Witching Friday and cash-settle to the opening S&P 500 SOQ
+  print.\nTiming: 9:30 AM New York (SOQ Opening Settlement)\nSource: CME Gr
+ oup\nOfficial link: https://www.cmegroup.com/markets/equities/sp/e-mini-sa
+ ndp500.calendar.html
+URL:https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500.calendar.h
+ tml
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_treasury_futures_expiry:ZN:2026-12-21@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261221T180100Z
+DTEND:20261221T190100Z
+SUMMARY:CME 10-Year Treasury (Dec 2026) expiry (ZN)
+DESCRIPTION:Quarterly CME/CBOT 10-Year Treasury Note futures (ZNZ6) cease t
+ rading at 1:01 PM ET seven business days before month-end.\nTiming: 1:01 P
+ M New York (12:01 PM CT)\nSource: CBOT (CME)\nOfficial link: https://www.c
+ megroup.com/markets/interest-rates/us-treasury/10-year-us-treasury-note.ca
+ lendar.html
+URL:https://www.cmegroup.com/markets/interest-rates/us-treasury/10-year-us-
+ treasury-note.calendar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:CL:2026-12-21@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261221T193000Z
+DTEND:20261221T203000Z
+SUMMARY:CME WTI Crude Oil (Jan 2027) expiry (CL)
+DESCRIPTION:Monthly CME/NYMEX WTI Crude Oil futures (CLF7) settle and stop 
+ trading at 2:30 PM ET ahead of physical delivery in Cushing\, Oklahoma.\nT
+ iming: 2:30 PM New York (2:28–2:30 PM ET Settlement)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/crude-oil/light-
+ sweet-crude.calendar.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-24@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261224T180000Z
+DTEND:20261224T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (holiday-early rig count)\nSource: Baker Hughes\nOfficia
+ l link: https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_holiday_schedule:CME:2026-12-24@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261224T181500Z
+DTEND:20261224T191500Z
+SUMMARY:CME Globex early close (Christmas Eve)
+DESCRIPTION:Equities & Treasuries close early at 1:15 PM ET and NYMEX/COMEX
+  energy & metals close at 1:45 PM ET for Christmas Eve.\nTiming: 1:15 PM E
+ T Eq/Rates · 1:45 PM ET Energy/Metals\nSource: CME Group\nOfficial link: 
+ https://www.cmegroup.com/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2026-12-24@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261224T153000Z
+DTEND:20261224T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_holiday_schedule:CME:2026-12-25@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:CME Globex closed all day (Christmas Day)
+DESCRIPTION:CME Globex equities\, Treasuries\, energy\, and metals stay clo
+ sed all day for Christmas Day.\nTiming: Globex closed all day (Christmas D
+ ay)\nSource: CME Group\nOfficial link: https://www.cmegroup.com/trading-ho
+ urs.html
+URL:https://www.cmegroup.com/trading-hours.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2026-12-28@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261228T203000Z
+DTEND:20261228T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (holiday-week CFTC release)\nSource: U.S.
+  CFTC\nOfficial link: https://www.cftc.gov/MarketReports/CommitmentsofTrad
+ ers/index.htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_metals_futures_expiry:GC:2026-12-29@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261229T183000Z
+DTEND:20261229T193000Z
+SUMMARY:CME COMEX Gold (Dec 2026) expiry (GC)
+DESCRIPTION:Active-month CME/COMEX Gold futures (GCZ6) stop trading at 1:30
+  PM ET on the third-to-last business day of the delivery month.\nTiming: 1
+ :30 PM New York (COMEX Settlement)\nSource: COMEX (CME)\nOfficial link: ht
+ tps://www.cmegroup.com/markets/metals/precious/gold.calendar.html
+URL:https://www.cmegroup.com/markets/metals/precious/gold.calendar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:NG:2026-12-29@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261229T193000Z
+DTEND:20261229T203000Z
+SUMMARY:CME Natural Gas (Jan 2027) expiry (NG)
+DESCRIPTION:Monthly CME/NYMEX Henry Hub Natural Gas futures (NGF7) expire a
+ t 2:30 PM ET on the third-to-last business day before the delivery month.\
+ nTiming: 2:30 PM New York (2:00–2:30 PM VWAP Settle)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/natural-gas/natu
+ ral-gas.calendar.html
+URL:https://www.cmegroup.com/markets/energy/natural-gas/natural-gas.calenda
+ r.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-31@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (holiday-early rig count)\nSource: Baker Hughes\nOfficia
+ l link: https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2026-12-31@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20261231T153000Z
+DTEND:20261231T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_holiday_schedule:CME:2027-01-01@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CME Globex closed all day (New Year's Day)
+DESCRIPTION:CME Globex equities\, Treasuries\, energy\, and metals stay clo
+ sed all day for New Year's Day.\nTiming: Globex closed all day (New Year's
+  Day)\nSource: CME Group\nOfficial link: https://www.cmegroup.com/trading-
+ hours.html
+URL:https://www.cmegroup.com/trading-hours.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-01-04@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270104T203000Z
+DTEND:20270104T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (holiday-week CFTC release)\nSource: U.S.
+  CFTC\nOfficial link: https://www.cftc.gov/MarketReports/CommitmentsofTrad
+ ers/index.htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-01-07@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270107T153000Z
+DTEND:20270107T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-01-08@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270108T180000Z
+DTEND:20270108T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-01-08@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270108T203000Z
+DTEND:20270108T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:LO:2027-01-14@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270114T193000Z
+DTEND:20270114T203000Z
+SUMMARY:CME WTI Crude (Feb 2027) options expiry (LO)
+DESCRIPTION:Monthly WTI Crude Oil American-style options (LOG7) expire at 2
+ :30 PM ET three business days before underlying CLG7 futures close.\nTimin
+ g: 2:30 PM New York (NYMEX Options Close)\nSource: NYMEX (CME)\nOfficial l
+ ink: https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.c
+ alendar.options.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.options.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-01-14@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270114T153000Z
+DTEND:20270114T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-01-15@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270115T180000Z
+DTEND:20270115T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-01-15@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270115T203000Z
+DTEND:20270115T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_holiday_schedule:CME:2027-01-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270118T180000Z
+DTEND:20270118T190000Z
+SUMMARY:CME Globex holiday early halt (Martin Luther King Jr. Day)
+DESCRIPTION:Globex trades shortened hours for Martin Luther King Jr. Day (1
+ :00 PM ET Eq/Rates · 2:30 PM ET Energy/Metals). Reopens 6:00 PM ET for th
+ e next trade date.\nTiming: 1:00 PM ET Eq/Rates · 2:30 PM ET Energy/Metal
+ s\nSource: CME Group\nOfficial link: https://www.cmegroup.com/trading-hour
+ s.html
+URL:https://www.cmegroup.com/trading-hours.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:CL:2027-01-20@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270120T193000Z
+DTEND:20270120T203000Z
+SUMMARY:CME WTI Crude Oil (Feb 2027) expiry (CL)
+DESCRIPTION:Monthly CME/NYMEX WTI Crude Oil futures (CLG7) settle and stop 
+ trading at 2:30 PM ET ahead of physical delivery in Cushing\, Oklahoma.\nT
+ iming: 2:30 PM New York (2:28–2:30 PM ET Settlement)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/crude-oil/light-
+ sweet-crude.calendar.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-01-21@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270121T153000Z
+DTEND:20270121T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-01-22@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270122T180000Z
+DTEND:20270122T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-01-22@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270122T203000Z
+DTEND:20270122T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:NG:2027-01-27@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270127T193000Z
+DTEND:20270127T203000Z
+SUMMARY:CME Natural Gas (Feb 2027) expiry (NG)
+DESCRIPTION:Monthly CME/NYMEX Henry Hub Natural Gas futures (NGG7) expire a
+ t 2:30 PM ET on the third-to-last business day before the delivery month.\
+ nTiming: 2:30 PM New York (2:00–2:30 PM VWAP Settle)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/natural-gas/natu
+ ral-gas.calendar.html
+URL:https://www.cmegroup.com/markets/energy/natural-gas/natural-gas.calenda
+ r.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-01-28@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270128T153000Z
+DTEND:20270128T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-01-29@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270129T180000Z
+DTEND:20270129T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-01-29@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270129T203000Z
+DTEND:20270129T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_first_notice:GC:2027-01-29@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270129T140000Z
+DTEND:20270129T150000Z
+SUMMARY:COMEX Gold (Feb 2027) first notice day (GC)
+DESCRIPTION:First day COMEX clearing may match delivery notices against ope
+ n GCG7 longs\; close or roll gold futures before prior close to avoid vaul
+ t warrant assignment.\nTiming: 9:00 AM New York (Delivery Notice Risk)\nSo
+ urce: COMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/metals/
+ precious/gold.calendar.html
+URL:https://www.cmegroup.com/markets/metals/precious/gold.calendar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-02-04@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270204T153000Z
+DTEND:20270204T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-02-05@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270205T180000Z
+DTEND:20270205T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-02-05@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270205T203000Z
+DTEND:20270205T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-02-11@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270211T153000Z
+DTEND:20270211T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-02-12@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270212T180000Z
+DTEND:20270212T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-02-12@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270212T203000Z
+DTEND:20270212T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_holiday_schedule:CME:2027-02-15@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270215T180000Z
+DTEND:20270215T190000Z
+SUMMARY:CME Globex holiday early halt (Presidents' Day)
+DESCRIPTION:Globex trades shortened hours for Presidents' Day (1:00 PM ET E
+ q/Rates · 2:30 PM ET Energy/Metals). Reopens 6:00 PM ET for the next trad
+ e date.\nTiming: 1:00 PM ET Eq/Rates · 2:30 PM ET Energy/Metals\nSource: 
+ CME Group\nOfficial link: https://www.cmegroup.com/trading-hours.html
+URL:https://www.cmegroup.com/trading-hours.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:LO:2027-02-17@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270217T193000Z
+DTEND:20270217T203000Z
+SUMMARY:CME WTI Crude (Mar 2027) options expiry (LO)
+DESCRIPTION:Monthly WTI Crude Oil American-style options (LOH7) expire at 2
+ :30 PM ET three business days before underlying CLH7 futures close.\nTimin
+ g: 2:30 PM New York (NYMEX Options Close)\nSource: NYMEX (CME)\nOfficial l
+ ink: https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.c
+ alendar.options.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.options.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-02-18@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270218T153000Z
+DTEND:20270218T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-02-19@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270219T180000Z
+DTEND:20270219T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-02-19@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270219T203000Z
+DTEND:20270219T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:CL:2027-02-22@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270222T193000Z
+DTEND:20270222T203000Z
+SUMMARY:CME WTI Crude Oil (Mar 2027) expiry (CL)
+DESCRIPTION:Monthly CME/NYMEX WTI Crude Oil futures (CLH7) settle and stop 
+ trading at 2:30 PM ET ahead of physical delivery in Cushing\, Oklahoma.\nT
+ iming: 2:30 PM New York (2:28–2:30 PM ET Settlement)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/crude-oil/light-
+ sweet-crude.calendar.html
+URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
+ endar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_metals_futures_expiry:GC:2027-02-24@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270224T183000Z
+DTEND:20270224T193000Z
+SUMMARY:CME COMEX Gold (Feb 2027) expiry (GC)
+DESCRIPTION:Active-month CME/COMEX Gold futures (GCG7) stop trading at 1:30
+  PM ET on the third-to-last business day of the delivery month.\nTiming: 1
+ :30 PM New York (COMEX Settlement)\nSource: COMEX (CME)\nOfficial link: ht
+ tps://www.cmegroup.com/markets/metals/precious/gold.calendar.html
+URL:https://www.cmegroup.com/markets/metals/precious/gold.calendar.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_energy_futures_expiry:NG:2027-02-24@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270224T193000Z
+DTEND:20270224T203000Z
+SUMMARY:CME Natural Gas (Mar 2027) expiry (NG)
+DESCRIPTION:Monthly CME/NYMEX Henry Hub Natural Gas futures (NGH7) expire a
+ t 2:30 PM ET on the third-to-last business day before the delivery month.\
+ nTiming: 2:30 PM New York (2:00–2:30 PM VWAP Settle)\nSource: NYMEX (CME
+ )\nOfficial link: https://www.cmegroup.com/markets/energy/natural-gas/natu
+ ral-gas.calendar.html
+URL:https://www.cmegroup.com/markets/energy/natural-gas/natural-gas.calenda
+ r.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-02-25@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270225T153000Z
+DTEND:20270225T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-02-26@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270226T180000Z
+DTEND:20270226T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_first_notice:ZN:2027-02-26@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270226T140000Z
+DTEND:20270226T150000Z
+SUMMARY:CBOT 10-Yr Treasury (Mar 2027) first notice day (ZN)
+DESCRIPTION:Shorts may begin assigning physical Treasury notes to open ZNH7
+  longs\; close or roll long Treasury contracts before prior close.\nTiming
+ : 9:00 AM New York (First Notice Assignment)\nSource: CBOT (CME)\nOfficial
+  link: https://www.cmegroup.com/trading/paceoftheroll/user-guide.html
+URL:https://www.cmegroup.com/trading/paceoftheroll/user-guide.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-02-26@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270226T203000Z
+DTEND:20270226T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_eia_nat_gas:NG:2027-03-04@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270304T153000Z
+DTEND:20270304T163000Z
+SUMMARY:EIA U.S. Natural Gas storage (NG)
+DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
+ r draw vs. 5-year average — key catalyst for CME NG futures and winter U
+ LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
+ e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
+URL:https://ir.eia.gov/ngs/ngs.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_baker_hughes_rigs:RIG:2027-03-05@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270305T180000Z
+DTEND:20270305T190000Z
+SUMMARY:Baker Hughes U.S. rig count
+DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
+  ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
+  1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
+  https://rigcount.bakerhughes.com/
+URL:https://rigcount.bakerhughes.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cme:cme_cftc_cot:COT:2027-03-05@fincal.app
+DTSTAMP:20261202T120013Z
+SEQUENCE:1
+DTSTART:20270305T203000Z
+DTEND:20270305T213000Z
+SUMMARY:CFTC Commitments of Traders (COT)
+DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
+ sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
+  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
+ icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
+ htm
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
