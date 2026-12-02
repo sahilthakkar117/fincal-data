@@ -5,96 +5,106 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FinCal NY Harbor ULSD (HO)
 BEGIN:VEVENT
+UID:ulsd:ulsd_api_inventory:API:2026-12-01@fincal.app
+DTSTAMP:20261202T191508Z
+SEQUENCE:1
+DTSTART:20261201T213000Z
+DTEND:20261201T223000Z
+SUMMARY:API U.S. distillate & crude survey
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/energy-insights/statistics/wsb
+URL:https://www.api.org/energy-insights/statistics/wsb
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261202T153000Z
 DTEND:20261202T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2026-12-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20261202T140000Z
-DTEND:20261202T150000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:NY Harbor ULSD (Dec 2026) notice day (HO)
-DESCRIPTION:CME Clearing matches and issues NY Harbor barge & Colonial Pipe
- line physical delivery notices for HOZ6 at 9:00 AM ET on the second busine
- ss day of Dec 2026.\nTiming: 9:00 AM New York (Clearing Allocation)\nSourc
- e: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/energy/ref
- ined-products/heating-oil.calendar.html
-URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
- lendar.html
+DESCRIPTION:CME Clearing sends delivery notices to clearing members on the 
+ morning of the second business day of Dec 2026.\nTiming: Morning\, New Yor
+ k\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/content/da
+ m/cmegroup/rulebook/NYMEX/1a/150.pdf
+URL:https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/1a/150.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-08@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261208T213000Z
 DTEND:20261208T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/energy-insights/statistics/wsb
 URL:https://www.api.org/energy-insights/statistics/wsb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-09@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261209T153000Z
 DTEND:20261209T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-15@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261215T213000Z
 DTEND:20261215T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/energy-insights/statistics/wsb
 URL:https://www.api.org/energy-insights/statistics/wsb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-16@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261216T153000Z
 DTEND:20261216T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2026-12-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261218T193000Z
 DTEND:20261218T203000Z
@@ -110,36 +120,35 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-22@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261222T213000Z
 DTEND:20261222T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/energy-insights/statistics/wsb
 URL:https://www.api.org/energy-insights/statistics/wsb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-23@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261223T153000Z
 DTEND:20261223T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2026-12-28@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261228T193000Z
 DTEND:20261228T203000Z
@@ -155,36 +164,35 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261229T213000Z
 DTEND:20261229T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/energy-insights/statistics/wsb
 URL:https://www.api.org/energy-insights/statistics/wsb
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-30@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261230T153000Z
 DTEND:20261230T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2026-12-31@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261231T193000Z
 DTEND:20261231T203000Z
@@ -200,81 +208,77 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-05@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270105T213000Z
 DTEND:20270105T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-01-05@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20270105T140000Z
-DTEND:20270105T150000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:NY Harbor ULSD (Jan 2027) notice day (HO)
-DESCRIPTION:CME Clearing matches and issues NY Harbor barge & Colonial Pipe
- line physical delivery notices for HOF7 at 9:00 AM ET on the second busine
- ss day of Jan 2027.\nTiming: 9:00 AM New York (Clearing Allocation)\nSourc
- e: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/energy/ref
- ined-products/heating-oil.calendar.html
-URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
- lendar.html
+DESCRIPTION:CME Clearing sends delivery notices to clearing members on the 
+ morning of the second business day of Jan 2027.\nTiming: Morning\, New Yor
+ k\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/content/da
+ m/cmegroup/rulebook/NYMEX/1a/150.pdf
+URL:https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/1a/150.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-06@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270106T153000Z
 DTEND:20270106T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-12@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270112T213000Z
 DTEND:20270112T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-13@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270113T153000Z
 DTEND:20270113T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2027-01-19@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270119T193000Z
 DTEND:20270119T203000Z
@@ -290,51 +294,49 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-20@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270120T213000Z
 DTEND:20270120T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (holiday-shifted API
-  print)\nSource: American Petroleum Institute\nOfficial link: https://www.
- api.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (holiday-s
+ hifted API print)\nSource: American Petroleum Institute\nOfficial link: ht
+ tps://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-21@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270121T170000Z
 DTEND:20270121T180000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 12:00 PM New York (holiday-shifted EIA release)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 12:00 PM New York (ho
+ liday-shifted EIA release)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-26@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270126T213000Z
 DTEND:20270126T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2027-01-26@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270126T193000Z
 DTEND:20270126T203000Z
@@ -350,21 +352,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-27@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270127T153000Z
 DTEND:20270127T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2027-01-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270129T193000Z
 DTEND:20270129T203000Z
@@ -380,110 +382,105 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270202T213000Z
 DTEND:20270202T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-02-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20270202T140000Z
-DTEND:20270202T150000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:NY Harbor ULSD (Feb 2027) notice day (HO)
-DESCRIPTION:CME Clearing matches and issues NY Harbor barge & Colonial Pipe
- line physical delivery notices for HOG7 at 9:00 AM ET on the second busine
- ss day of Feb 2027.\nTiming: 9:00 AM New York (Clearing Allocation)\nSourc
- e: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/energy/ref
- ined-products/heating-oil.calendar.html
-URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
- lendar.html
+DESCRIPTION:CME Clearing sends delivery notices to clearing members on the 
+ morning of the second business day of Feb 2027.\nTiming: Morning\, New Yor
+ k\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/content/da
+ m/cmegroup/rulebook/NYMEX/1a/150.pdf
+URL:https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/1a/150.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-03@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270203T153000Z
 DTEND:20270203T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-09@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270209T213000Z
 DTEND:20270209T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-10@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270210T153000Z
 DTEND:20270210T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-17@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270217T213000Z
 DTEND:20270217T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (holiday-shifted API
-  print)\nSource: American Petroleum Institute\nOfficial link: https://www.
- api.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (holiday-s
+ hifted API print)\nSource: American Petroleum Institute\nOfficial link: ht
+ tps://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270218T170000Z
 DTEND:20270218T180000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 12:00 PM New York (holiday-shifted EIA release)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 12:00 PM New York (ho
+ liday-shifted EIA release)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2027-02-19@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270219T193000Z
 DTEND:20270219T203000Z
@@ -499,22 +496,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-23@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270223T213000Z
 DTEND:20270223T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2027-02-23@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270223T193000Z
 DTEND:20270223T203000Z
@@ -530,21 +526,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-24@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270224T153000Z
 DTEND:20270224T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2027-02-26@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270226T193000Z
 DTEND:20270226T203000Z
@@ -560,47 +556,44 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-03-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270302T213000Z
 DTEND:20270302T223000Z
 SUMMARY:API U.S. distillate & crude survey
-DESCRIPTION:Private U.S. industry survey of crude and distillate fuel inven
- tories published ~18 hours before EIA — frequent thin-liquidity catalyst
-  ahead of the 5 PM ET halt.\nTiming: 4:30 PM New York (Pre-EIA Industry Su
- rvey)\nSource: American Petroleum Institute\nOfficial link: https://www.ap
- i.org/energy-insights/statistics/wsb
-URL:https://www.api.org/energy-insights/statistics/wsb
+DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
+  U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
+ ndustry Survey)\nSource: American Petroleum Institute\nOfficial link: http
+ s://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
+URL:https://www.api.org/-/media/Files/Publications/wsb_2027_schedule.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-03-02@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20270302T140000Z
-DTEND:20270302T150000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
 SUMMARY:NY Harbor ULSD (Mar 2027) notice day (HO)
-DESCRIPTION:CME Clearing matches and issues NY Harbor barge & Colonial Pipe
- line physical delivery notices for HOH7 at 9:00 AM ET on the second busine
- ss day of Mar 2027.\nTiming: 9:00 AM New York (Clearing Allocation)\nSourc
- e: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/energy/ref
- ined-products/heating-oil.calendar.html
-URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
- lendar.html
+DESCRIPTION:CME Clearing sends delivery notices to clearing members on the 
+ morning of the second business day of Mar 2027.\nTiming: Morning\, New Yor
+ k\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/content/da
+ m/cmegroup/rulebook/NYMEX/1a/150.pdf
+URL:https://www.cmegroup.com/content/dam/cmegroup/rulebook/NYMEX/1a/150.pdf
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-03-03@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270303T153000Z
 DTEND:20270303T163000Z
-SUMMARY:EIA U.S. ULSD & distillate stocks
-DESCRIPTION:Weekly U.S. EIA report tracking ULSD inventories\, East Coast (
- PADD 1) distillate supply\, refinery utilization %\, and implied diesel de
- mand.\nTiming: 10:30 AM New York (Weekly EIA Petroleum Report)\nSource: U.
- S. EIA\nOfficial link: https://www.eia.gov/petroleum/supply/weekly/
-URL:https://www.eia.gov/petroleum/supply/weekly/
+SUMMARY:EIA U.S. oil and fuel inventories
+DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
+ \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
+ ekly EIA Petroleum Report)\nSource: U.S. EIA\nOfficial link: https://www.e
+ ia.gov/petroleum/supply/weekly/schedule.php
+URL:https://www.eia.gov/petroleum/supply/weekly/schedule.php
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR

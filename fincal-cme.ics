@@ -6,21 +6,21 @@ METHOD:PUBLISH
 X-WR-CALNAME:FinCal CME Futures & Holidays
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-03@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261203T153000Z
 DTEND:20261203T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2026-12-04@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261204T180000Z
 DTEND:20261204T190000Z
@@ -28,42 +28,43 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_cftc_cot:COT:2026-12-04@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261204T203000Z
 DTEND:20261204T213000Z
 SUMMARY:CFTC Commitments of Traders (COT)
 DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
  sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  (ZN).\nTiming: 3:30 PM New York\nSource: U.S. CFTC\nOfficial link: https:
+ //www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.ht
+ m
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule
+ /index.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-10@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261210T153000Z
 DTEND:20261210T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2026-12-11@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261211T180000Z
 DTEND:20261211T190000Z
@@ -71,28 +72,29 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_cftc_cot:COT:2026-12-11@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261211T203000Z
 DTEND:20261211T213000Z
 SUMMARY:CFTC Commitments of Traders (COT)
 DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
  sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  (ZN).\nTiming: 3:30 PM New York\nSource: U.S. CFTC\nOfficial link: https:
+ //www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.ht
+ m
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule
+ /index.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_equity_roll:ES:2026-12-14@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261214T143000Z
 DTEND:20261214T153000Z
@@ -107,7 +109,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:LO:2026-12-16@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261216T193000Z
 DTEND:20261216T203000Z
@@ -123,21 +125,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-17@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261217T153000Z
 DTEND:20261217T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2026-12-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261218T180000Z
 DTEND:20261218T190000Z
@@ -145,28 +147,29 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_cftc_cot:COT:2026-12-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261218T203000Z
 DTEND:20261218T213000Z
 SUMMARY:CFTC Commitments of Traders (COT)
 DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
  sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  (ZN).\nTiming: 3:30 PM New York\nSource: U.S. CFTC\nOfficial link: https:
+ //www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.ht
+ m
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule
+ /index.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_equity_futures_expiry:NQ:2026-12-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261218T143000Z
 DTEND:20261218T153000Z
@@ -182,7 +185,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_equity_futures_expiry:ES:2026-12-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261218T143000Z
 DTEND:20261218T153000Z
@@ -198,7 +201,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_treasury_futures_expiry:ZN:2026-12-21@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261221T180100Z
 DTEND:20261221T190100Z
@@ -214,7 +217,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:CL:2026-12-21@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261221T193000Z
 DTEND:20261221T203000Z
@@ -229,22 +232,22 @@ URL:https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude.cal
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cme:cme_baker_hughes_rigs:RIG:2026-12-24@fincal.app
-DTSTAMP:20261202T120013Z
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-23@fincal.app
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20261224T180000Z
-DTEND:20261224T190000Z
+DTSTART:20261223T180000Z
+DTEND:20261223T190000Z
 SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (holiday-early rig count)\nSource: Baker Hughes\nOfficia
- l link: https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+ l link: https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_holiday_schedule:CME:2026-12-24@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261224T181500Z
 DTEND:20261224T191500Z
@@ -258,21 +261,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-24@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261224T153000Z
 DTEND:20261224T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_holiday_schedule:CME:2026-12-25@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
@@ -286,22 +289,23 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_cftc_cot:COT:2026-12-28@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261228T203000Z
 DTEND:20261228T213000Z
 SUMMARY:CFTC Commitments of Traders (COT)
 DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
  sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (holiday-week CFTC release)\nSource: U.S.
-  CFTC\nOfficial link: https://www.cftc.gov/MarketReports/CommitmentsofTrad
- ers/index.htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  (ZN).\nTiming: 3:30 PM New York\nSource: U.S. CFTC\nOfficial link: https:
+ //www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.ht
+ m
+URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule
+ /index.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_metals_futures_expiry:GC:2026-12-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261229T183000Z
 DTEND:20261229T193000Z
@@ -315,7 +319,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:NG:2026-12-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261229T193000Z
 DTEND:20261229T203000Z
@@ -330,36 +334,36 @@ URL:https://www.cmegroup.com/markets/energy/natural-gas/natural-gas.calenda
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cme:cme_baker_hughes_rigs:RIG:2026-12-31@fincal.app
-DTSTAMP:20261202T120013Z
+UID:cme:cme_baker_hughes_rigs:RIG:2026-12-30@fincal.app
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
-DTSTART:20261231T180000Z
-DTEND:20261231T190000Z
+DTSTART:20261230T180000Z
+DTEND:20261230T190000Z
 SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (holiday-early rig count)\nSource: Baker Hughes\nOfficia
- l link: https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+ l link: https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-31@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20261231T153000Z
 DTEND:20261231T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_holiday_schedule:CME:2027-01-01@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -372,37 +376,22 @@ URL:https://www.cmegroup.com/trading-hours.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-01-04@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270104T203000Z
-DTEND:20270104T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (holiday-week CFTC release)\nSource: U.S.
-  CFTC\nOfficial link: https://www.cftc.gov/MarketReports/CommitmentsofTrad
- ers/index.htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-01-07@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270107T153000Z
 DTEND:20270107T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-01-08@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270108T180000Z
 DTEND:20270108T190000Z
@@ -410,28 +399,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-01-08@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270108T203000Z
-DTEND:20270108T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:LO:2027-01-14@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270114T193000Z
 DTEND:20270114T203000Z
@@ -447,21 +421,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-01-14@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270114T153000Z
 DTEND:20270114T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-01-15@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270115T180000Z
 DTEND:20270115T190000Z
@@ -469,28 +443,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-01-15@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270115T203000Z
-DTEND:20270115T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_holiday_schedule:CME:2027-01-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270118T180000Z
 DTEND:20270118T190000Z
@@ -505,7 +464,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:CL:2027-01-20@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270120T193000Z
 DTEND:20270120T203000Z
@@ -521,21 +480,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-01-21@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270121T153000Z
 DTEND:20270121T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-01-22@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270122T180000Z
 DTEND:20270122T190000Z
@@ -543,28 +502,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-01-22@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270122T203000Z
-DTEND:20270122T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:NG:2027-01-27@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270127T193000Z
 DTEND:20270127T203000Z
@@ -580,21 +524,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-01-28@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270128T153000Z
 DTEND:20270128T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-01-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270129T180000Z
 DTEND:20270129T190000Z
@@ -602,28 +546,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-01-29@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270129T203000Z
-DTEND:20270129T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_first_notice:GC:2027-01-29@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270129T140000Z
 DTEND:20270129T150000Z
@@ -638,21 +567,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-02-04@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270204T153000Z
 DTEND:20270204T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-02-05@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270205T180000Z
 DTEND:20270205T190000Z
@@ -660,42 +589,27 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-02-05@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270205T203000Z
-DTEND:20270205T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-02-11@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270211T153000Z
 DTEND:20270211T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-02-12@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270212T180000Z
 DTEND:20270212T190000Z
@@ -703,28 +617,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-02-12@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270212T203000Z
-DTEND:20270212T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_holiday_schedule:CME:2027-02-15@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270215T180000Z
 DTEND:20270215T190000Z
@@ -738,7 +637,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:LO:2027-02-17@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270217T193000Z
 DTEND:20270217T203000Z
@@ -754,21 +653,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-02-18@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270218T153000Z
 DTEND:20270218T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-02-19@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270219T180000Z
 DTEND:20270219T190000Z
@@ -776,28 +675,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-02-19@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270219T203000Z
-DTEND:20270219T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:CL:2027-02-22@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270222T193000Z
 DTEND:20270222T203000Z
@@ -813,7 +697,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_metals_futures_expiry:GC:2027-02-24@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270224T183000Z
 DTEND:20270224T193000Z
@@ -827,7 +711,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_energy_futures_expiry:NG:2027-02-24@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270224T193000Z
 DTEND:20270224T203000Z
@@ -843,21 +727,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-02-25@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270225T153000Z
 DTEND:20270225T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-02-26@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270226T180000Z
 DTEND:20270226T190000Z
@@ -865,13 +749,13 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_first_notice:ZN:2027-02-26@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270226T140000Z
 DTEND:20270226T150000Z
@@ -884,37 +768,22 @@ URL:https://www.cmegroup.com/trading/paceoftheroll/user-guide.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-02-26@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270226T203000Z
-DTEND:20270226T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2027-03-04@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270304T153000Z
 DTEND:20270304T163000Z
 SUMMARY:EIA U.S. Natural Gas storage (NG)
 DESCRIPTION:Weekly U.S. working underground natural gas storage Bcf build o
  r draw vs. 5-year average — key catalyst for CME NG futures and winter U
- LSD fuel-switching.\nTiming: 10:30 AM New York (Weekly EIA Storage)\nSourc
- e: U.S. EIA\nOfficial link: https://ir.eia.gov/ngs/ngs.html
-URL:https://ir.eia.gov/ngs/ngs.html
+ LSD fuel-switching.\nTiming: 10:30 AM New York\nSource: U.S. EIA\nOfficial
+  link: https://ir.eia.gov/ngs/schedule.html
+URL:https://ir.eia.gov/ngs/schedule.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:cme_baker_hughes_rigs:RIG:2027-03-05@fincal.app
-DTSTAMP:20261202T120013Z
+DTSTAMP:20261202T191508Z
 SEQUENCE:1
 DTSTART:20270305T180000Z
 DTEND:20270305T190000Z
@@ -922,23 +791,8 @@ SUMMARY:Baker Hughes U.S. rig count
 DESCRIPTION:Weekly U.S. active oil and gas rig count released at 1:00 PM ET
   ahead of NYMEX afternoon energy settlement for CL\, HO\, and NG.\nTiming:
   1:00 PM New York (Weekly Rig Count)\nSource: Baker Hughes\nOfficial link:
-  https://rigcount.bakerhughes.com/
-URL:https://rigcount.bakerhughes.com/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cme:cme_cftc_cot:COT:2027-03-05@fincal.app
-DTSTAMP:20261202T120013Z
-SEQUENCE:1
-DTSTART:20270305T203000Z
-DTEND:20270305T213000Z
-SUMMARY:CFTC Commitments of Traders (COT)
-DESCRIPTION:Weekly CFTC breakdown of managed money vs. commercial hedger po
- sitions across ES\, NQ\, WTI (CL)\, ULSD (HO)\, Gold (GC)\, and Treasuries
-  (ZN).\nTiming: 3:30 PM New York (Weekly CFTC COT)\nSource: U.S. CFTC\nOff
- icial link: https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.
- htm
-URL:https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+  https://rigcount.bakerhughes.com/rig-count-overview/
+URL:https://rigcount.bakerhughes.com/rig-count-overview/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
