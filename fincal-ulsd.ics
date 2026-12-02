@@ -6,10 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:FinCal NY Harbor ULSD (HO)
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-01@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261201T213000Z
-DTEND:20261201T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -20,10 +19,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261202T153000Z
-DTEND:20261202T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -34,7 +32,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2026-12-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
@@ -48,10 +46,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-08@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261208T213000Z
-DTEND:20261208T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -62,10 +59,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-09@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261209T153000Z
-DTEND:20261209T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -76,10 +72,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-15@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261215T213000Z
-DTEND:20261215T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -90,10 +85,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-16@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261216T153000Z
-DTEND:20261216T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -104,10 +98,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2026-12-18@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261218T193000Z
-DTEND:20261218T203000Z
 SUMMARY:ULSD–WTI crack spread (Jan 2027) expiry (CRK)
 DESCRIPTION:Refiner diesel margin option (HO vs. WTI CL) expires at 2:30 PM
   ET one business day before Jan 2027 WTI crude futures stop trading.\nTimi
@@ -120,10 +113,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-22@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261222T213000Z
-DTEND:20261222T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -134,10 +126,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-23@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261223T153000Z
-DTEND:20261223T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -148,10 +139,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2026-12-28@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261228T193000Z
-DTEND:20261228T203000Z
 SUMMARY:NY Harbor ULSD (Jan 2027) options expiry (OH)
 DESCRIPTION:American-style NY Harbor ULSD options (OHF7) expire at 2:30 PM 
  ET three business days before underlying HOF7 futures cease trading.\nTimi
@@ -164,10 +154,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2026-12-29@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261229T213000Z
-DTEND:20261229T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -178,10 +167,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2026-12-30@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20261230T153000Z
-DTEND:20261230T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -192,14 +180,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2026-12-31@fincal.app
-DTSTAMP:20261202T191508Z
-SEQUENCE:1
+DTSTAMP:20261202T194811Z
+SEQUENCE:2
 DTSTART:20261231T193000Z
-DTEND:20261231T203000Z
 SUMMARY:NY Harbor ULSD (Jan 2027) futures expiry (HO)
-DESCRIPTION:Monthly NY Harbor Ultra-Low Sulfur Diesel futures (HOF7) stop t
- rading at 2:30 PM ET on the last business day of December with final 2:00
- –2:30 PM ET VWAP settle.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VW
+DESCRIPTION:This Jan 2027 diesel futures contract stops trading on the last
+  business day of December.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VW
  AP)\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/
  energy/refined-products/heating-oil.calendar.html
 URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
@@ -208,10 +194,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-05@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270105T213000Z
-DTEND:20270105T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -222,7 +207,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-01-05@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
@@ -236,10 +221,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-06@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270106T153000Z
-DTEND:20270106T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -250,10 +234,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-12@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270112T213000Z
-DTEND:20270112T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -264,10 +247,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-13@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270113T153000Z
-DTEND:20270113T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -278,10 +260,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2027-01-19@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270119T193000Z
-DTEND:20270119T203000Z
 SUMMARY:ULSD–WTI crack spread (Feb 2027) expiry (CRK)
 DESCRIPTION:Refiner diesel margin option (HO vs. WTI CL) expires at 2:30 PM
   ET one business day before Feb 2027 WTI crude futures stop trading.\nTimi
@@ -294,10 +275,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-20@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270120T213000Z
-DTEND:20270120T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (holiday-s
@@ -308,10 +288,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-21@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270121T170000Z
-DTEND:20270121T180000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 12:00 PM New York (ho
@@ -322,10 +301,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-01-26@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270126T213000Z
-DTEND:20270126T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -336,10 +314,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2027-01-26@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270126T193000Z
-DTEND:20270126T203000Z
 SUMMARY:NY Harbor ULSD (Feb 2027) options expiry (OH)
 DESCRIPTION:American-style NY Harbor ULSD options (OHG7) expire at 2:30 PM 
  ET three business days before underlying HOG7 futures cease trading.\nTimi
@@ -352,10 +329,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-01-27@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270127T153000Z
-DTEND:20270127T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -366,26 +342,23 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2027-01-29@fincal.app
-DTSTAMP:20261202T191508Z
-SEQUENCE:1
+DTSTAMP:20261202T194811Z
+SEQUENCE:2
 DTSTART:20270129T193000Z
-DTEND:20270129T203000Z
 SUMMARY:NY Harbor ULSD (Feb 2027) futures expiry (HO)
-DESCRIPTION:Monthly NY Harbor Ultra-Low Sulfur Diesel futures (HOG7) stop t
- rading at 2:30 PM ET on the last business day of January with final 2:00
- –2:30 PM ET VWAP settle.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VW
- AP)\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/
- energy/refined-products/heating-oil.calendar.html
+DESCRIPTION:This Feb 2027 diesel futures contract stops trading on the last
+  business day of January.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VWA
+ P)\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/e
+ nergy/refined-products/heating-oil.calendar.html
 URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
  lendar.html
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270202T213000Z
-DTEND:20270202T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -396,7 +369,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-02-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
@@ -410,10 +383,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-03@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270203T153000Z
-DTEND:20270203T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -424,10 +396,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-09@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270209T213000Z
-DTEND:20270209T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -438,10 +409,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-10@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270210T153000Z
-DTEND:20270210T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -452,10 +422,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-17@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270217T213000Z
-DTEND:20270217T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (holiday-s
@@ -466,10 +435,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-18@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270218T170000Z
-DTEND:20270218T180000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 12:00 PM New York (ho
@@ -480,10 +448,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_crack_expiry:CRK:2027-02-19@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270219T193000Z
-DTEND:20270219T203000Z
 SUMMARY:ULSD–WTI crack spread (Mar 2027) expiry (CRK)
 DESCRIPTION:Refiner diesel margin option (HO vs. WTI CL) expires at 2:30 PM
   ET one business day before Mar 2027 WTI crude futures stop trading.\nTimi
@@ -496,10 +463,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-02-23@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270223T213000Z
-DTEND:20270223T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -510,10 +476,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_options_expiry:OH:2027-02-23@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270223T193000Z
-DTEND:20270223T203000Z
 SUMMARY:NY Harbor ULSD (Mar 2027) options expiry (OH)
 DESCRIPTION:American-style NY Harbor ULSD options (OHH7) expire at 2:30 PM 
  ET three business days before underlying HOH7 futures cease trading.\nTimi
@@ -526,10 +491,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-02-24@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270224T153000Z
-DTEND:20270224T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
@@ -540,14 +504,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_futures_expiry:HO:2027-02-26@fincal.app
-DTSTAMP:20261202T191508Z
-SEQUENCE:1
+DTSTAMP:20261202T194811Z
+SEQUENCE:2
 DTSTART:20270226T193000Z
-DTEND:20270226T203000Z
 SUMMARY:NY Harbor ULSD (Mar 2027) futures expiry (HO)
-DESCRIPTION:Monthly NY Harbor Ultra-Low Sulfur Diesel futures (HOH7) stop t
- rading at 2:30 PM ET on the last business day of February with final 2:00
- –2:30 PM ET VWAP settle.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VW
+DESCRIPTION:This Mar 2027 diesel futures contract stops trading on the last
+  business day of February.\nTiming: 2:30 PM New York (2:00–2:30 PM ET VW
  AP)\nSource: NYMEX (CME)\nOfficial link: https://www.cmegroup.com/markets/
  energy/refined-products/heating-oil.calendar.html
 URL:https://www.cmegroup.com/markets/energy/refined-products/heating-oil.ca
@@ -556,10 +518,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_api_inventory:API:2027-03-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270302T213000Z
-DTEND:20270302T223000Z
 SUMMARY:API U.S. distillate & crude survey
 DESCRIPTION:The American Petroleum Institute publishes its weekly survey of
   U.S. crude oil and fuel inventories.\nTiming: 4:30 PM New York (Pre-EIA I
@@ -570,7 +531,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_first_notice:HO:2027-03-02@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
@@ -584,10 +545,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsd:ulsd_eia_inventory:EIA:2027-03-03@fincal.app
-DTSTAMP:20261202T191508Z
+DTSTAMP:20261202T194811Z
 SEQUENCE:1
 DTSTART:20270303T153000Z
-DTEND:20270303T163000Z
 SUMMARY:EIA U.S. oil and fuel inventories
 DESCRIPTION:The EIA reports U.S. crude oil\, gasoline and distillate stocks
  \, refinery activity and regional supplies.\nTiming: 10:30 AM New York (We
