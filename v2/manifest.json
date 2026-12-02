@@ -1,16 +1,16 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796243895706,
+    "generatedAtEpochMs": 1796246658593,
     "keyId": "fincal-snapshot-p256-v1",
     "payloadSha256": "a73377bef0f595496deded0f40993d1bb7d0d69cd2f3fd0a17bd46a5c7c5bc7c",
-    "payloadSignatureBase64": "MEQCIH6STfKNSCpAbS6M/Zy1VNNAwbXsvUtFBB8Dh2P5U2v6AiAjgjgAAb7UwtUGiNaf1Sra7+i+9SmwAIwOkIzm2nrwBg==",
+    "payloadSignatureBase64": "MEUCIQCT4x+J+vmww5SHZyt95C9lDKsv3TOhxVVsEMzZ2Tez1QIgKvQmNoxIRJT5UHkGRxE4CRzdV+S93F8iYcXNTAMLErU=",
     "payloadFileName": "snapshot-a73377bef0f595496deded0f40993d1bb7d0d69cd2f3fd0a17bd46a5c7c5bc7c.json",
     "eventCount": 1157,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 25,
-    "checkedAtEpochMs": 1796243895706,
+    "publicationSequence": 26,
+    "checkedAtEpochMs": 1796246658593,
     "contentChangedAtEpochMs": 1796243895706,
     "payloadBytes": 1983627,
     "semanticSha256": "3657b276cf657c652e9ef4c869db934c48aa5e9d89098454e2fedda37b3bc1a4",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "74449d534090d4f9d8220c098de5c5efd4006eb072b9d4efee0af2db98b3372f"
+        "wire_archive_sha256": "70f1eef6307ac44ce18158b71f849e32aa5cac5fac656eedd29943771354dd6f"
     },
-    "manifestSignatureBase64": "MEUCIFZPWm9GsKY3+MmPAzdfi1pY9ZJtCXj4Z0pNq39vUG0CAiEArzHopc4BZv6CEfl5HsM9Npo4K5iCa5cJAvS0+cOIvg8="
+    "manifestSignatureBase64": "MEUCIHK9ZSJUfsz2XASzqr9GmxzEX+nal4FWKKtK/VIGT7gRAiEAohGiF3N9DUhYDhPW6m9IX/PkmFYp/0hVZEjqNhpf0Bs="
 }
