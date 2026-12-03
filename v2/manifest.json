@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796292916965,
+    "generatedAtEpochMs": 1796305146852,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "586ced47648d25c658278d926aa52cfc2c3afb11b327da43c006a29deef96c48",
-    "payloadSignatureBase64": "MEUCIHk3hJz3chDlHB6AsFkOF0Eg85yjbGJAtbcn62IkChQDAiEA4z2YgtUhaphBK0eLp4JH99gZPx201o7z1Xd70eH+sLQ=",
-    "payloadFileName": "snapshot-586ced47648d25c658278d926aa52cfc2c3afb11b327da43c006a29deef96c48.json",
-    "eventCount": 1178,
+    "payloadSha256": "cc64c6c8054183b2890ee853a609da2309a4a86d7e6aba700e4880e23a06aa81",
+    "payloadSignatureBase64": "MEUCIHymkQdWvARMzWL7lO9QstfuazqYFK1WL1KG4Rf/IkXVAiEAuF6WFyxxwekw+YMtwG5DVbGv90SEJP/W8xzjKacWtKQ=",
+    "payloadFileName": "snapshot-cc64c6c8054183b2890ee853a609da2309a4a86d7e6aba700e4880e23a06aa81.json",
+    "eventCount": 1185,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 34,
-    "checkedAtEpochMs": 1796292916965,
-    "contentChangedAtEpochMs": 1796292916965,
-    "payloadBytes": 2011047,
-    "semanticSha256": "5a459e3a5690e1aeee948066ddcd9a42f1bf7d52b2cfdb5708cb0f74c3e16927",
+    "publicationSequence": 35,
+    "checkedAtEpochMs": 1796305146852,
+    "contentChangedAtEpochMs": 1796305146852,
+    "payloadBytes": 2023307,
+    "semanticSha256": "d7fe1bed51bd793763a21a809d209e3997dcd8bc3c1ca302d29f68f831b5ee9d",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6363)",
         "issuers_ir": "PARTIAL (24/28)",
@@ -23,9 +23,9 @@
         "prn_news": "OK (20)",
         "gnw_earnings": "ERROR (403)",
         "reviewed_issuer_dates": "REVIEWED 2026-12-03 (21)",
-        "sec_history": "OK (20/20 submissions, 5 estimates)",
+        "sec_history": "OK (20/20 submissions, 6 estimates)",
         "nasdaq_ipo_calendar": "OK (2/2 months)",
-        "nasdaq_splits_calendar": "OK (8)",
+        "nasdaq_splits_calendar": "OK (10)",
         "iposcoop_calendar": "OK (3)",
         "nasdaq_earnings_calendar": "OK (22/22 days)",
         "bea_official": "OK (26)",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "af5534fa3f1e7921aab82f9692f4187366dcdf053942bb2d81cc16ae27519c9b"
+        "wire_archive_sha256": "75c122a181dfdccc069e519794e45dc18e583977193a88918e5c54c7c2fa087d"
     },
-    "manifestSignatureBase64": "MEUCIQDyAVygt6ICFNotUcDVZaCGs3V1tntWHojguLMLygYLOQIgBSeSBYVBOYvtW9ll+ZGJk/aOOUBh9rT6PnBZbaAxrfg="
+    "manifestSignatureBase64": "MEQCIF8/Kw/WGxbmitBAwc+doKSOyKlSfSSmAYk+FEdO0iztAiBiYhsV+W/D0xzjVjazG8hHRJncVDXu5ptVYwmvCQN1/A=="
 }
