@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796292488468,
+    "generatedAtEpochMs": 1796292916965,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "42a4ee87f281dedb21d0c914413a24d7dea4ee9c1ef4b7af2dd69d7d2acb7300",
-    "payloadSignatureBase64": "MEYCIQCbAnTBxeKbamKDkG84tMZDK5Oq9ZOutJRxICkTJDqxJQIhAN85wmku7dpZEM4+OkJmEDDIBmBAPCrjQEaZqTSyYOJP",
-    "payloadFileName": "snapshot-42a4ee87f281dedb21d0c914413a24d7dea4ee9c1ef4b7af2dd69d7d2acb7300.json",
+    "payloadSha256": "586ced47648d25c658278d926aa52cfc2c3afb11b327da43c006a29deef96c48",
+    "payloadSignatureBase64": "MEUCIHk3hJz3chDlHB6AsFkOF0Eg85yjbGJAtbcn62IkChQDAiEA4z2YgtUhaphBK0eLp4JH99gZPx201o7z1Xd70eH+sLQ=",
+    "payloadFileName": "snapshot-586ced47648d25c658278d926aa52cfc2c3afb11b327da43c006a29deef96c48.json",
     "eventCount": 1178,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 33,
-    "checkedAtEpochMs": 1796292488468,
-    "contentChangedAtEpochMs": 1796292488468,
-    "payloadBytes": 2010448,
-    "semanticSha256": "19b19868a523d0d08205be131de97d3819544956fca2b54ff647a06bcb2ceafa",
+    "publicationSequence": 34,
+    "checkedAtEpochMs": 1796292916965,
+    "contentChangedAtEpochMs": 1796292916965,
+    "payloadBytes": 2011047,
+    "semanticSha256": "5a459e3a5690e1aeee948066ddcd9a42f1bf7d52b2cfdb5708cb0f74c3e16927",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6363)",
         "issuers_ir": "PARTIAL (24/28)",
@@ -22,7 +22,7 @@
         "prn_conf_calls": "OK (20)",
         "prn_news": "OK (20)",
         "gnw_earnings": "ERROR (403)",
-        "reviewed_issuer_dates": "REVIEWED 2026-12-03 (20)",
+        "reviewed_issuer_dates": "REVIEWED 2026-12-03 (21)",
         "sec_history": "OK (20/20 submissions, 5 estimates)",
         "nasdaq_ipo_calendar": "OK (2/2 months)",
         "nasdaq_splits_calendar": "OK (8)",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "7ec4effa138593a6587932e5af8df87993d46117a8e70c46b3240047b353466e"
+        "wire_archive_sha256": "af5534fa3f1e7921aab82f9692f4187366dcdf053942bb2d81cc16ae27519c9b"
     },
-    "manifestSignatureBase64": "MEUCIQDawYFOr4+XxlBO5IfsS+L4CutgpdsR4ciX9nBtCNHmbQIgVZSDLMmdumw39OTHQmlpJLCyUGIAEN/xLK9XJ+w3bHM="
+    "manifestSignatureBase64": "MEUCIQDyAVygt6ICFNotUcDVZaCGs3V1tntWHojguLMLygYLOQIgBSeSBYVBOYvtW9ll+ZGJk/aOOUBh9rT6PnBZbaAxrfg="
 }
