@@ -2,7 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//FinCal//FinCal U.S. Schedule//EN
 CALSCALE:GREGORIAN
-METHOD:PUBLISH
 X-WR-CALNAME:FinCal CME Futures & Holidays
 BEGIN:VEVENT
 UID:cme:cme_eia_nat_gas:NG:2026-12-03@fincal.app
