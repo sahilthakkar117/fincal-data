@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796292068066,
+    "generatedAtEpochMs": 1796292488468,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "61e868416f2f8f350fbaebf473fc8f7927cf8899dae25075b2115853df2dadab",
-    "payloadSignatureBase64": "MEUCIE4d10A4pTIbxDoul8MHUT6oTxrSxptIW9fZ8mE0x8VmAiEA9RJuPLBeB2ky1ukwjDTqVoa0MPnI5/9TTiNMFFXgHZ8=",
-    "payloadFileName": "snapshot-61e868416f2f8f350fbaebf473fc8f7927cf8899dae25075b2115853df2dadab.json",
-    "eventCount": 1118,
+    "payloadSha256": "42a4ee87f281dedb21d0c914413a24d7dea4ee9c1ef4b7af2dd69d7d2acb7300",
+    "payloadSignatureBase64": "MEYCIQCbAnTBxeKbamKDkG84tMZDK5Oq9ZOutJRxICkTJDqxJQIhAN85wmku7dpZEM4+OkJmEDDIBmBAPCrjQEaZqTSyYOJP",
+    "payloadFileName": "snapshot-42a4ee87f281dedb21d0c914413a24d7dea4ee9c1ef4b7af2dd69d7d2acb7300.json",
+    "eventCount": 1178,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 32,
-    "checkedAtEpochMs": 1796292068066,
-    "contentChangedAtEpochMs": 1796292068066,
-    "payloadBytes": 1939565,
-    "semanticSha256": "21a387299e9c81dbf720f6cd9cb762bc286809371fe3f2eda783dbd8fa6ff5a9",
+    "publicationSequence": 33,
+    "checkedAtEpochMs": 1796292488468,
+    "contentChangedAtEpochMs": 1796292488468,
+    "payloadBytes": 2010448,
+    "semanticSha256": "19b19868a523d0d08205be131de97d3819544956fca2b54ff647a06bcb2ceafa",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6363)",
         "issuers_ir": "PARTIAL (24/28)",
@@ -27,7 +27,7 @@
         "nasdaq_ipo_calendar": "OK (2/2 months)",
         "nasdaq_splits_calendar": "OK (8)",
         "iposcoop_calendar": "OK (3)",
-        "nasdaq_earnings_calendar": "OK (20/20 days)",
+        "nasdaq_earnings_calendar": "OK (22/22 days)",
         "bea_official": "OK (26)",
         "bls_ics": "BOT_CHALLENGE",
         "census_indicators": "2026 OK (5), 2027 ERROR, 2028 ERROR",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "1c3a7c44d527044a42d8d754883bed7b62e2fde87b39e184ea1dafce7156cd95"
+        "wire_archive_sha256": "7ec4effa138593a6587932e5af8df87993d46117a8e70c46b3240047b353466e"
     },
-    "manifestSignatureBase64": "MEYCIQDSvvVAxXyXYflYnysO4dz4+Uq8pyNXrVoejXZifTZ6gQIhAN/SVN33W1Uty1JAYA6AmEiKSJ3y3NWRzkQBF3WQWKA+"
+    "manifestSignatureBase64": "MEUCIQDawYFOr4+XxlBO5IfsS+L4CutgpdsR4ciX9nBtCNHmbQIgVZSDLMmdumw39OTHQmlpJLCyUGIAEN/xLK9XJ+w3bHM="
 }
