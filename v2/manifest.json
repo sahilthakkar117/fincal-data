@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796314143078,
+    "generatedAtEpochMs": 1796317085156,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "cee95b09ddd2d68a17ffc969768edbbac04ae3de6c98e62c61cef59e3531064a",
-    "payloadSignatureBase64": "MEUCIGfJgFASa3mgGDE3bXUEJiXG4Ud75VB6jNNN//nTjOFeAiEAouNQeKI+O9CqPWZRSKhqSyi7Ham8GNWR5Pq0KrZYK40=",
-    "payloadFileName": "snapshot-cee95b09ddd2d68a17ffc969768edbbac04ae3de6c98e62c61cef59e3531064a.json",
-    "eventCount": 1181,
+    "payloadSha256": "3314f36adddbc6ee25df75b183cfff32df8f83839f3039c26f23335d9043e04f",
+    "payloadSignatureBase64": "MEUCIQDB4WyOxcDa5CmXBZVTOaCz9fwWrThnmKLb9pw6Ze2S4QIgUVOF1CSfTOu3ghly9LHt3ljLh/k5f0VRVu+Ncr0l2Vs=",
+    "payloadFileName": "snapshot-3314f36adddbc6ee25df75b183cfff32df8f83839f3039c26f23335d9043e04f.json",
+    "eventCount": 1186,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 38,
-    "checkedAtEpochMs": 1796314143078,
-    "contentChangedAtEpochMs": 1796314143078,
-    "payloadBytes": 2022255,
-    "semanticSha256": "7e493029ba525d3f3a1b546a1946a25e23fe43468b82b99825eff8f6860e4be6",
+    "publicationSequence": 39,
+    "checkedAtEpochMs": 1796317085156,
+    "contentChangedAtEpochMs": 1796317085156,
+    "payloadBytes": 2031227,
+    "semanticSha256": "9f2359199761a83d5dfeb16af885db6b54b6d2fee6ca2f21bd13f090021ccd37",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6363)",
         "issuers_ir": "PARTIAL (24/28)",
@@ -22,7 +22,7 @@
         "prn_conf_calls": "OK (20)",
         "prn_news": "OK (20)",
         "gnw_earnings": "ERROR (403)",
-        "reviewed_issuer_dates": "REVIEWED 2026-12-03 (38)",
+        "reviewed_issuer_dates": "REVIEWED 2026-12-03 (43)",
         "sec_history": "OK (20/20 submissions, 6 estimates)",
         "nasdaq_ipo_calendar": "OK (2/2 months)",
         "nasdaq_splits_calendar": "OK (10)",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "9dc788c6a3f8312f53d44fb5e1587e070370ec5dfab03534e8c43089c34b7d99"
+        "wire_archive_sha256": "88ae52dbdeca3db143298faad850253e090a356d52241dff9b42cf81469d2058"
     },
-    "manifestSignatureBase64": "MEQCIHRCEjedJ3W0vSqQFQmfGx6ByZrYtmdez7PzHrnjKPw1AiBtjVv4wzG5Vu08JbANzSBH+c+ySIU9lE9Nahr9YFyHAg=="
+    "manifestSignatureBase64": "MEUCICKmarQjP156cYtOIawCCznHAckxZS7FLe4Lmcg5LGdgAiEA+MNWmHyEAQMlpF5cvujjgHhid/1BPl6ZxIa55rJi+sE="
 }
