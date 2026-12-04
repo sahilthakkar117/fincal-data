@@ -1,34 +1,28 @@
 {
-    "lastRunEpochMs": 1796381405459,
+    "lastRunEpochMs": 1796413705574,
     "recentSeenKeysByFeed": {
         "nasdaq_ca_105": [
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-905",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-904",
+            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-908",
+            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-907",
+            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-906",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-903",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-902",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2062-901",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-900",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-898",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-897",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-896",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-894",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-893",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-892",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-889",
-            "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-888",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-308",
             "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-201"
         ],
         "prn_earnings": [
             "prn_earnings:https://www.prnewswire.com/news-releases/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results-302957598.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html",
-            "prn_earnings:https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/veeva-announces-fiscal-2027-third-quarter-results-302957283.html",
+            "prn_earnings:https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/smashburger-builds-momentum-with-third-consecutive-quarter-of-same-store-sales-growth-302956398.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html",
-            "prn_earnings:https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/brp-presents-its-third-quarter-results-for-fiscal-year-2027-302956185.html",
+            "prn_earnings:https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/zinzino-ab-publ-preliminary-sales-report-november-2026-302956683.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/eqb-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-pc-financial-and-announces-dividend-increase-302955951.html",
             "prn_earnings:https://www.prnewswire.com/news-releases/american-outdoor-brands-inc-reports-second-quarter-fiscal-2027-financial-results-302955883.html",
@@ -42,6 +36,9 @@
             "prn_earnings:https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html"
         ],
         "prn_conf_calls": [
+            "prn_conf_calls:https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
+            "prn_conf_calls:https://www.prnewswire.com/news-releases/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-302957312.html",
+            "prn_conf_calls:https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html",
             "prn_conf_calls:https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
             "prn_conf_calls:https://www.prnewswire.com/news-releases/scholastic-corporation-announces-date-for-second-quarter-fiscal-2027-earnings-release-and-conference-call-302957330.html",
             "prn_conf_calls:https://www.prnewswire.com/news-releases/brand-engagement-network-to-host-earnings-conference-call-on-december-7-2026-302957196.html",
@@ -58,32 +55,29 @@
             "prn_conf_calls:https://www.prnewswire.com/news-releases/pricesmart-announces-earnings-release-and-conference-call-details-for-the-first-quarter-of-fiscal-2027-302953397.html",
             "prn_conf_calls:https://www.prnewswire.com/news-releases/synchrony-to-participate-in-the-2026-goldman-sachs-financial-services-conference-302940959.html",
             "prn_conf_calls:https://www.prnewswire.com/news-releases/equifax-announces-participation-in-upcoming-investor-conferences-302953014.html",
-            "prn_conf_calls:https://www.prnewswire.com/news-releases/tuniu-to-report-third-quarter-2026-financial-results-on-december-16-2026-302953317.html",
-            "prn_conf_calls:https://www.prnewswire.com/news-releases/quantinuum-wird-an-der-30-annual-global-technology-and-ai-conference-der-ubs-teilnehmen-302953492.html",
-            "prn_conf_calls:https://www.prnewswire.com/news-releases/att-to-release-fourth-quarter-2026-earnings-on-jan-27-302953016.html",
-            "prn_conf_calls:https://www.prnewswire.com/news-releases/att-to-release-fourth-quarter-2026-earnings-on-jan-27-302952867.html"
+            "prn_conf_calls:https://www.prnewswire.com/news-releases/tuniu-to-report-third-quarter-2026-financial-results-on-december-16-2026-302953317.html"
         ],
         "prn_news": [
-            "prn_news:https://www.prnewswire.com/news-releases/new-chip-and-quantum-technology-hub-to-sharpen-finlands-global-edge-and-boost-growth-opportunities---vtts-historys-biggest-project-starting-302957907.html",
-            "prn_news:https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
-            "prn_news:https://www.prnewswire.com/news-releases/rain-elargit-sa-presence-en-europe-et-propose-ses-services-dans-plus-de-100-pays-via-une-plateforme-mondiale-unique-302957899.html",
-            "prn_news:https://www.prnewswire.com/news-releases/rain-expandiert-nach-europa-und-bietet-seine-dienste-uber-eine-globale-plattform-in-mehr-als-100-landern-an-302957894.html",
-            "prn_news:https://www.prnewswire.com/news-releases/ey-umfrage-unternehmen-mit-vernetzten-ki-agenten-melden-mit-hoherer-wahrscheinlichkeit-groWere-einsparungen-und-reinvestitionen-in-wachstum-302957888.html",
-            "prn_news:https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
-            "prn_news:https://www.prnewswire.com/news-releases/halfpricesoftcom-is-now-offering-2026-2027-ezpaycheck-bundle-302954359.html",
-            "prn_news:https://www.prnewswire.com/news-releases/--------voltage-energy-----302957886.html",
-            "prn_news:https://www.prnewswire.com/news-releases/tigr-stock-drop---robbins-llp-reminds-investors-they-may-be-eligible-to-lead-the-class-action-lawsuit-against-up-fintech-holding-limited-302957664.html",
-            "prn_news:https://www.prnewswire.com/news-releases/robbins-llp-urges-oi-stockholders-to-contact-the-firm-for-information-about-the-o-i-glass-inc-class-action-lawsuit-302957677.html",
-            "prn_news:https://www.prnewswire.com/news-releases/domoais-inkoai-agent-now-turns-a-song-into-a-music-video-in-one-chat-302957875.html",
-            "prn_news:https://www.prnewswire.com/news-releases/robbins-llp-urges-tenx-shareholders-to-contact-the-firm-information-about-the-tenax-therapeutics-inc-securities-class-action-lawsuit-302957659.html",
-            "prn_news:https://www.prnewswire.com/news-releases/la-nouvelle-alliance-europeenne-en-matiere-de-biodetection--fibersense-et-hello-inside-proposent-un-suivi-de-la-glycemie-sur-28-jours-aux-femmes-en-allemagne-en-autriche-et-en-suisse-302957872.html",
-            "prn_news:https://www.prnewswire.com/news-releases/robbins-llp-urges-len-shareholders-who-lost-money-investing-in-lennar-corporation-to-contact-the-firm-about-leading-the-securities-class-action-302957672.html",
-            "prn_news:https://www.prnewswire.com/news-releases/kgc-shareholders-have-rights--if-you-lost-money-investing-in-kinross-gold-corporation-contact-robbins-llp-for-information-about-recovering-your-losses-302957668.html",
-            "prn_news:https://www.prnewswire.com/news-releases/robbins-llp-urges-intc-investors-who-lost-money-investing-in-intel-corporation-to-contact-the-firm-about-leading-the-class-action-302957657.html",
-            "prn_news:https://www.prnewswire.com/news-releases/gac-appoints-chief-design-officer-zhang-fan-to-lead-overseas-rd-302957850.html",
-            "prn_news:https://www.prnewswire.com/news-releases/przkum-ey-organizace-s-kontrolou-ai-agent-astji-uvadji-vyi-uspory-a-reinvestuji-je-do-rstu-302957847.html",
-            "prn_news:https://www.prnewswire.com/news-releases/organizaciones-con-controles-de-agentes-de-ia-tienen-mas-probabilidades-de-reportar-mayores-ahorros-302957840.html",
-            "prn_news:https://www.prnewswire.com/news-releases/beyond-affordable-prices-new-shein-user-survey-in-the-us-and-europe-highlights-sheins-appeal-for-fashionable-styles-product-variety-and-quality-302957822.html"
+            "prn_news:https://www.prnewswire.com/news-releases/mid-atlantic-roofing-supply-strengthens-nashville-commercial-roofing-team-with-appointment-of-industry-veteran-todd-bagwell-302958143.html",
+            "prn_news:https://www.prnewswire.com/news-releases/lupus-research-alliance-applauds-us-fda-approval-of-genentechs-gazyva-obinutuzumab-for-systemic-lupus-erythematosus-302958244.html",
+            "prn_news:https://www.prnewswire.com/news-releases/what-should-bank-of-america-corporation-investors-know-after-4-76-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957700.html",
+            "prn_news:https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html",
+            "prn_news:https://www.prnewswire.com/news-releases/what-does-montauk-renewables-incs-57-2-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957699.html",
+            "prn_news:https://www.prnewswire.com/news-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-302958237.html",
+            "prn_news:https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-idea-to-simplify-home-remodeling-and-design-decisions-tki-1345-302958153.html",
+            "prn_news:https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html",
+            "prn_news:https://www.prnewswire.com/news-releases/what-does-alibaba-group-holding-limiteds-7-05-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957691.html",
+            "prn_news:https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-therapeutic-massage-assistance-idea-sbt-2300-302958147.html",
+            "prn_news:https://www.prnewswire.com/news-releases/just-6-days-left-federal-hemp-ban-threatens-350-000-american-jobs-and-38-7-billion-industry-ahead-of-holidays-warns-total-wine--more-302958230.html",
+            "prn_news:https://www.prnewswire.com/news-releases/inod-class-action-annoucement-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302958149.html",
+            "prn_news:https://www.prnewswire.com/news-releases/archaeologists-in-california-join-teamsters-302958227.html",
+            "prn_news:https://www.prnewswire.com/news-releases/tigr-upcoming-deadline-faruqi--faruqi-llp-reminds-up-fintech-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958136.html",
+            "prn_news:https://www.prnewswire.com/news-releases/bull-upcoming-deadline-faruqi--faruqi-llp-reminds-webull-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958145.html",
+            "prn_news:https://www.prnewswire.com/news-releases/ptlo-upcoming-deadline-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302958139.html",
+            "prn_news:https://www.prnewswire.com/news-releases/southwest-defied-gravity-with-wicked-cast-bringing-broadway-to-35-000-feet-for-live-at-35-302958221.html",
+            "prn_news:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958135.html",
+            "prn_news:https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-industrial-belt-welding-assistance-idea-pta-1555-302958127.html",
+            "prn_news:https://www.prnewswire.com/news-releases/what-does-lennar-corporations-6-73-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957695.html"
         ]
     },
     "recordsByUrl": {
@@ -398,7 +392,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/tuniu-to-report-third-quarter-2026-financial-results-on-december-16-2026-302953317.html",
             "contentSha256": "2b62a0e1105ab4bc94dda8beed6409f9dfe5b6dc78cd9c13bf1257b63c8961cf",
             "firstSeenEpochMs": 1796238913422,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": [
                 {
                     "id": "prn_conf_calls:earn:TOUR:third_quarter_2026:2026-12-16",
@@ -428,8 +422,8 @@
                     "sourceUrl": "https://www.prnewswire.com/news-releases/tuniu-to-report-third-quarter-2026-financial-results-on-december-16-2026-302953317.html",
                     "secondarySourceName": null,
                     "secondarySourceUrl": null,
-                    "retrievedAtEpochMs": 1796381411219,
-                    "lastVerifiedAtEpochMs": 1796381411219,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
                     "sourceRevisionTime": null,
                     "reviewedOnDate": null,
                     "expiresOnDate": null,
@@ -449,7 +443,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/pricesmart-announces-earnings-release-and-conference-call-details-for-the-first-quarter-of-fiscal-2027-302953397.html",
             "contentSha256": "f5a7a22c38d0ea6f61c5c9e2e800371ce661a10e11767281b080c679049dd331",
             "firstSeenEpochMs": 1796238913422,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": [
                 {
                     "id": "prn_conf_calls:earn:PSMT:first_quarter_of_fiscal_2027:2027-01-06",
@@ -479,8 +473,8 @@
                     "sourceUrl": "https://www.prnewswire.com/news-releases/pricesmart-announces-earnings-release-and-conference-call-details-for-the-first-quarter-of-fiscal-2027-302953397.html",
                     "secondarySourceName": null,
                     "secondarySourceUrl": null,
-                    "retrievedAtEpochMs": 1796381411219,
-                    "lastVerifiedAtEpochMs": 1796381411219,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
                     "sourceRevisionTime": null,
                     "reviewedOnDate": null,
                     "expiresOnDate": null,
@@ -624,9 +618,9 @@
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-894": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-894",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-894",
-            "contentSha256": "a86ec6f6fc48afbcd50702b00834ab3b5095abdf318a0625dd25bc3d4c1c6476",
+            "contentSha256": "54af7e6445c294f3a2c56e0d2104788b67f1f3adfdbd6c77bed536e2b561cc9f",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-893": {
@@ -640,9 +634,9 @@
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-892": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-892",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-892",
-            "contentSha256": "c816be1c4eb0621a2beea6b63d311930490eb43c358406ab6ff0099bf6be9c32",
+            "contentSha256": "90dca866e313cfa25257ed33726a4fe2337626eb4b5b51d2075730ca93327a32",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-891": {
@@ -698,15 +692,15 @@
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-308",
             "contentSha256": "2887dcb7de4698d31f201d699c0e0fa704249991f1aca68fb66ead7157326196",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-201": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-201",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-201",
-            "contentSha256": "b08a7772251f246122e900bf3c22e65d12e303251835641749cdb012038c7c0c",
+            "contentSha256": "8167b20d2501352f16b3a51915bb3634aec577298101f68478c1817895181806",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/vinfast-reports-highest-quarterly-revenue-in-the-first-nine-months-of-2026-302955628.html": {
@@ -714,7 +708,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/vinfast-reports-highest-quarterly-revenue-in-the-first-nine-months-of-2026-302955628.html",
             "contentSha256": "27ca5562ea4b581e12f2ec45b44a56f99555634e9689debad81f311fe072d959",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/cracker-barrel-reports-first-quarter-fiscal-2027-results-and-increases-fiscal-2027-outlook-302954520.html": {
@@ -722,7 +716,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/cracker-barrel-reports-first-quarter-fiscal-2027-results-and-increases-fiscal-2027-outlook-302954520.html",
             "contentSha256": "bc7fe1ca4496624882e11bdb92ba31278c3dd008760fa684bfcb1995e94c2f0c",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/waterdrop-releases-q3-2026-financial-results-ai-deepens-business-synergies-and-consolidates-high-quality-growth-302955373.html": {
@@ -730,7 +724,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/waterdrop-releases-q3-2026-financial-results-ai-deepens-business-synergies-and-consolidates-high-quality-growth-302955373.html",
             "contentSha256": "d145972842013d8001fa94a125468a122f0474761c72e16df969a71c5a9bd777",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html": {
@@ -738,7 +732,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-830278666.html",
             "contentSha256": "090f3b6188fc6f6c562d219361ac28fba132af5606bbbf7b884c1742708ad359",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-302955294.html": {
@@ -746,7 +740,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/bmo-financial-group-reports-fourth-quarter-and-fiscal-2026-results-302955294.html",
             "contentSha256": "090f3b6188fc6f6c562d219361ac28fba132af5606bbbf7b884c1742708ad359",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/waterdrop-inc-announces-third-quarter-2026-unaudited-financial-results-302955052.html": {
@@ -754,7 +748,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/waterdrop-inc-announces-third-quarter-2026-unaudited-financial-results-302955052.html",
             "contentSha256": "45627d9b2b0ca50650318d47ce68642077447bbe1cd3351682d21b61f0667f9c",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/so-young-reports-unaudited-third-quarter-2026-financial-results-302955248.html": {
@@ -762,7 +756,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/so-young-reports-unaudited-third-quarter-2026-financial-results-302955248.html",
             "contentSha256": "4e44295ce0ff3aef408762d465fb1df6a1c571d923d839dbf168681c28f3a5b3",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html": {
@@ -770,7 +764,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html",
             "contentSha256": "41292dbeff8d789bb12d3c5989b4039086c262f6f96c647b0df6065539d775f1",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/mongodb-inc-announces-third-quarter-fiscal-2027-financial-results-302953956.html": {
@@ -874,7 +868,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/us-gold-corp-to-participate-in-the-emerging-growth-conference-december-10-2026-302954707.html",
             "contentSha256": "87f48002ae4efd9dd562ed7ad047ebce9d12c23d430798f6edbb69f3544122a4",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/fox-corporation-chief-financial-officer-steve-tomsic-to-participate-in-upcoming-ubs-global-media-and-communications-conference-2026-302953869.html": {
@@ -882,7 +876,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/fox-corporation-chief-financial-officer-steve-tomsic-to-participate-in-upcoming-ubs-global-media-and-communications-conference-2026-302953869.html",
             "contentSha256": "0ecd2968abd487bec1cb1cfb843ea83e33604ef95c9cd2fa835fd3a110e1d4dc",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027-302954198.html": {
@@ -890,7 +884,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027-302954198.html",
             "contentSha256": "f786011e500343a0f896ac73328888ac983d5481d5b0b85078484475a4250833",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/synchrony-to-participate-in-the-2026-goldman-sachs-financial-services-conference-302940959.html": {
@@ -898,7 +892,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/synchrony-to-participate-in-the-2026-goldman-sachs-financial-services-conference-302940959.html",
             "contentSha256": "9babd118d4a46aea991b66d47068ce44f99e28d7680d6ffcef5465d6042bac4f",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/equifax-announces-participation-in-upcoming-investor-conferences-302953014.html": {
@@ -906,7 +900,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/equifax-announces-participation-in-upcoming-investor-conferences-302953014.html",
             "contentSha256": "ae5e3a130b64b2536c0c7d49b9e98e526dd0b41fa46c5fd07af3048082bafc37",
             "firstSeenEpochMs": 1796240894940,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/quantinuum-wird-an-der-30-annual-global-technology-and-ai-conference-der-ubs-teilnehmen-302953492.html": {
@@ -1338,7 +1332,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/american-outdoor-brands-inc-reports-second-quarter-fiscal-2027-financial-results-302955883.html",
             "contentSha256": "95e7e8365c2883632ace9a770bdbac97ac7ac2880ffb40d180236e1f371b0785",
             "firstSeenEpochMs": 1796246611456,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/match-group-announces-date-of-upcoming-ceo-connection-series-302955748.html": {
@@ -1346,7 +1340,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/match-group-announces-date-of-upcoming-ceo-connection-series-302955748.html",
             "contentSha256": "48a5094cb27cdea78c324c6ac19c78545dc78aec4d1efbeda4d83c6fb2caf193",
             "firstSeenEpochMs": 1796246611456,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/omnicom-to-present-at-the-ubs-global-media-and-communications-conference-302955927.html": {
@@ -1354,7 +1348,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/omnicom-to-present-at-the-ubs-global-media-and-communications-conference-302955927.html",
             "contentSha256": "255dc4478b5382f50039b2c9df8c7c8e85b26cfc4024c7089d28c83ef8d04388",
             "firstSeenEpochMs": 1796246611456,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/friends-of-dana-hyde-calls-on-us-congress-to-investigate-private-jet-provider-airshare-and-its-private-equity-owner-kompass-kapital-over-the-violent-and-preventable-death-of-wife-and-mother-dana-hyde-302955955.html": {
@@ -1506,7 +1500,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/eqb-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-pc-financial-and-announces-dividend-increase-302955951.html",
             "contentSha256": "a5817fa3f11141d167137c60d1a93f7744eed80825e8de6b2563fc0e533adea4",
             "firstSeenEpochMs": 1796252471873,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html": {
@@ -1514,7 +1508,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html",
             "contentSha256": "414ef52bbf978d461d075de76c06517fef44c9c007b1401dd5d3bd69555fba14",
             "firstSeenEpochMs": 1796252471873,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/menarini-group-presenta-dos-analisis-de-subgrupos-del-ensayo-pivotal-de-elzonris-tagraxofusp-302956014.html": {
@@ -1866,7 +1860,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/systemairs-q2-report-and-invitation-to-the-conference-call-december-10-2026-302956401.html",
             "contentSha256": "8689b67077bfa80d14940b48ee6b559cbd284764e56cb49b938c8875d7f5bb5a",
             "firstSeenEpochMs": 1796292005438,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/galbot-and-ittf-announce-strategic-partnership-in-embodied-ai-as-federation-marks-its-centenary-302956662.html": {
@@ -2050,7 +2044,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/zinzino-ab-publ-preliminary-sales-report-november-2026-302956683.html",
             "contentSha256": "f1d42b8357a67a979476b356e8e376c07853a16978f3f529fbf8012b3191b895",
             "firstSeenEpochMs": 1796292859738,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/vanea-ag-and-deutsche-telekom-ag-sign-framework-agreement-on-ai-based-drone-defense-solutions-302956684.html": {
@@ -2082,7 +2076,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html",
             "contentSha256": "80fb6a27bbbb9917412bb158adf7fd1a699306c734a92a180f16c65c1c39a8ae",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html": {
@@ -2090,7 +2084,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-results-302956506.html",
             "contentSha256": "47b21e16522e9bc6603ef7d594679190bbf67949060bebb0e110a4625413316f",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/brp-presents-its-third-quarter-results-for-fiscal-year-2027-302956185.html": {
@@ -2098,7 +2092,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/brp-presents-its-third-quarter-results-for-fiscal-year-2027-302956185.html",
             "contentSha256": "d3250fbecf910fd15b8f63668f46fe8717fed259e5fb4728c370c1bfc0bf37e9",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html": {
@@ -2106,7 +2100,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html",
             "contentSha256": "c1c9f5598cd7c61fb2aee535f44b2d3ba6a97eee15a125e069fb41a21dc96548",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/metavia-to-highlight-advances-in-its-liver-focused-cardiometabolic-pipeline-at-investor-conferences-in-december-302956537.html": {
@@ -2114,7 +2108,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/metavia-to-highlight-advances-in-its-liver-focused-cardiometabolic-pipeline-at-investor-conferences-in-december-302956537.html",
             "contentSha256": "9f2bda36aa6dde6d09ee3cfa4d056f90bcbe13d0ad8bce84609640af2780706a",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/mohegan-invites-you-to-join-its-fourth-quarter-fiscal-2026-operating-results-conference-call-302955595.html": {
@@ -2122,7 +2116,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/mohegan-invites-you-to-join-its-fourth-quarter-fiscal-2026-operating-results-conference-call-302955595.html",
             "contentSha256": "b84ea4e3155467b02884251bca6ac5235f6574dab882f84f1722e86847a5ac19",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/uranium-energy-corp-provides-date-for-fiscal-2027-first-quarter-results-conference-call-and-webcast-302955669.html": {
@@ -2130,7 +2124,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/uranium-energy-corp-provides-date-for-fiscal-2027-first-quarter-results-conference-call-and-webcast-302955669.html",
             "contentSha256": "657586f36c1bc8041ddc434f684e3f904e26b62d7cce5146abaec40b2a4f079c",
             "firstSeenEpochMs": 1796305089411,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/great-lakes-stainless-expands-everline-stainless-outdoor-cabinetry-dealer-network-302956291.html": {
@@ -2290,7 +2284,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/smashburger-builds-momentum-with-third-consecutive-quarter-of-same-store-sales-growth-302956398.html",
             "contentSha256": "dfa92dc1397171a337b5beee86a72464dfaff29eeb653615f8acc9dceca96543",
             "firstSeenEpochMs": 1796310158468,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/byod-and-enterprise-mobility-market-worth-202-66-billion-by-2032--report-by-marketsandmarkets-302956607.html": {
@@ -3155,17 +3149,17 @@
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-903": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-903",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-903",
-            "contentSha256": "929939a176328f753f8e463b81f297cdd303bac164e9667f54b6d5aee441f936",
+            "contentSha256": "f78bb03409d91889ad985047c91a07210e2b2a92c6b1623f3380f6fcedf964e3",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-902": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-902",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-902",
-            "contentSha256": "d162c5073fbe38b32176094864a8deab162b1fd549af8ba4bdd19cea10101a33",
+            "contentSha256": "12e63c1a3ebc366aa761500e79af5193c4a42156a7ae87997070f6b10d43140e",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2062-901": {
@@ -3187,9 +3181,9 @@
         "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-898": {
             "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-898",
             "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-898",
-            "contentSha256": "cc1c329a74f829ec6d6fe565da104fe291bee8639a943cb8ddf630c6f13620d0",
+            "contentSha256": "7d4665f06c23345fcf43b9728e9c33ed12dc907c46e1ecd52017d5ef5536e27c",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results-302957598.html": {
@@ -3197,7 +3191,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results-302957598.html",
             "contentSha256": "1528d97b0300597ba65fbee6f16c0f972d05c381d228c3f0754c53d0dcc36ec3",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html": {
@@ -3205,7 +3199,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html",
             "contentSha256": "c6be0d2ddeabe77018d3b3439d88634dfc61b73226572213304bad09f0bf6560",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html": {
@@ -3213,7 +3207,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html",
             "contentSha256": "0f0c38e55e1f4a3560b3b4cd57d0e411666ea6775c738cf54c96f15581dfbabc",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/veeva-announces-fiscal-2027-third-quarter-results-302957283.html": {
@@ -3221,7 +3215,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/veeva-announces-fiscal-2027-third-quarter-results-302957283.html",
             "contentSha256": "2d9f253f1e6c2132df927965cd16d74b62f89424526c1bf4e5bd1d28675f30c9",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/scholastic-corporation-announces-date-for-second-quarter-fiscal-2027-earnings-release-and-conference-call-302957330.html": {
@@ -3229,7 +3223,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/scholastic-corporation-announces-date-for-second-quarter-fiscal-2027-earnings-release-and-conference-call-302957330.html",
             "contentSha256": "69c7cd5ce9243c449de3087c29ad23c83c0c248080d8f0522db5467e1b26706e",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": [
                 {
                     "id": "prn_conf_calls:earn:SCHL:second_quarter_fiscal_2027:2026-12-17",
@@ -3259,8 +3253,8 @@
                     "sourceUrl": "https://www.prnewswire.com/news-releases/scholastic-corporation-announces-date-for-second-quarter-fiscal-2027-earnings-release-and-conference-call-302957330.html",
                     "secondarySourceName": null,
                     "secondarySourceUrl": null,
-                    "retrievedAtEpochMs": 1796381411219,
-                    "lastVerifiedAtEpochMs": 1796381411219,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
                     "sourceRevisionTime": null,
                     "reviewedOnDate": null,
                     "expiresOnDate": null,
@@ -3301,8 +3295,8 @@
                     "sourceUrl": "https://www.prnewswire.com/news-releases/scholastic-corporation-announces-date-for-second-quarter-fiscal-2027-earnings-release-and-conference-call-302957330.html",
                     "secondarySourceName": null,
                     "secondarySourceUrl": null,
-                    "retrievedAtEpochMs": 1796381411219,
-                    "lastVerifiedAtEpochMs": 1796381411219,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
                     "sourceRevisionTime": null,
                     "reviewedOnDate": null,
                     "expiresOnDate": null,
@@ -3322,7 +3316,7 @@
             "sourceUrl": "https://www.prnewswire.com/news-releases/brand-engagement-network-to-host-earnings-conference-call-on-december-7-2026-302957196.html",
             "contentSha256": "586b010a7b42fd439a27bf925024a502d45f3be6943a980d68692880779e72c9",
             "firstSeenEpochMs": 1796373612246,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/organizaciones-con-controles-de-agentes-de-ia-tienen-mas-probabilidades-de-reportar-mayores-ahorros-302957840.html": {
@@ -3486,11 +3480,11 @@
             "events": []
         },
         "https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html": {
-            "key": "prn_news:https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
+            "key": "prn_conf_calls:https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
             "sourceUrl": "https://www.prnewswire.com/news-releases/antengene-to-host-r-amp-d-day-on-december-17th-2026-874168230.html",
             "contentSha256": "520a8842737d853d25f4b5d99ac2992d724fc4dfd19071a792320d1391a7d24d",
             "firstSeenEpochMs": 1796381411219,
-            "lastSeenEpochMs": 1796381411219,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         },
         "https://www.prnewswire.com/news-releases/new-chip-and-quantum-technology-hub-to-sharpen-finlands-global-edge-and-boost-growth-opportunities---vtts-historys-biggest-project-starting-302957907.html": {
@@ -3627,6 +3621,300 @@
             "contentSha256": "d27219fce9a8091c6b71f6ada8647e2bc6beb97ca67de9a0e7367ee2dcd5c10e",
             "firstSeenEpochMs": 1796381411219,
             "lastSeenEpochMs": 1796381411219,
+            "events": []
+        },
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-908": {
+            "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-908",
+            "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-908",
+            "contentSha256": "0d5b8dfa7aa04f5e4f992f49447114d3437447b9d2e9a03bac94237f42c2bf11",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-907": {
+            "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-907",
+            "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-907",
+            "contentSha256": "3d340b1959ff2f35adcd9cd82874a78645cb810f0731c775b5f206f691f7a173",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-906": {
+            "key": "nasdaq_ca_105:https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-906",
+            "sourceUrl": "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2026-906",
+            "contentSha256": "097b1c6b55a3bc1a060959f20d3f4a6e351bb3b86ce3f79b2f2db06264b34626",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html": {
+            "key": "prn_conf_calls:https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
+            "contentSha256": "b7408ca4a46b021670ef18719513ad90f46894722a4bfa6f9967792d42e4b433",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": [
+                {
+                    "id": "prn_conf_calls:earn:PNC:full_year_2026:2027-01-15",
+                    "sourceId": "prn_conf_calls",
+                    "nativeId": "earn:PNC:full_year_2026:2027-01-15",
+                    "country": "US",
+                    "category": "EARNINGS",
+                    "subtype": "EARNINGS_RELEASE",
+                    "plainTitle": "PNC Financial Services Group earnings",
+                    "officialTitle": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
+                    "oneSentenceSummary": "PNC Financial Services Group (PNC) reports quarterly financial results (Full Year 2026) on 15 Jan 2027 at approximately 6:30 AM (ET).",
+                    "publisherName": "PR Newswire (Calls)",
+                    "ticker": "PNC",
+                    "exchange": "NYSE",
+                    "issuerName": "PNC Financial Services Group",
+                    "cik": null,
+                    "reportingPeriod": "Full Year 2026",
+                    "releaseRound": null,
+                    "timing": {
+                        "type": "exact",
+                        "instantEpochMs": 1800012600000,
+                        "sourceZoneId": "America/New_York"
+                    },
+                    "originalTimingWording": "2027-01-15 (at approximately 6:30 AM (ET))",
+                    "status": "CONFIRMED",
+                    "coverageType": "LIVE_FEED",
+                    "sourceUrl": "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html",
+                    "secondarySourceName": null,
+                    "secondarySourceUrl": null,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
+                    "sourceRevisionTime": null,
+                    "reviewedOnDate": null,
+                    "expiresOnDate": null,
+                    "reschedule": null,
+                    "foldedCall": null,
+                    "splitRatio": null,
+                    "splitDetails": null,
+                    "ipoPriceRange": null,
+                    "aliases": "PNC PNC Financial Services Group earnings results quarterly",
+                    "canonicalKey": "earn:PNC:release:full_year_2026:2027-01-15",
+                    "revision": 1
+                }
+            ]
+        },
+        "https://www.prnewswire.com/news-releases/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-302957312.html": {
+            "key": "prn_conf_calls:https://www.prnewswire.com/news-releases/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-302957312.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/conagra-brands-to-release-fiscal-2027-second-quarter-earnings-on-january-6-2027-302957312.html",
+            "contentSha256": "f4d4e75999a9f83ea09fc484a1a2dd8a945d069d2df7097e829da39812daefca",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html": {
+            "key": "prn_conf_calls:https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html",
+            "contentSha256": "575c17beac7fe9770038a5bf5e4f3fc84fa72a0dd037a470c5e7d9a878f4065a",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": [
+                {
+                    "id": "prn_conf_calls:earn:LITB:third_quarter_2026:2026-12-10",
+                    "sourceId": "prn_conf_calls",
+                    "nativeId": "earn:LITB:third_quarter_2026:2026-12-10",
+                    "country": "US",
+                    "category": "EARNINGS",
+                    "subtype": "EARNINGS_RELEASE",
+                    "plainTitle": "LightInTheBox earnings",
+                    "officialTitle": "LightInTheBox to Report Third Quarter 2026 Financial Results on Thursday, December 10, 2026",
+                    "oneSentenceSummary": "LightInTheBox (LITB) reports quarterly financial results (Third Quarter 2026) on 10 Dec 2026 before U.S. market open.",
+                    "publisherName": "PR Newswire (Calls)",
+                    "ticker": "LITB",
+                    "exchange": "NYSE",
+                    "issuerName": "LightInTheBox",
+                    "cik": null,
+                    "reportingPeriod": "Third Quarter 2026",
+                    "releaseRound": null,
+                    "timing": {
+                        "type": "session",
+                        "marketDateIso": "2026-12-10",
+                        "kind": "BEFORE_OPEN"
+                    },
+                    "originalTimingWording": "2026-12-10 (before U.S. market open)",
+                    "status": "CONFIRMED",
+                    "coverageType": "LIVE_FEED",
+                    "sourceUrl": "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html",
+                    "secondarySourceName": null,
+                    "secondarySourceUrl": null,
+                    "retrievedAtEpochMs": 1796413710629,
+                    "lastVerifiedAtEpochMs": 1796413710629,
+                    "sourceRevisionTime": null,
+                    "reviewedOnDate": null,
+                    "expiresOnDate": null,
+                    "reschedule": null,
+                    "foldedCall": null,
+                    "splitRatio": null,
+                    "splitDetails": null,
+                    "ipoPriceRange": null,
+                    "aliases": "LITB LightInTheBox earnings results quarterly",
+                    "canonicalKey": "earn:LITB:release:third_quarter_2026:2026-12-10",
+                    "revision": 1
+                }
+            ]
+        },
+        "https://www.prnewswire.com/news-releases/mid-atlantic-roofing-supply-strengthens-nashville-commercial-roofing-team-with-appointment-of-industry-veteran-todd-bagwell-302958143.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/mid-atlantic-roofing-supply-strengthens-nashville-commercial-roofing-team-with-appointment-of-industry-veteran-todd-bagwell-302958143.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/mid-atlantic-roofing-supply-strengthens-nashville-commercial-roofing-team-with-appointment-of-industry-veteran-todd-bagwell-302958143.html",
+            "contentSha256": "1a573717d57696a6b21084f10bb6dcb759568c5e7973c37e7f10d238eb2ac9be",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/lupus-research-alliance-applauds-us-fda-approval-of-genentechs-gazyva-obinutuzumab-for-systemic-lupus-erythematosus-302958244.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/lupus-research-alliance-applauds-us-fda-approval-of-genentechs-gazyva-obinutuzumab-for-systemic-lupus-erythematosus-302958244.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/lupus-research-alliance-applauds-us-fda-approval-of-genentechs-gazyva-obinutuzumab-for-systemic-lupus-erythematosus-302958244.html",
+            "contentSha256": "741269c05c37dbd6bd8bc29c2328c44573335cb68584d5cd3a269127978c613a",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/what-should-bank-of-america-corporation-investors-know-after-4-76-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957700.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/what-should-bank-of-america-corporation-investors-know-after-4-76-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957700.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/what-should-bank-of-america-corporation-investors-know-after-4-76-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957700.html",
+            "contentSha256": "dbd167f488efbc22568b1ee8383e573f1c96578cb494a4a1f75651278caf2372",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html",
+            "contentSha256": "aef1d4c674ccd7ecae7f15e777614f7c06620c281537c8fa42b02490a0b1ce63",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/what-does-montauk-renewables-incs-57-2-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957699.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/what-does-montauk-renewables-incs-57-2-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957699.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/what-does-montauk-renewables-incs-57-2-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957699.html",
+            "contentSha256": "11d81af8ba37c1ce909fa6e6f6fb181d7b7bd3140b1fd901fe0a11dea26f252d",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-302958237.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-302958237.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/wind-creek-bethlehem-awards-record-breaking-bad-beat-jackpot-to-poker-player-302958237.html",
+            "contentSha256": "00792e987a7f6bced8a82698cc53e98a2c8648fba636f2cc2f5b9f6118409f53",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-idea-to-simplify-home-remodeling-and-design-decisions-tki-1345-302958153.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-idea-to-simplify-home-remodeling-and-design-decisions-tki-1345-302958153.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-idea-to-simplify-home-remodeling-and-design-decisions-tki-1345-302958153.html",
+            "contentSha256": "9c9cad753d5ce5ffc875c2869c5dae9247bdf60d9530e93504d01bea3b008e61",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html",
+            "contentSha256": "e560749d8d861908d6b7d056e516c145e6a2e811ca3cd66df8cfceea5438966d",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/what-does-alibaba-group-holding-limiteds-7-05-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957691.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/what-does-alibaba-group-holding-limiteds-7-05-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957691.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/what-does-alibaba-group-holding-limiteds-7-05-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957691.html",
+            "contentSha256": "c122bcead3cf9a49cbd752f0ced73e3045701e7d9ac543e4343667db0b00a929",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-therapeutic-massage-assistance-idea-sbt-2300-302958147.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-therapeutic-massage-assistance-idea-sbt-2300-302958147.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-therapeutic-massage-assistance-idea-sbt-2300-302958147.html",
+            "contentSha256": "023d59e244eabf1a1160b23feb91040542210b8086cc86075a4a343fc26f48c2",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/just-6-days-left-federal-hemp-ban-threatens-350-000-american-jobs-and-38-7-billion-industry-ahead-of-holidays-warns-total-wine--more-302958230.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/just-6-days-left-federal-hemp-ban-threatens-350-000-american-jobs-and-38-7-billion-industry-ahead-of-holidays-warns-total-wine--more-302958230.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/just-6-days-left-federal-hemp-ban-threatens-350-000-american-jobs-and-38-7-billion-industry-ahead-of-holidays-warns-total-wine--more-302958230.html",
+            "contentSha256": "4d540bda2b55054bc09f49584b6165da684e821c3d2ee1ac273198a13e3a560d",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/inod-class-action-annoucement-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302958149.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/inod-class-action-annoucement-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302958149.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/inod-class-action-annoucement-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302958149.html",
+            "contentSha256": "085d341fa7d73ccf9d75e703b012b66c708a48334384e2c24450b9e871cd9aa3",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/archaeologists-in-california-join-teamsters-302958227.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/archaeologists-in-california-join-teamsters-302958227.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/archaeologists-in-california-join-teamsters-302958227.html",
+            "contentSha256": "c0b13f9f05c1a56e62cd764488539e74aa4a3cd029715df3a0fd061769684459",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/tigr-upcoming-deadline-faruqi--faruqi-llp-reminds-up-fintech-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958136.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/tigr-upcoming-deadline-faruqi--faruqi-llp-reminds-up-fintech-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958136.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/tigr-upcoming-deadline-faruqi--faruqi-llp-reminds-up-fintech-investors-of-securities-class-action-lawsuit-deadline-on-december-28-2026-302958136.html",
+            "contentSha256": "6a49a9fb8bd00a316c7e7d16c57da0966e8d58ef490462ef9eadb3c98106d372",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/bull-upcoming-deadline-faruqi--faruqi-llp-reminds-webull-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958145.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/bull-upcoming-deadline-faruqi--faruqi-llp-reminds-webull-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958145.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/bull-upcoming-deadline-faruqi--faruqi-llp-reminds-webull-investors-of-securities-class-action-lawsuit-deadline-on-december-7-2026-302958145.html",
+            "contentSha256": "fcb4e207031733b753cb65d74e391bad36a82a8e9ae2fe4233075e880035b5fd",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/ptlo-upcoming-deadline-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302958139.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/ptlo-upcoming-deadline-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302958139.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/ptlo-upcoming-deadline-faruqi--faruqi-llp-reminds-portillos-nasdaq-ptlo-investors-of-securities-class-action-lawsuit-deadline-on-january-11-2027-302958139.html",
+            "contentSha256": "3954c45e7a60b2968c046a924a915c0c9b4f9d0995347e99b69ea7e7f0c902ba",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/southwest-defied-gravity-with-wicked-cast-bringing-broadway-to-35-000-feet-for-live-at-35-302958221.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/southwest-defied-gravity-with-wicked-cast-bringing-broadway-to-35-000-feet-for-live-at-35-302958221.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/southwest-defied-gravity-with-wicked-cast-bringing-broadway-to-35-000-feet-for-live-at-35-302958221.html",
+            "contentSha256": "6465c770f610876d91dda7f27e744a3e24ddce7661f3dfa648ce1f24522e3043",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958135.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958135.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/mntn-upcoming-deadline-faruqi--faruqi-llp-reminds-mntn-nyse-mntn-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027-302958135.html",
+            "contentSha256": "4626e1d57567b5371af503f366cb9118d6cb9ce9a766032e7c1a4f83fc305fc8",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-industrial-belt-welding-assistance-idea-pta-1555-302958127.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-industrial-belt-welding-assistance-idea-pta-1555-302958127.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/an-inventhelp-123invent-client-develops-industrial-belt-welding-assistance-idea-pta-1555-302958127.html",
+            "contentSha256": "7830adad9ae5906e4e5e5e7a169fbcdf5b99d7bc67166e8d3f777d9a4ca33e43",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
+            "events": []
+        },
+        "https://www.prnewswire.com/news-releases/what-does-lennar-corporations-6-73-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957695.html": {
+            "key": "prn_news:https://www.prnewswire.com/news-releases/what-does-lennar-corporations-6-73-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957695.html",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/what-does-lennar-corporations-6-73-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302957695.html",
+            "contentSha256": "9d7ea4a506c812a7024d30a5a76a5541728289ef8ff959a0a6a576c91f6f7d4c",
+            "firstSeenEpochMs": 1796413710629,
+            "lastSeenEpochMs": 1796413710629,
             "events": []
         }
     }
