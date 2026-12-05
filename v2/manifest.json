@@ -1,16 +1,16 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796420487790,
+    "generatedAtEpochMs": 1796438003023,
     "keyId": "fincal-snapshot-p256-v1",
     "payloadSha256": "838f40ff49dd480c40d3cae2e7238a9ae19c727782fbfb899804210533052230",
-    "payloadSignatureBase64": "MEYCIQDghLNXHYhsHMM+uHnk3eLlb1Vf7ETwbYHkoIdAuMs55gIhAJ12Cnno78qUDASp1C7U/zHa0OtZSdgLrwprtEjWIrr9",
+    "payloadSignatureBase64": "MEYCIQC3rAkjqzXBiNDS9G9xbD+DbhFI+7sQMIjIFYoFc2xjqAIhAIfkdydU+odY7vwj+zDxX13r0UIudhDYce4dWGZWycDy",
     "payloadFileName": "snapshot-838f40ff49dd480c40d3cae2e7238a9ae19c727782fbfb899804210533052230.json",
     "eventCount": 1172,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 44,
-    "checkedAtEpochMs": 1796420487790,
+    "publicationSequence": 45,
+    "checkedAtEpochMs": 1796438003023,
     "contentChangedAtEpochMs": 1796420487790,
     "payloadBytes": 2022567,
     "semanticSha256": "2488a2a6ce749cc3cad7afb92f0783399afcd2523d9d58fe33a1796dcc2942af",
@@ -30,7 +30,7 @@
         "nasdaq_earnings_calendar": "OK (22/22 days)",
         "bea_official": "OK (26)",
         "bls_ics": "BOT_CHALLENGE",
-        "census_indicators": "2026 OK (5), 2027 ERROR, 2028 ERROR",
+        "census_indicators": "2026 OK (5), 2027 ERROR, 2028 HTTP error",
         "fed_fomc": "OK (3)",
         "fed_monetary_rss": "OK (0)",
         "treasury_auctions": "OK (3)",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (4)",
         "energy_desk": "OK (601)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "e59f84457845c333d3946178265106b095d6e651e30350c14a77441774551952"
+        "wire_archive_sha256": "c394d68d35c23efd76261d013896054aa5c56b1c8f934645b90ae84a88328230"
     },
-    "manifestSignatureBase64": "MEUCICDuMZBaRDrCSMP8s7h0wd00da7sci63uJBN9HuRhwemAiEA6IUxteGiuOL9EMmQPFLVxCYCYnAy64lKmX5Br3ABfBw="
+    "manifestSignatureBase64": "MEUCIC55OYzUDUwQb4YgTuDZ0AXONF2funm+q+79z4hlv0tgAiEA6kEz6zeCAj75YYfc3la1Zz6c1xcHwyPsKXWKLG8eUzE="
 }
