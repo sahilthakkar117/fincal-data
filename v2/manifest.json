@@ -1,23 +1,23 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796567355349,
+    "generatedAtEpochMs": 1796599572510,
     "keyId": "fincal-snapshot-p256-v1",
     "payloadSha256": "6bf473a86894181bd1172524826779ca1161f81d91a389a748a299d348835e3d",
-    "payloadSignatureBase64": "MEUCIHYIRrTtqg4WGeUHETf8YBcmKDsbE9IZR9kpj6vnpGmtAiEAgKVo7TEN9EWDGsoZ9gDG2YhoioV5o6sDdv1ZX2gL6Tw=",
+    "payloadSignatureBase64": "MEQCIDE+RgiV8CahwRNV5RTU68KXHQPixzjixjTbwJhjtwFLAiBHIVh6vsH8hTGiHAD/Zgh7W0a7XQTjVto0jhIbmV+X7w==",
     "payloadFileName": "snapshot-6bf473a86894181bd1172524826779ca1161f81d91a389a748a299d348835e3d.json",
     "eventCount": 1103,
     "issuerCount": 28,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 50,
-    "checkedAtEpochMs": 1796567355349,
+    "publicationSequence": 51,
+    "checkedAtEpochMs": 1796599572510,
     "contentChangedAtEpochMs": 1796567355349,
     "payloadBytes": 1926014,
     "semanticSha256": "d283643fd5988b2c2d48a27d81bf3f9e817d0604429fa0f26717f9d10b746abf",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6361)",
         "issuers_ir": "PARTIAL (24/28)",
-        "nasdaq_ca_105": "OK (8)",
+        "nasdaq_ca_105": "OK (7)",
         "prn_earnings": "OK (20)",
         "prn_conf_calls": "OK (20)",
         "prn_news": "OK (20)",
@@ -42,7 +42,7 @@
         "retained_events": "CACHED (1)",
         "energy_desk": "OK (602)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "204727f29174da3f9aaa52301fa197bad70b395b5497a3fcafb02a0589addb96"
+        "wire_archive_sha256": "d94cf04065296b0d062fcee4ae54d1482c83c3ce4522d9d601a1c098f139402b"
     },
-    "manifestSignatureBase64": "MEUCIQDeUALH1DRCGDCyOScYANmedEfNn/ymw5s+4FRoJErM+QIgLSFInVlE7BxC/NsEjWo+50m+MZvaiM07MWq9ZWZjUDo="
+    "manifestSignatureBase64": "MEUCIDHMTTrBGiCQvR/iDodllDCi6RpL5JlyABUMPHxZDFO0AiEAxw/XYPrDEyZz1oxD9/fnHKuz4LTgTdusve7LE7CNZpM="
 }
