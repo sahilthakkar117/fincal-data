@@ -6,35 +6,35 @@ X-WR-CALNAME:FinCal U.S. Schedule
 BEGIN:VEVENT
 UID:eco:treasury_auction:2026-12-07:treasury_91282csb8_2026_12_07@fincal.ap
  p
-DTSTAMP:20261206T142914Z
-SEQUENCE:2
+DTSTAMP:20261207T075936Z
+SEQUENCE:3
 DTSTART:20261207T180000Z
-SUMMARY:3-Year U.S. Treasury auction
-DESCRIPTION:U.S. Treasury competitive auction close for 3-Year Note\; close
- ly watched for benchmark bond yields.\nTiming: 2026-12-07 01:00 PM New Yor
- k time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial link: https://www
- .treasurydirect.gov/auctions/upcoming/
+SUMMARY:3-year U.S. Treasury auction
+DESCRIPTION:The U.S. Treasury sells new 3-year notes. Weak or strong demand
+  can move bond yields and\, with them\, loan rates.\nTiming: 2026-12-07 01
+ :00 PM New York time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial lin
+ k: https://www.treasurydirect.gov/auctions/upcoming/
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:treasury_auction:2026-12-08:treasury_91282crx1_2026_12_08@fincal.ap
  p
-DTSTAMP:20261206T142914Z
-SEQUENCE:2
+DTSTAMP:20261207T075936Z
+SEQUENCE:3
 DTSTART:20261208T180000Z
-SUMMARY:9-Year 11-Month U.S. Treasury auction
-DESCRIPTION:U.S. Treasury competitive auction close for 9-Year 11-Month Not
- e\; closely watched for benchmark bond yields.\nTiming: 2026-12-08 01:00 P
- M New York time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial link: ht
- tps://www.treasurydirect.gov/auctions/upcoming/
+SUMMARY:10-year U.S. Treasury auction
+DESCRIPTION:The U.S. Treasury sells new 10-year notes. Weak or strong deman
+ d can move bond yields and\, with them\, loan rates.\nTiming: 2026-12-08 0
+ 1:00 PM New York time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial li
+ nk: https://www.treasurydirect.gov/auctions/upcoming/
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:trade_balance:2026-12-08:trade_balance_october_2026_2026_12_08@finc
  al.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261208T133000Z
 SUMMARY:U.S. trade balance
@@ -48,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:fomc_press_conference:2026-12-09:fomc_press_conference_2026_12_09@f
  incal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261209T193000Z
 SUMMARY:Fed chair press conference
@@ -61,7 +61,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:fomc_decision:2026-12-09:fomc_decision_2026_12_09@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261209T190000Z
 SUMMARY:U.S. interest rate decision
@@ -75,14 +75,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:treasury_auction:2026-12-10:treasury_912810uy2_2026_12_10@fincal.ap
  p
-DTSTAMP:20261206T142914Z
-SEQUENCE:2
+DTSTAMP:20261207T075936Z
+SEQUENCE:3
 DTSTART:20261210T180000Z
-SUMMARY:29-Year 11-Month U.S. Treasury auction
-DESCRIPTION:U.S. Treasury competitive auction close for 29-Year 11-Month Bo
- nd\; closely watched for benchmark bond yields.\nTiming: 2026-12-10 01:00 
- PM New York time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial link: h
- ttps://www.treasurydirect.gov/auctions/upcoming/
+SUMMARY:30-year U.S. Treasury auction
+DESCRIPTION:The U.S. Treasury sells new 30-year bonds. Weak or strong deman
+ d can move bond yields and\, with them\, loan rates.\nTiming: 2026-12-10 0
+ 1:00 PM New York time\nSource: U.S. Treasury (TreasuryDirect)\nOfficial li
+ nk: https://www.treasurydirect.gov/auctions/upcoming/
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 STATUS:CONFIRMED
 END:VEVENT
@@ -101,15 +101,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:jobless_claims:2026-12-10:claims_2026_12_10@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261210T133000Z
 SUMMARY:U.S. weekly jobless claims
 DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
- :30 AM New York time\nSource: St. Louis Fed (FRED)\nOfficial link: https:/
- /fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=year&vs=
- 2026-10-01
-URL:https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&vie
- w=year&vs=2026-10-01
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -127,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:retail_sales:2026-12-16:retail_sales_november_2026_2026_12_16@finca
  l.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261216T133000Z
 SUMMARY:U.S. retail sales
@@ -141,7 +139,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:housing_starts:2026-12-17:housing_starts_november_2026_2026_12_17@f
  incal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261217T133000Z
 SUMMARY:U.S. housing starts & permits
@@ -155,15 +153,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:jobless_claims:2026-12-17:claims_2026_12_17@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261217T133000Z
 SUMMARY:U.S. weekly jobless claims
 DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
- :30 AM New York time\nSource: St. Louis Fed (FRED)\nOfficial link: https:/
- /fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=year&vs=
- 2026-10-01
-URL:https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&vie
- w=year&vs=2026-10-01
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -180,7 +176,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2026-12-23:pce_income_2026_12_23@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -193,7 +189,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:durable_goods:2026-12-23:durable_goods_november_2026_2026_12_23@fin
  cal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. durable goods orders
@@ -206,7 +202,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2026-12-23:gdp_2026_12_23@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. growth report
@@ -219,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:new_home_sales:2026-12-23:new_home_sales_november_2026_2026_12_23@f
  incal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261223T150000Z
 SUMMARY:U.S. new home sales
@@ -233,20 +229,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:jobless_claims:2026-12-24:claims_2026_12_24@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261224T133000Z
 SUMMARY:U.S. weekly jobless claims
 DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
- :30 AM New York time\nSource: St. Louis Fed (FRED)\nOfficial link: https:/
- /fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=year&vs=
- 2026-10-01
-URL:https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&vie
- w=year&vs=2026-10-01
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:fomc_minutes:2026-12-30:fomc_minutes_2026_12_30@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20261230T190000Z
 SUMMARY:Federal Reserve meeting minutes
@@ -260,15 +254,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:jobless_claims:2026-12-31:claims_2026_12_31@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:1
+SEQUENCE:2
 DTSTART:20261231T133000Z
 SUMMARY:U.S. weekly jobless claims
 DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
- :30 AM New York time\nSource: St. Louis Fed (FRED)\nOfficial link: https:/
- /fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&view=year&vs=
- 2026-10-01
-URL:https://fred.stlouisfed.org/releases/calendar?rid=180&ve=2026-12-31&vie
- w=year&vs=2026-10-01
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-01-04:ism_mfg_2027_01_04@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270104T150000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -284,6 +290,20 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-01-06:ism_svc_2027_01_06@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270106T150000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:trade_balance:2027-01-07:bea_trade_2027_01_07@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -293,6 +313,18 @@ DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30
  AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
  s://www.bea.gov/news/schedule/next-year
 URL:https://www.bea.gov/news/schedule/next-year
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-01-07:claims_2027_01_07@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270107T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -344,6 +376,30 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-01-14:claims_2027_01_14@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270114T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-01-21:claims_2027_01_21@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270121T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-01-22:michigan_final_2027_01_22@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -356,22 +412,34 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-01-27:fed_decision_2027_01_27@fincal.app
+UID:eco:fomc_press_conference:2027-01-27:fomc_press_conference_2027_01_27@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+DTSTART:20270127T193000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-01-27:fed_decision_2027_01_27@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270127T190000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-01-27\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-01-28:pce_income_2027_01_28@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270128T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -383,7 +451,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-01-28:gdp_2027_01_28@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270128T133000Z
 SUMMARY:U.S. growth report
@@ -391,6 +459,32 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-01-28:claims_2027_01_28@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270128T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-02-01:ism_mfg_2027_02_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270201T150000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -406,6 +500,20 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-02-03:ism_svc_2027_02_03@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270203T150000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:trade_balance:2027-02-04:bea_trade_2027_02_04@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -415,6 +523,18 @@ DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30
  AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
  s://www.bea.gov/news/schedule/next-year
 URL:https://www.bea.gov/news/schedule/next-year
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-02-04:claims_2027_02_04@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270204T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -442,6 +562,18 @@ URL:https://www.bls.gov/schedule/news_release/cpi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-02-11:claims_2027_02_11@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270211T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-02-12:michigan_prelim_2027_02_12@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -466,8 +598,20 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-02-18:claims_2027_02_18@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270218T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-02-25:pce_income_2027_02_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270225T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -479,7 +623,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-02-25:gdp_2027_02_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270225T133000Z
 SUMMARY:U.S. growth report
@@ -487,6 +631,18 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-02-25:claims_2027_02_25@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270225T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -499,6 +655,46 @@ DESCRIPTION:The final consumer confidence reading for the month.\nTiming: 1
  0:00 AM New York time\nSource: University of Michigan\nOfficial link: http
  s://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-03-01:ism_mfg_2027_03_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270301T150000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-03-03:ism_svc_2027_03_03@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270303T150000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-03-04:claims_2027_03_04@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270304T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -550,6 +746,18 @@ URL:https://www.bls.gov/schedule/news_release/cpi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-03-11:claims_2027_03_11@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270311T133000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-03-12:michigan_prelim_2027_03_12@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -574,18 +782,42 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-03-17:fed_decision_2027_03_17@fincal.app
+UID:eco:fomc_press_conference:2027-03-17:fomc_press_conference_2027_03_17@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
+DTSTART:20270317T183000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-03-17:fed_decision_2027_03_17@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270317T180000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-03-17\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-03-18:claims_2027_03_18@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270318T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-03-25:michigan_final_2027_03_25@fincal.app
@@ -597,6 +829,18 @@ DESCRIPTION:The final consumer confidence reading for the month.\nTiming: 1
  0:00 AM New York time\nSource: University of Michigan\nOfficial link: http
  s://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-03-25:claims_2027_03_25@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270325T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -613,7 +857,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-03-31:pce_income_2027_03_31@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270331T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -625,7 +869,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-03-31:gdp_2027_03_31@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270331T123000Z
 SUMMARY:U.S. growth report
@@ -633,6 +877,32 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-04-01:ism_mfg_2027_04_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270401T140000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-04-01:claims_2027_04_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270401T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -648,6 +918,20 @@ URL:https://www.bls.gov/schedule/news_release/empsit.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-04-05:ism_svc_2027_04_05@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270405T140000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:trade_balance:2027-04-06:bea_trade_2027_04_06@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -657,6 +941,18 @@ DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30
  AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
  s://www.bea.gov/news/schedule/next-year
 URL:https://www.bea.gov/news/schedule/next-year
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-04-08:claims_2027_04_08@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270408T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -696,6 +992,30 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-04-15:claims_2027_04_15@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270415T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-04-22:claims_2027_04_22@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270422T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-04-23:michigan_final_2027_04_23@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -708,22 +1028,34 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-04-28:fed_decision_2027_04_28@fincal.app
+UID:eco:fomc_press_conference:2027-04-28:fomc_press_conference_2027_04_28@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270428
-DTEND;VALUE=DATE:20270429
+DTSTART:20270428T183000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-04-28:fed_decision_2027_04_28@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270428T180000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-04-28\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-04-29:pce_income_2027_04_29@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270429T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -735,7 +1067,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-04-29:gdp_2027_04_29@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270429T123000Z
 SUMMARY:U.S. growth report
@@ -743,6 +1075,32 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-04-29:claims_2027_04_29@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270429T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-05-03:ism_mfg_2027_05_03@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270503T140000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -758,6 +1116,20 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-05-05:ism_svc_2027_05_05@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270505T140000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:trade_balance:2027-05-05:bea_trade_2027_05_05@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -767,6 +1139,18 @@ DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30
  AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
  s://www.bea.gov/news/schedule/next-year
 URL:https://www.bea.gov/news/schedule/next-year
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-05-06:claims_2027_05_06@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270506T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -818,6 +1202,30 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-05-13:claims_2027_05_13@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270513T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-05-20:claims_2027_05_20@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270520T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-05-21:michigan_final_2027_05_21@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -831,7 +1239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-05-27:pce_income_2027_05_27@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270527T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -843,7 +1251,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-05-27:gdp_2027_05_27@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270527T123000Z
 SUMMARY:U.S. growth report
@@ -851,6 +1259,32 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-05-27:claims_2027_05_27@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270527T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-06-01:ism_mfg_2027_06_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270601T140000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -866,6 +1300,32 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-06-03:ism_svc_2027_06_03@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270603T140000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-06-03:claims_2027_06_03@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270603T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobs:2027-06-04:jobs_2027_06_04@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -878,18 +1338,30 @@ URL:https://www.bls.gov/schedule/news_release/empsit.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-06-09:fed_decision_2027_06_09@fincal.app
+UID:eco:fomc_press_conference:2027-06-09:fomc_press_conference_2027_06_09@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
+DTSTART:20270609T183000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-06-09:fed_decision_2027_06_09@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270609T180000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-06-09\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:trade_balance:2027-06-09:bea_trade_2027_06_09@fincal.app
@@ -913,6 +1385,18 @@ DESCRIPTION:How much prices changed for U.S. households.\nTiming: 8:30 AM N
  ew York time\nSource: Bureau of Labor Statistics\nOfficial link: https://w
  ww.bls.gov/schedule/news_release/cpi.htm
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-06-10:claims_2027_06_10@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270610T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -940,6 +1424,30 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:jobless_claims:2027-06-17:claims_2027_06_17@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270617T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-06-24:claims_2027_06_24@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270624T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-06-25:michigan_final_2027_06_25@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -953,7 +1461,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-06-25:pce_income_2027_06_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270625T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -965,7 +1473,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-06-25:gdp_2027_06_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270625T123000Z
 SUMMARY:U.S. growth report
@@ -988,6 +1496,32 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:ism_pmi:2027-07-01:ism_mfg_2027_07_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270701T140000Z
+SUMMARY:U.S. manufacturing survey
+DESCRIPTION:Factory orders\, employment and production.\nTiming: 10:00 AM N
+ ew York time\nSource: Institute for Supply Management\nOfficial link: http
+ s://www.ismworld.org/supply-management-news-and-reports/reports/rob-report
+ -calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:jobless_claims:2027-07-01:claims_2027_07_01@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270701T123000Z
+SUMMARY:U.S. weekly jobless claims
+DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
+ :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
+ ps://oui.doleta.gov/unemploy/claims.asp
+URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobs:2027-07-02:jobs_2027_07_02@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -997,6 +1531,20 @@ DESCRIPTION:Payroll growth and the unemployment rate.\nTiming: 8:30 AM New
  York time\nSource: Bureau of Labor Statistics\nOfficial link: https://www.
  bls.gov/schedule/news_release/empsit.htm
 URL:https://www.bls.gov/schedule/news_release/empsit.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:ism_pmi:2027-07-06:ism_svc_2027_07_06@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:1
+DTSTART:20270706T140000Z
+SUMMARY:U.S. services survey
+DESCRIPTION:Business activity\, orders and hiring in the services sector.\n
+ Timing: 10:00 AM New York time\nSource: Institute for Supply Management\nO
+ fficial link: https://www.ismworld.org/supply-management-news-and-reports/
+ reports/rob-report-calendar
+URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
+ -report-calendar
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1048,22 +1596,34 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-07-28:fed_decision_2027_07_28@fincal.app
+UID:eco:fomc_press_conference:2027-07-28:fomc_press_conference_2027_07_28@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
+DTSTART:20270728T183000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-07-28:fed_decision_2027_07_28@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270728T180000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-07-28\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-07-29:pce_income_2027_07_29@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270729T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1075,7 +1635,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-07-29:gdp_2027_07_29@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270729T123000Z
 SUMMARY:U.S. growth report
@@ -1171,7 +1731,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-08-25:pce_income_2027_08_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270825T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1183,7 +1743,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-08-25:gdp_2027_08_25@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270825T123000Z
 SUMMARY:U.S. growth report
@@ -1278,18 +1838,30 @@ URL:https://www.bls.gov/schedule/news_release/cpi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-09-15:fed_decision_2027_09_15@fincal.app
+UID:eco:fomc_press_conference:2027-09-15:fomc_press_conference_2027_09_15@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
+DTSTART:20270915T183000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-09-15:fed_decision_2027_09_15@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20270915T180000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-09-15\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-09-24:michigan_final_2027_09_24@fincal.app
@@ -1305,7 +1877,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-09-30:pce_income_2027_09_30@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270930T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1317,7 +1889,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-09-30:gdp_2027_09_30@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20270930T123000Z
 SUMMARY:U.S. growth report
@@ -1413,7 +1985,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-10-28:pce_income_2027_10_28@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271028T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1425,7 +1997,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-10-28:gdp_2027_10_28@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271028T123000Z
 SUMMARY:U.S. growth report
@@ -1508,18 +2080,30 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-11-17:fed_decision_2027_11_17@fincal.app
+UID:eco:fomc_press_conference:2027-11-17:fomc_press_conference_2027_11_17@f
+ incal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
-DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271118
+DTSTART:20271117T193000Z
+SUMMARY:Fed chair press conference
+DESCRIPTION:The Fed chair explains the decision and takes questions from re
+ porters.\nTiming: 2:30 PM New York time\nSource: Federal Reserve Board\nOf
+ ficial link: https://www.federalreserve.gov/monetarypolicy/fomccalendars.h
+ tm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:fomc_decision:2027-11-17:fed_decision_2027_11_17@fincal.app
+DTSTAMP:20261202T184500Z
+SEQUENCE:2
+DTSTART:20271117T190000Z
 SUMMARY:Fed interest rate decision
-DESCRIPTION:The last day of a meeting scheduled to include a policy decisio
- n.\nTiming: 2027-11-17\nSource: Federal Reserve Board\nOfficial link: http
- s://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
-URL:https://www.federalreserve.gov/newsevents/pressreleases/monetary2026111
- 2a.htm
-STATUS:TENTATIVE
+DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
+ 00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-11-19:michigan_final_2027_11_19@fincal.app
@@ -1535,7 +2119,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-11-24:pce_income_2027_11_24@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271124T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1547,7 +2131,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-11-24:gdp_2027_11_24@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271124T133000Z
 SUMMARY:U.S. growth report
@@ -1643,7 +2227,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-12-22:pce_income_2027_12_22@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271222T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1655,7 +2239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-12-22:gdp_2027_12_22@fincal.app
-DTSTAMP:20261206T142914Z
+DTSTAMP:20261207T075936Z
 SEQUENCE:1
 DTSTART:20271222T133000Z
 SUMMARY:U.S. growth report
