@@ -11,6 +11,6 @@ FinCal publishes financial event dates, source links and calendar subscriptions 
 
 Paste a subscription link into your calendar's “From URL” or “Subscribe” option to receive future updates. Your calendar provider sets the refresh interval.
 
-[FinCal 1.2 data](https://sahilthakkar117.github.io/fincal-data/v2/manifest.json) includes the energy desk. [Earlier versions](https://sahilthakkar117.github.io/fincal-data/manifest.json) use the root snapshot. Each manifest names its payload and reports which sources answered. Individual events carry their publisher, date precision and source link. Company listings and issuer notices have separate coverage.
+The app reads the [signed manifest](https://sahilthakkar117.github.io/fincal-data/v2/manifest.json). It names its payload and reports which sources answered. Individual events carry their publisher, date precision and source link. Company listings and issuer notices have separate coverage.
 
 The collector lives in the FinCal app repository. It polls on a schedule and publishes a normal Git commit. The production signing key stays in GitHub Actions. Government, exchange and issuer schedules can change after publication.
