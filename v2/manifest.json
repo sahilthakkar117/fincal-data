@@ -1,21 +1,21 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796690251103,
+    "generatedAtEpochMs": 1796699580090,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "d1bd5f00559bfa341e49581754a7d4d3e3abbc29b6c23feee2da24a0ed9dcc66",
-    "payloadSignatureBase64": "MEQCICve3+NkpoTCsiPMKwPFkbZ3oe/6bo+ZZOTf+kOnLBMJAiB0i6mvZIKhIUatZJrXJx5P2oiZy1O3AQKobhgRHz81KA==",
-    "payloadFileName": "snapshot-d1bd5f00559bfa341e49581754a7d4d3e3abbc29b6c23feee2da24a0ed9dcc66.json",
-    "eventCount": 1365,
+    "payloadSha256": "1f0768e9161304bb7dafd224bee627af3f99491f3c5d7796427418b03bd7e78b",
+    "payloadSignatureBase64": "MEQCIGKWADSyEmdjMT/8gdFnEYDOF9htOtvy+Czrqc0Xx9AVAiAdZEfc0lNw/Vku0D1FLYGwH0+tABZ3k5Z/fhZsjpkM6Q==",
+    "payloadFileName": "snapshot-1f0768e9161304bb7dafd224bee627af3f99491f3c5d7796427418b03bd7e78b.json",
+    "eventCount": 1366,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 53,
-    "checkedAtEpochMs": 1796690251103,
-    "contentChangedAtEpochMs": 1796690251103,
-    "payloadBytes": 1896057,
-    "semanticSha256": "ea4d73805038171ed113468d73fa8c0a6659786db4d2e458dd5fda14e736bb00",
+    "publicationSequence": 54,
+    "checkedAtEpochMs": 1796699580090,
+    "contentChangedAtEpochMs": 1796699580090,
+    "payloadBytes": 1896786,
+    "semanticSha256": "c6eecc8ee4e63fcbf5d60c0b69f51c7662303126f280ff53483c39554c7a74c1",
     "perSourceHealth": {
-        "nasdaq_directory": "OK (6360)",
+        "nasdaq_directory": "OK (6358)",
         "nasdaq_dividend_calendar": "OK (6/6 days, 181 records)",
         "issuers_ir": "OK (24/24)",
         "nasdaq_ca_105": "OK (7)",
@@ -25,7 +25,7 @@
         "gnw_earnings": "ERROR (403)",
         "reviewed_issuer_dates": "REVIEWED 2026-12-03 (14)",
         "nasdaq_ipo_calendar": "OK (2/2 months)",
-        "nasdaq_splits_calendar": "OK (15)",
+        "nasdaq_splits_calendar": "OK (17)",
         "iposcoop_calendar": "OK (2)",
         "nasdaq_earnings_calendar": "OK (65/65 days)",
         "bea_official": "OK (26)",
@@ -38,7 +38,7 @@
         "ulsd_nymex_calendar": "OK (43)",
         "energy_desk": "OK (602)",
         "ice_calendar_sha256": "e3fd24cf2507d0d91a0dd7569807ecbee0a3e13813b36d390426d9a0a40fb759",
-        "wire_archive_sha256": "e64698ede342f673264f0445135149c675b6bf5589f712bb9ffbf5069b8d12e7"
+        "wire_archive_sha256": "374b0f0034e2fd12b9420479fd3f383aabe98418973f68b40def805d61ebfdd4"
     },
-    "manifestSignatureBase64": "MEYCIQCu3GglQfMrJYXxq9djTqu46bmRNL5rMHuIjgrWTmy58QIhAP875XR4QVmMNuqIHb/T+/If8cqv5HMdQlqYxpE+9qS6"
+    "manifestSignatureBase64": "MEUCIQCG9ZxMTB0wtwp3Ra7HCD3EePKSomn9Q+nthEtbGrVsKwIgFy/orAeO0aTTkJyYkN5ziFM6Tk4PoToBYnJqhhPHvsM="
 }
