@@ -4,23 +4,9 @@ PRODID:-//FinCal//FinCal U.S. Schedule//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:FinCal U.S. Schedule
 BEGIN:VEVENT
-UID:eco:trade_balance:2026-12-08:trade_balance_october_2026_2026_12_08@finc
- al.app
-DTSTAMP:20261209T002307Z
-SEQUENCE:1
-DTSTART:20261208T133000Z
-SUMMARY:U.S. trade balance
-DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
-  buys from other countries.\nTiming: December 8\, 2026 8:30 AM Eastern Tim
- e\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/forei
- gn-trade/
-URL:https://www.census.gov/foreign-trade/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:eco:fomc_press_conference:2026-12-09:fomc_press_conference_2026_12_09@f
  incal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261209T193000Z
 SUMMARY:Fed chair press conference
@@ -33,7 +19,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:fomc_decision:2026-12-09:fomc_decision_2026_12_09@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261209T190000Z
 SUMMARY:U.S. interest rate decision
@@ -47,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:treasury_auction:2026-12-10:treasury_912810uy2_2026_12_10@fincal.ap
  p
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:3
 DTSTART:20261210T180000Z
 SUMMARY:30-year U.S. Treasury auction
@@ -97,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:retail_sales:2026-12-16:retail_sales_november_2026_2026_12_16@finca
  l.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261216T133000Z
 SUMMARY:U.S. retail sales
@@ -111,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:housing_starts:2026-12-17:housing_starts_november_2026_2026_12_17@f
  incal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261217T133000Z
 SUMMARY:U.S. housing starts & permits
@@ -148,7 +134,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2026-12-23:pce_income_2026_12_23@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -161,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:durable_goods:2026-12-23:durable_goods_november_2026_2026_12_23@fin
  cal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. durable goods orders
@@ -174,7 +160,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2026-12-23:gdp_2026_12_23@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261223T133000Z
 SUMMARY:U.S. growth report
@@ -187,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eco:new_home_sales:2026-12-23:new_home_sales_november_2026_2026_12_23@f
  incal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261223T150000Z
 SUMMARY:U.S. new home sales
@@ -212,7 +198,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:fomc_minutes:2026-12-30:fomc_minutes_2026_12_30@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20261230T190000Z
 SUMMARY:Federal Reserve meeting minutes
@@ -276,15 +262,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-01-07:bea_trade_2027_01_07@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-01-07:trade_balance_november_2026_2027_01_07@fin
+ cal.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270107T133000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: January 7\, 2027 8:30 AM Eastern Time
+ \nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreig
+ n-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -360,6 +348,34 @@ URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-01-15:retail_sales_december_2026_2027_01_15@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270115T133000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: January 15\, 2027 8:30 AM Eastern
+  Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/r
+ etail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-01-20:housing_starts_december_2026_2027_01_20@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270120T133000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: January 20\, 2027 8:30 AM Eastern Time\nS
+ ource: U.S. Census Bureau\nOfficial link: https://www.census.gov/construct
+ ion/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobless_claims:2027-01-21:claims_2027_01_21@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -398,9 +414,9 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-01-27:fed_decision_2027_01_27@fincal.app
+UID:eco:fomc_decision:2027-01-27:fomc_decision_2027_01_27@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270127T190000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
@@ -410,8 +426,36 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-01-27:durable_goods_december_2026_2027_01_27@fin
+ cal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270127T133000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: January 27\, 2027 8:30 AM Ea
+ stern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.
+ gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-01-27:new_home_sales_december_2026_2027_01_27@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270127T150000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: January 27\, 2027 10:00 AM Eastern Time\nSour
+ ce: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction
+ /nrs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-01-28:pce_income_2027_01_28@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270128T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -423,7 +467,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-01-28:gdp_2027_01_28@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270128T133000Z
 SUMMARY:U.S. growth report
@@ -486,15 +530,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-02-04:bea_trade_2027_02_04@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-02-04:trade_balance_december_2026_2027_02_04@fin
+ cal.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270204T133000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: February 4\, 2027 8:30 AM Eastern Tim
+ e\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/forei
+ gn-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -570,6 +616,34 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-02-17:retail_sales_january_2027_2027_02_17@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270217T133000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: February 17\, 2027 8:30 AM Easter
+ n Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/
+ retail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-02-18:housing_starts_january_2027_2027_02_18@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270218T133000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: February 18\, 2027 8:30 AM Eastern Time\n
+ Source: U.S. Census Bureau\nOfficial link: https://www.census.gov/construc
+ tion/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobless_claims:2027-02-18:claims_2027_02_18@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -582,8 +656,22 @@ URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-02-24:new_home_sales_january_2027_2027_02_24@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270224T150000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: February 24\, 2027 10:00 AM Eastern Time\nSou
+ rce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructio
+ n/nrs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-02-25:pce_income_2027_02_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270225T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -594,8 +682,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-02-25:durable_goods_january_2027_2027_02_25@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270225T133000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: February 25\, 2027 8:30 AM E
+ astern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census
+ .gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-02-25:gdp_2027_02_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270225T133000Z
 SUMMARY:U.S. growth report
@@ -694,15 +796,17 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-03-09:bea_trade_2027_03_09@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-03-09:trade_balance_january_2027_2027_03_09@finc
+ al.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270309T133000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: March 9\, 2027 8:30 AM Eastern Time\n
+ Source: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign-
+ trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -754,6 +858,20 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-03-16:retail_sales_february_2027_2027_03_16@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270316T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: March 16\, 2027 8:30 AM Eastern T
+ ime\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/ret
+ ail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:fomc_press_conference:2027-03-17:fomc_press_conference_2027_03_17@f
  incal.app
 DTSTAMP:20261202T184500Z
@@ -768,15 +886,29 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-03-17:fed_decision_2027_03_17@fincal.app
+UID:eco:fomc_decision:2027-03-17:fomc_decision_2027_03_17@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270317T180000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
  00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
  /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-03-17:housing_starts_february_2027_2027_03_17@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270317T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: March 17\, 2027 8:30 AM Eastern Time\nSou
+ rce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructio
+ n/nrc
+URL:https://www.census.gov/construction/nrc
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -792,6 +924,20 @@ URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-03-23:new_home_sales_february_2027_2027_03_23@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270323T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: March 23\, 2027 10:00 AM Eastern Time\nSource
+ : U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/n
+ rs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-03-25:michigan_final_2027_03_25@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -801,6 +947,20 @@ DESCRIPTION:The final consumer confidence reading for the month.\nTiming: 1
  0:00 AM New York time\nSource: University of Michigan\nOfficial link: http
  s://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:durable_goods:2027-03-25:durable_goods_february_2027_2027_03_25@fin
+ cal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270325T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: March 25\, 2027 8:30 AM East
+ ern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.go
+ v/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -829,7 +989,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-03-31:pce_income_2027_03_31@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270331T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -841,7 +1001,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-03-31:gdp_2027_03_31@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270331T123000Z
 SUMMARY:U.S. growth report
@@ -904,15 +1064,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-04-06:bea_trade_2027_04_06@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-04-06:trade_balance_february_2027_2027_04_06@fin
+ cal.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270406T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: April 6\, 2027 8:30 AM Eastern Time\n
+ Source: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign-
+ trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -976,6 +1138,34 @@ URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-04-16:retail_sales_march_2027_2027_04_16@fincal.a
+ pp
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270416T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: April 16\, 2027 8:30 AM Eastern T
+ ime\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/ret
+ ail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-04-20:housing_starts_march_2027_2027_04_20@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270420T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: April 20\, 2027 8:30 AM Eastern Time\nSou
+ rce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructio
+ n/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobless_claims:2027-04-22:claims_2027_04_22@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -1000,6 +1190,34 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-04-23:new_home_sales_march_2027_2027_04_23@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270423T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: April 23\, 2027 10:00 AM Eastern Time\nSource
+ : U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/n
+ rs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:durable_goods:2027-04-27:durable_goods_march_2027_2027_04_27@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270427T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: April 27\, 2027 8:30 AM East
+ ern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.go
+ v/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:fomc_press_conference:2027-04-28:fomc_press_conference_2027_04_28@f
  incal.app
 DTSTAMP:20261202T184500Z
@@ -1014,9 +1232,9 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-04-28:fed_decision_2027_04_28@fincal.app
+UID:eco:fomc_decision:2027-04-28:fomc_decision_2027_04_28@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270428T180000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
@@ -1027,7 +1245,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-04-29:pce_income_2027_04_29@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270429T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1039,7 +1257,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-04-29:gdp_2027_04_29@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270429T123000Z
 SUMMARY:U.S. growth report
@@ -1102,15 +1320,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-05-05:bea_trade_2027_05_05@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-05-05:trade_balance_march_2027_2027_05_05@fincal
+ .app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270505T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: May 5\, 2027 8:30 AM Eastern Time\nSo
+ urce: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign-tr
+ ade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1186,6 +1406,34 @@ URL:https://oui.doleta.gov/unemploy/claims.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-05-14:retail_sales_april_2027_2027_05_14@fincal.a
+ pp
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270514T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: May 14\, 2027 8:30 AM Eastern Tim
+ e\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/retai
+ l
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-05-18:housing_starts_april_2027_2027_05_18@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270518T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: May 18\, 2027 8:30 AM Eastern Time\nSourc
+ e: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/
+ nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobless_claims:2027-05-20:claims_2027_05_20@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -1210,8 +1458,22 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-05-25:new_home_sales_april_2027_2027_05_25@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270525T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: May 25\, 2027 10:00 AM Eastern Time\nSource: 
+ U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/nrs
+ /
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-05-27:pce_income_2027_05_27@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270527T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1222,8 +1484,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-05-27:durable_goods_april_2027_2027_05_27@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270527T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: May 27\, 2027 8:30 AM Easter
+ n Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/
+ manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-05-27:gdp_2027_05_27@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270527T123000Z
 SUMMARY:U.S. growth report
@@ -1324,9 +1600,9 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-06-09:fed_decision_2027_06_09@fincal.app
+UID:eco:fomc_decision:2027-06-09:fomc_decision_2027_06_09@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270609T180000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
@@ -1336,15 +1612,17 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-06-09:bea_trade_2027_06_09@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-06-09:trade_balance_april_2027_2027_06_09@fincal
+ .app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270609T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: June 9\, 2027 8:30 AM Eastern Time\nS
+ ource: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign-t
+ rade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1396,6 +1674,33 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-06-16:retail_sales_may_2027_2027_06_16@fincal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270616T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: June 16\, 2027 8:30 AM Eastern Ti
+ me\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/reta
+ il
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-06-17:housing_starts_may_2027_2027_06_17@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270617T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: June 17\, 2027 8:30 AM Eastern Time\nSour
+ ce: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction
+ /nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:jobless_claims:2027-06-17:claims_2027_06_17@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -1405,6 +1710,20 @@ DESCRIPTION:New and continuing claims for unemployment benefits.\nTiming: 8
  :30 AM New York time\nSource: U.S. Department of Labor\nOfficial link: htt
  ps://oui.doleta.gov/unemploy/claims.asp
 URL:https://oui.doleta.gov/unemploy/claims.asp
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-06-24:new_home_sales_may_2027_2027_06_24@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270624T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: June 24\, 2027 10:00 AM Eastern Time\nSource:
+  U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/nr
+ s/
+URL:https://www.census.gov/construction/nrs/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1433,7 +1752,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-06-25:pce_income_2027_06_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270625T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1444,8 +1763,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-06-25:durable_goods_may_2027_2027_06_25@fincal.a
+ pp
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270625T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: June 25\, 2027 8:30 AM Easte
+ rn Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov
+ /manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-06-25:gdp_2027_06_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270625T123000Z
 SUMMARY:U.S. growth report
@@ -1520,15 +1853,17 @@ URL:https://www.ismworld.org/supply-management-news-and-reports/reports/rob
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-07-07:bea_trade_2027_07_07@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-07-07:trade_balance_may_2027_2027_07_07@fincal.a
+ pp
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270707T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: July 7\, 2027 8:30 AM Eastern Time\nS
+ ource: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign-t
+ rade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1580,6 +1915,48 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-07-16:retail_sales_june_2027_2027_07_16@fincal.ap
+ p
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270716T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: July 16\, 2027 8:30 AM Eastern Ti
+ me\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/reta
+ il
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-07-20:housing_starts_june_2027_2027_07_20@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270720T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: July 20\, 2027 8:30 AM Eastern Time\nSour
+ ce: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction
+ /nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-07-26:new_home_sales_june_2027_2027_07_26@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270726T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: July 26\, 2027 10:00 AM Eastern Time\nSource:
+  U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/nr
+ s/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:fomc_press_conference:2027-07-28:fomc_press_conference_2027_07_28@f
  incal.app
 DTSTAMP:20261202T184500Z
@@ -1594,9 +1971,9 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-07-28:fed_decision_2027_07_28@fincal.app
+UID:eco:fomc_decision:2027-07-28:fomc_decision_2027_07_28@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270728T180000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
@@ -1606,8 +1983,22 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-07-28:durable_goods_june_2027_2027_07_28@fincal.
+ app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270728T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: July 28\, 2027 8:30 AM Easte
+ rn Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov
+ /manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-07-29:pce_income_2027_07_29@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270729T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1619,7 +2010,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-07-29:gdp_2027_07_29@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270729T123000Z
 SUMMARY:U.S. growth report
@@ -1654,15 +2045,17 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-08-05:bea_trade_2027_08_05@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-08-05:trade_balance_june_2027_2027_08_05@fincal.
+ app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270805T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: August 5\, 2027 8:30 AM Eastern Time\
+ nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreign
+ -trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1714,8 +2107,50 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-08-16:retail_sales_july_2027_2027_08_16@fincal.ap
+ p
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270816T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: August 16\, 2027 8:30 AM Eastern 
+ Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/re
+ tail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-08-17:housing_starts_july_2027_2027_08_17@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270817T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: August 17\, 2027 8:30 AM Eastern Time\nSo
+ urce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructi
+ on/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-08-24:new_home_sales_july_2027_2027_08_24@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270824T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: August 24\, 2027 10:00 AM Eastern Time\nSourc
+ e: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction/
+ nrs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-08-25:pce_income_2027_08_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270825T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1726,8 +2161,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-08-25:durable_goods_july_2027_2027_08_25@fincal.
+ app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270825T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: August 25\, 2027 8:30 AM Eas
+ tern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.g
+ ov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-08-25:gdp_2027_08_25@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270825T123000Z
 SUMMARY:U.S. growth report
@@ -1774,15 +2223,17 @@ URL:https://www.bls.gov/schedule/news_release/empsit.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-09-08:bea_trade_2027_09_08@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-09-08:trade_balance_july_2027_2027_09_08@fincal.
+ app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270908T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: September 8\, 2027 8:30 AM Eastern Ti
+ me\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/fore
+ ign-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1836,15 +2287,43 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-09-15:fed_decision_2027_09_15@fincal.app
+UID:eco:fomc_decision:2027-09-15:fomc_decision_2027_09_15@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20270915T180000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
  00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
  /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:retail_sales:2027-09-16:retail_sales_august_2027_2027_09_16@fincal.
+ app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270916T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: September 16\, 2027 8:30 AM Easte
+ rn Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov
+ /retail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-09-21:housing_starts_august_2027_2027_09_21@fin
+ cal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270921T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: September 21\, 2027 8:30 AM Eastern Time\
+ nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/constru
+ ction/nrc
+URL:https://www.census.gov/construction/nrc
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1860,8 +2339,36 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-09-24:new_home_sales_august_2027_2027_09_24@fin
+ cal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270924T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: September 24\, 2027 10:00 AM Eastern Time\nSo
+ urce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructi
+ on/nrs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:durable_goods:2027-09-27:durable_goods_august_2027_2027_09_27@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20270927T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: September 27\, 2027 8:30 AM 
+ Eastern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.censu
+ s.gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-09-30:pce_income_2027_09_30@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270930T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1873,7 +2380,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-09-30:gdp_2027_09_30@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20270930T123000Z
 SUMMARY:U.S. growth report
@@ -1896,15 +2403,17 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-10-06:bea_trade_2027_10_06@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-10-06:trade_balance_august_2027_2027_10_06@finca
+ l.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271006T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: October 6\, 2027 8:30 AM Eastern Time
+ \nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/foreig
+ n-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1956,6 +2465,34 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-10-15:retail_sales_september_2027_2027_10_15@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271015T123000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: October 15\, 2027 8:30 AM Eastern
+  Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/r
+ etail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-10-19:housing_starts_september_2027_2027_10_19@
+ fincal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271019T123000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: October 19\, 2027 8:30 AM Eastern Time\nS
+ ource: U.S. Census Bureau\nOfficial link: https://www.census.gov/construct
+ ion/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-10-22:michigan_final_2027_10_22@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -1968,8 +2505,36 @@ URL:https://data.sca.isr.umich.edu/fetchdoc.php?docid=81621
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:new_home_sales:2027-10-26:new_home_sales_september_2027_2027_10_26@
+ fincal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271026T140000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: October 26\, 2027 10:00 AM Eastern Time\nSour
+ ce: U.S. Census Bureau\nOfficial link: https://www.census.gov/construction
+ /nrs/
+URL:https://www.census.gov/construction/nrs/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:durable_goods:2027-10-27:durable_goods_september_2027_2027_10_27@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271027T123000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: October 27\, 2027 8:30 AM Ea
+ stern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.
+ gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:pce_income:2027-10-28:pce_income_2027_10_28@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271028T123000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -1981,7 +2546,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:gdp:2027-10-28:gdp_2027_10_28@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271028T123000Z
 SUMMARY:U.S. growth report
@@ -2004,15 +2569,17 @@ URL:https://www.bls.gov/schedule/news_release/jolts.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-11-04:bea_trade_2027_11_04@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-11-04:trade_balance_september_2027_2027_11_04@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271104T123000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: November 4\, 2027 8:30 AM Eastern Tim
+ e\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/forei
+ gn-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2064,6 +2631,20 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-11-16:retail_sales_october_2027_2027_11_16@fincal
+ .app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271116T133000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: November 16\, 2027 8:30 AM Easter
+ n Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/
+ retail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:fomc_press_conference:2027-11-17:fomc_press_conference_2027_11_17@f
  incal.app
 DTSTAMP:20261202T184500Z
@@ -2078,15 +2659,29 @@ URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:fomc_decision:2027-11-17:fed_decision_2027_11_17@fincal.app
+UID:eco:fomc_decision:2027-11-17:fomc_decision_2027_11_17@fincal.app
 DTSTAMP:20261202T184500Z
-SEQUENCE:2
+SEQUENCE:1
 DTSTART:20271117T190000Z
 SUMMARY:Fed interest rate decision
 DESCRIPTION:The Fed says whether it is changing interest rates.\nTiming: 2:
  00 PM New York time\nSource: Federal Reserve Board\nOfficial link: https:/
  /www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-11-17:housing_starts_october_2027_2027_11_17@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271117T133000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: November 17\, 2027 8:30 AM Eastern Time\n
+ Source: U.S. Census Bureau\nOfficial link: https://www.census.gov/construc
+ tion/nrc
+URL:https://www.census.gov/construction/nrc
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2103,7 +2698,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-11-24:pce_income_2027_11_24@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271124T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -2114,8 +2709,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-11-24:durable_goods_october_2027_2027_11_24@finc
+ al.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271124T133000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: November 24\, 2027 8:30 AM E
+ astern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census
+ .gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-11-24:gdp_2027_11_24@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271124T133000Z
 SUMMARY:U.S. growth report
@@ -2123,6 +2732,20 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-11-24:new_home_sales_october_2027_2027_11_24@fi
+ ncal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271124T150000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: November 24\, 2027 10:00 AM Eastern Time\nSou
+ rce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructio
+ n/nrs/
+URL:https://www.census.gov/construction/nrs/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2162,15 +2785,17 @@ URL:https://www.bls.gov/schedule/news_release/empsit.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:eco:trade_balance:2027-12-07:bea_trade_2027_12_07@fincal.app
-DTSTAMP:20261202T184500Z
+UID:eco:trade_balance:2027-12-07:trade_balance_october_2027_2027_12_07@finc
+ al.app
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271207T133000Z
 SUMMARY:U.S. trade balance
-DESCRIPTION:The difference between U.S. exports and imports.\nTiming: 8:30 
- AM New York time\nSource: Bureau of Economic Analysis\nOfficial link: http
- s://www.bea.gov/news/schedule/next-year
-URL:https://www.bea.gov/news/schedule/next-year
+DESCRIPTION:Measures the gap between what the U.S. sells abroad and what it
+  buys from other countries.\nTiming: December 7\, 2027 8:30 AM Eastern Tim
+ e\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/forei
+ gn-trade/
+URL:https://www.census.gov/foreign-trade/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -2198,6 +2823,34 @@ URL:https://www.bls.gov/schedule/news_release/ppi.htm
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:retail_sales:2027-12-15:retail_sales_november_2027_2027_12_15@finca
+ l.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271215T133000Z
+SUMMARY:U.S. retail sales
+DESCRIPTION:Monthly report of how much U.S. shoppers spent at stores\, rest
+ aurants\, and online retailers.\nTiming: December 15\, 2027 8:30 AM Easter
+ n Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census.gov/
+ retail
+URL:https://www.census.gov/retail
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:housing_starts:2027-12-16:housing_starts_november_2027_2027_12_16@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271216T133000Z
+SUMMARY:U.S. housing starts & permits
+DESCRIPTION:Tracks how many new U.S. homes builders broke ground on and rec
+ eived permits to build.\nTiming: December 16\, 2027 8:30 AM Eastern Time\n
+ Source: U.S. Census Bureau\nOfficial link: https://www.census.gov/construc
+ tion/nrc
+URL:https://www.census.gov/construction/nrc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:consumer_sentiment:2027-12-17:michigan_final_2027_12_17@fincal.app
 DTSTAMP:20261202T184500Z
 SEQUENCE:1
@@ -2211,7 +2864,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eco:pce_income:2027-12-22:pce_income_2027_12_22@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271222T133000Z
 SUMMARY:U.S. consumer spending & PCE
@@ -2222,8 +2875,22 @@ URL:https://www.bea.gov/news/schedule
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:durable_goods:2027-12-22:durable_goods_november_2027_2027_12_22@fin
+ cal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271222T133000Z
+SUMMARY:U.S. durable goods orders
+DESCRIPTION:Measures new factory orders for long-lasting U.S. items like ai
+ rcraft\, machinery\, and appliances.\nTiming: December 22\, 2027 8:30 AM E
+ astern Time\nSource: U.S. Census Bureau\nOfficial link: https://www.census
+ .gov/manufacturing/m3/
+URL:https://www.census.gov/manufacturing/m3/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:gdp:2027-12-22:gdp_2027_12_22@fincal.app
-DTSTAMP:20261209T002307Z
+DTSTAMP:20261209T215854Z
 SEQUENCE:1
 DTSTART:20271222T133000Z
 SUMMARY:U.S. growth report
@@ -2231,6 +2898,20 @@ DESCRIPTION:Measures how fast the U.S. economy grew or shrank over the quar
  ter.\nTiming: 8:30 AM New York time\nSource: Bureau of Economic Analysis (
  BEA)\nOfficial link: https://www.bea.gov/news/schedule
 URL:https://www.bea.gov/news/schedule
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:new_home_sales:2027-12-22:new_home_sales_november_2027_2027_12_22@f
+ incal.app
+DTSTAMP:20261209T215854Z
+SEQUENCE:1
+DTSTART:20271222T150000Z
+SUMMARY:U.S. new home sales
+DESCRIPTION:Monthly count of newly built single-family U.S. homes sold and 
+ median sale prices.\nTiming: December 22\, 2027 10:00 AM Eastern Time\nSou
+ rce: U.S. Census Bureau\nOfficial link: https://www.census.gov/constructio
+ n/nrs/
+URL:https://www.census.gov/construction/nrs/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
