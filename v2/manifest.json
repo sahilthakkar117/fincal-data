@@ -1,21 +1,21 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796866531717,
+    "generatedAtEpochMs": 1796877590037,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "7b96cad9bbe334cf65126417df89a3417372906e687962055655068cff914305",
-    "payloadSignatureBase64": "MEUCIEgvMOgyOpHS6WBSQ9bcotpjleBMY72Sh3Si8eRQvL5EAiEAqttm9iUy23JAv3SwF5KK+pvwjpBbYZsVO3SeC0l6ehA=",
-    "payloadFileName": "snapshot-7b96cad9bbe334cf65126417df89a3417372906e687962055655068cff914305.json",
+    "payloadSha256": "8afd9bdb4d4541ef43beff2edf442debf82e202e32dcfc404af73353be2922f9",
+    "payloadSignatureBase64": "MEUCIE/jB8saRAyrW9RQ6/Goj0Qu38HbI2LheUFCbxruEG6hAiEAgOIAOCrCBbEpsaIzg7svACKrhNL7KBIcKV/iugw5PKg=",
+    "payloadFileName": "snapshot-8afd9bdb4d4541ef43beff2edf442debf82e202e32dcfc404af73353be2922f9.json",
     "eventCount": 1452,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 58,
-    "checkedAtEpochMs": 1796866531717,
-    "contentChangedAtEpochMs": 1796866531717,
-    "payloadBytes": 1991586,
-    "semanticSha256": "32e319bbea6d74eabf7a3f907a38a94e5a6d11146a127dce83bd4cde86e176dd",
+    "publicationSequence": 59,
+    "checkedAtEpochMs": 1796877590037,
+    "contentChangedAtEpochMs": 1796877590037,
+    "payloadBytes": 1991505,
+    "semanticSha256": "6f3807f96d9d6ad844a5e06b56a9e5db8ad193a6d16df17bf4111a063322ad63",
     "perSourceHealth": {
-        "nasdaq_directory": "OK (6358)",
+        "nasdaq_directory": "OK (6357)",
         "nasdaq_dividend_calendar": "OK (6/6 days, 191 records)",
         "issuers_ir": "OK (24/24)",
         "nasdaq_ca_105": "OK (11)",
@@ -37,7 +37,7 @@
         "ulsd_nymex_calendar": "OK (43)",
         "energy_desk": "OK (602)",
         "ice_calendar_sha256": "3c1e912c1a7984c634263ad14326e7264bbdbc8827ddccdcd7d46de13a341820",
-        "wire_archive_sha256": "3367957cd4e0c351e91a5fb343a9c821e3ebf1a86e519419024bf12e4bda108c"
+        "wire_archive_sha256": "4dd21af9016c8383c5e4789e7cc28fb600429c89feb750b6d1033d95e3fecdee"
     },
-    "manifestSignatureBase64": "MEUCICT+SfK1Fuxxc+GLSIfCz9qOPPF9sAgdkjxxiMhVu32aAiEAqCrvPMjuQUCugIz6rbv2NAL44vPHToJyL6EnTyS1Njk="
+    "manifestSignatureBase64": "MEUCIA8Dnz3zpr+okewuyccU5gTmUulqT7UnGeRMccZdQRCVAiEAzG2OhJ02DzAcVaSdSf5Ibh6sSOJ8VmGlc+4gwa1BZmE="
 }
