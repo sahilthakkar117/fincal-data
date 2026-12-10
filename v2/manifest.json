@@ -1,22 +1,22 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1796853537183,
+    "generatedAtEpochMs": 1796866531717,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "48e75b4953e9a0b941497c2d57e7fc8fd03acf0b97ead10ca1fdba25bf6cb7fe",
-    "payloadSignatureBase64": "MEUCIFtqOGYhCPXzJJMmV5zTrCcoLgKLQOhwHheULq4K4OiPAiEAkyk8rpgy3UXmbOOBFGl7Az5lcWXi8Aaa1M7aTVhjpk8=",
-    "payloadFileName": "snapshot-48e75b4953e9a0b941497c2d57e7fc8fd03acf0b97ead10ca1fdba25bf6cb7fe.json",
+    "payloadSha256": "7b96cad9bbe334cf65126417df89a3417372906e687962055655068cff914305",
+    "payloadSignatureBase64": "MEUCIEgvMOgyOpHS6WBSQ9bcotpjleBMY72Sh3Si8eRQvL5EAiEAqttm9iUy23JAv3SwF5KK+pvwjpBbYZsVO3SeC0l6ehA=",
+    "payloadFileName": "snapshot-7b96cad9bbe334cf65126417df89a3417372906e687962055655068cff914305.json",
     "eventCount": 1452,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 57,
-    "checkedAtEpochMs": 1796853537183,
-    "contentChangedAtEpochMs": 1796853537183,
-    "payloadBytes": 1991099,
-    "semanticSha256": "e749f00f89e710c69c14d13d1fbd6cc42e059f8ac6b363fcf58fb9fe1ec3132e",
+    "publicationSequence": 58,
+    "checkedAtEpochMs": 1796866531717,
+    "contentChangedAtEpochMs": 1796866531717,
+    "payloadBytes": 1991586,
+    "semanticSha256": "32e319bbea6d74eabf7a3f907a38a94e5a6d11146a127dce83bd4cde86e176dd",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6358)",
-        "nasdaq_dividend_calendar": "OK (46/46 days, 191 records)",
+        "nasdaq_dividend_calendar": "OK (6/6 days, 191 records)",
         "issuers_ir": "OK (24/24)",
         "nasdaq_ca_105": "OK (11)",
         "prn_earnings": "OK (20)",
@@ -37,7 +37,7 @@
         "ulsd_nymex_calendar": "OK (43)",
         "energy_desk": "OK (602)",
         "ice_calendar_sha256": "3c1e912c1a7984c634263ad14326e7264bbdbc8827ddccdcd7d46de13a341820",
-        "wire_archive_sha256": "d07700bb9a8925bb9106f9c3b4f8daf7f48547ae418b1b8e5d5ba6f27e39b2e5"
+        "wire_archive_sha256": "3367957cd4e0c351e91a5fb343a9c821e3ebf1a86e519419024bf12e4bda108c"
     },
-    "manifestSignatureBase64": "MEUCICa1uQcORfVkSEzt2YvJecGoDGG7wn0qgKsF1CPgUJpnAiEAoAFArA+E1byPQjjoKJ9zhoHPwuS2GYlxtLEntzvogkE="
+    "manifestSignatureBase64": "MEUCICT+SfK1Fuxxc+GLSIfCz9qOPPF9sAgdkjxxiMhVu32aAiEAqCrvPMjuQUCugIz6rbv2NAL44vPHToJyL6EnTyS1Njk="
 }
