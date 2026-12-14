@@ -1,23 +1,23 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1797156227222,
+    "generatedAtEpochMs": 1797215648530,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "2416700cc196ff205c075b03c8d1ec3720223d9c215dd9b6d1bf2729d5ee29f3",
-    "payloadSignatureBase64": "MEUCIQC3u2ShYXN9+/zg7bgWD+dS1BUFjGotKHsgl5qTolQ5cAIgKx5I4LeSASqp3KAd1C6RxJYDCN3+ivRm4wgEBMb2FuI=",
-    "payloadFileName": "snapshot-2416700cc196ff205c075b03c8d1ec3720223d9c215dd9b6d1bf2729d5ee29f3.json",
+    "payloadSha256": "8127749929c1f83f0e0f6c7488cb40df80ad4cb100555685e4e051658bbb05e2",
+    "payloadSignatureBase64": "MEUCIG4b7ZY696LqkoTJAuvfseTwZMpjA4xwgACTa0EBDhLHAiEAyhEJt2vlXH7saZn6MRWWpnFCeeKz+mJdyZffQRHPR9M=",
+    "payloadFileName": "snapshot-8127749929c1f83f0e0f6c7488cb40df80ad4cb100555685e4e051658bbb05e2.json",
     "eventCount": 1726,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 66,
-    "checkedAtEpochMs": 1797156227222,
-    "contentChangedAtEpochMs": 1797156227222,
+    "publicationSequence": 67,
+    "checkedAtEpochMs": 1797215648530,
+    "contentChangedAtEpochMs": 1797215648530,
     "payloadBytes": 2303667,
-    "semanticSha256": "f6ebd40f09d3eb61ec5401018f8943205d317b9747a33ee8cd2e901f2c7fd7bc",
+    "semanticSha256": "5bfdb08c2eb6cf5c062285aafd52a1eba3f363204751e88769b3e93674960454",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6352)",
         "india_directory": "OK (110)",
-        "nasdaq_dividend_calendar": "OK (46/46 days, 208 records)",
+        "nasdaq_dividend_calendar": "OK (6/6 days, 208 records)",
         "nse_holidays": "OK (16)",
         "bse_corporate": "ERROR (403)",
         "nse_corporate": "OK (7 filings, 1 total INR divs)",
@@ -37,7 +37,7 @@
         "fed_fomc": "OK (3)",
         "treasury_auctions": "OK (3)",
         "reviewed_macro_dates": "REVIEWED 2026-12-02 (134)",
-        "rbi_rss": "ERROR (406)",
+        "rbi_rss": "OK (10 items, 0 MPC)",
         "india_macro": "OK (22)",
         "india_fno": "OK (20)",
         "cme_group_calendar": "OK (59)",
@@ -47,7 +47,7 @@
         "macro_outcomes": "OK (4 attached)",
         "energy_desk": "OK (603)",
         "ice_calendar_sha256": "3c1e912c1a7984c634263ad14326e7264bbdbc8827ddccdcd7d46de13a341820",
-        "wire_archive_sha256": "2189615f2d330fac12ff3109437425bacff48ce542e5230dc8d20315d4b30820"
+        "wire_archive_sha256": "0c795c2dc7ac5527c10cad51b5d8db3a1b1a5467d62c31fa05cab8b95c6e72aa"
     },
-    "manifestSignatureBase64": "MEUCIQDhdzKUfES1BgnXYTHVpfzdWL3CcV8zp24Xd0JSDz0pegIgHXgHuYKA2vqt99btd82HtYzVoBF1oKljizKlpQ2sBq8="
+    "manifestSignatureBase64": "MEUCIHOEhQAUaCXwAmBTbNfQbaGZLktXVvbwTbFOMpVIJp52AiEA0dDBUMa20BVqoclMzg+jtSw4/wUJaE2AZglZIfyJW24="
 }
