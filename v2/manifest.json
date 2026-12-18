@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1797542567416,
+    "generatedAtEpochMs": 1797555635119,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "968e3b46cebfc8c342e360b0c307fa5c9a3791003973b778f9dd4f40552bfb11",
-    "payloadSignatureBase64": "MEUCIQCLWoZf3jixCkJhyGyaTf1FjjXjXMOk+QlSfMy1xwIJWgIgOehjrkSZMlhQwKFFOXkX2h2Lxetjf+ItG2GN4QDidw8=",
-    "payloadFileName": "snapshot-968e3b46cebfc8c342e360b0c307fa5c9a3791003973b778f9dd4f40552bfb11.json",
+    "payloadSha256": "df6e8b410866343e96191d915b0a52d4de7ab3ec28cb4b190f448828870efb0b",
+    "payloadSignatureBase64": "MEQCIDetQDnyN/Lq90Qdb7eYnlcBkDU+LR8Icsg0FrUE40k4AiAjgDEn2ptcaENSkbsJsi0/XZTOLk/ciYE3g06CeyTDyQ==",
+    "payloadFileName": "snapshot-df6e8b410866343e96191d915b0a52d4de7ab3ec28cb4b190f448828870efb0b.json",
     "eventCount": 1809,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 76,
-    "checkedAtEpochMs": 1797542567416,
-    "contentChangedAtEpochMs": 1797542567416,
-    "payloadBytes": 2375474,
-    "semanticSha256": "0cb360ce71c3e8307b7d64a7c18be8ea335f14b436ee3bbeed37b0ad691b903d",
+    "publicationSequence": 77,
+    "checkedAtEpochMs": 1797555635119,
+    "contentChangedAtEpochMs": 1797555635119,
+    "payloadBytes": 2375821,
+    "semanticSha256": "5f3ea18a307baadc78abd3b9cb57f2bad65ea527be59050db06b675dccd44bcb",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6348)",
         "india_directory": "OK (110)",
@@ -47,7 +47,7 @@
         "macro_outcomes": "OK (5 attached)",
         "energy_desk": "OK (605)",
         "ice_calendar_sha256": "eaad9d5a7da8b089722ddaba7ed5b9795474aa042128a6498b28c44afc0f411d",
-        "wire_archive_sha256": "b46bb61a3da92bcd597bf9623aa4e545905be4bd422af34fc9bd181c5a91c22f"
+        "wire_archive_sha256": "cf02c4d8420f9aa8619cbff704bb2c050baeb21dce884fe46b4dfd2d579994e4"
     },
-    "manifestSignatureBase64": "MEQCH3kYElDCOCnXJpkVKdP2T/jCk4hluFRxNDF6dLjZLrQCIQDgYSrJ+jFvgLs0aFMKnwce8rAv8vb3j0j2FlgrwTsorA=="
+    "manifestSignatureBase64": "MEUCIB6drJJIjHZqM+Cb+vNU1YCSBbFgHDaU85kaQh/YUMI2AiEA1TlX4LYaqlndjKvPBTusl+cXW31kEYvLyJmQ775jGpM="
 }
