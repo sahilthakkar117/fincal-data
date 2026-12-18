@@ -1,19 +1,19 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1797555635119,
+    "generatedAtEpochMs": 1797557590514,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "df6e8b410866343e96191d915b0a52d4de7ab3ec28cb4b190f448828870efb0b",
-    "payloadSignatureBase64": "MEQCIDetQDnyN/Lq90Qdb7eYnlcBkDU+LR8Icsg0FrUE40k4AiAjgDEn2ptcaENSkbsJsi0/XZTOLk/ciYE3g06CeyTDyQ==",
-    "payloadFileName": "snapshot-df6e8b410866343e96191d915b0a52d4de7ab3ec28cb4b190f448828870efb0b.json",
+    "payloadSha256": "a015255374f75f8688bd48a20500abb8669812047aa92a46f2c805bfb8a8122b",
+    "payloadSignatureBase64": "MEQCIFBxlma2iuUUmH3dLumLfxB+NDLTVt7lxF2jQTNfH0REAiAG4RHpmSksOGVxVvNqT3hRJV1il9iparawpGdAN051nw==",
+    "payloadFileName": "snapshot-a015255374f75f8688bd48a20500abb8669812047aa92a46f2c805bfb8a8122b.json",
     "eventCount": 1809,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 77,
-    "checkedAtEpochMs": 1797555635119,
-    "contentChangedAtEpochMs": 1797555635119,
-    "payloadBytes": 2375821,
-    "semanticSha256": "5f3ea18a307baadc78abd3b9cb57f2bad65ea527be59050db06b675dccd44bcb",
+    "publicationSequence": 78,
+    "checkedAtEpochMs": 1797557590514,
+    "contentChangedAtEpochMs": 1797557590514,
+    "payloadBytes": 2375691,
+    "semanticSha256": "34084f74b2714846dec6c1d767b0bb5c640d4fd4a1c6aac55710e79ab969b7d3",
     "perSourceHealth": {
         "nasdaq_directory": "OK (6348)",
         "india_directory": "OK (110)",
@@ -37,7 +37,7 @@
         "fed_fomc": "OK (3)",
         "treasury_auctions": "OK (3)",
         "reviewed_macro_dates": "REVIEWED 2026-12-02 (136)",
-        "rbi_rss": "OK (10 items, 0 MPC)",
+        "rbi_rss": "ERROR (406)",
         "india_macro": "OK (22)",
         "india_fno": "OK (20)",
         "cme_group_calendar": "OK (64)",
@@ -47,7 +47,7 @@
         "macro_outcomes": "OK (5 attached)",
         "energy_desk": "OK (605)",
         "ice_calendar_sha256": "eaad9d5a7da8b089722ddaba7ed5b9795474aa042128a6498b28c44afc0f411d",
-        "wire_archive_sha256": "cf02c4d8420f9aa8619cbff704bb2c050baeb21dce884fe46b4dfd2d579994e4"
+        "wire_archive_sha256": "7125750a7d05d18aa099dd4e656c4737dd6bba56513c1b624582084c5cc9ae03"
     },
-    "manifestSignatureBase64": "MEUCIB6drJJIjHZqM+Cb+vNU1YCSBbFgHDaU85kaQh/YUMI2AiEA1TlX4LYaqlndjKvPBTusl+cXW31kEYvLyJmQ775jGpM="
+    "manifestSignatureBase64": "MEQCIExaQx6yCI/BbPJIupGK8ugpAWtmZ12illO9wMyUovBBAiAVLHL9JL9YsDEy/PWpXoDjMvoS2KSPs+Qco3gcBdHE+g=="
 }
