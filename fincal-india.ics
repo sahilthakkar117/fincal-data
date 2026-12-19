@@ -4,6 +4,515 @@ PRODID:-//FinCal//FinCal U.S. Schedule//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:FinCal India Markets
 BEGIN:VEVENT
+UID:earn:TECHM.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Tech Mahindra earnings (TECHM.NS)
+DESCRIPTION:Tech Mahindra (TECHM) reported Q2 FY27 on 2026-10-15: Quarterly
+  results published\; stock moved +8.5%.\nTiming: Reported 2026-10-15\nTrac
+ k record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial l
+ ink: https://www.nseindia.com/get-quotes/equity?symbol=TECHM
+URL:https://www.nseindia.com/get-quotes/equity?symbol=TECHM
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:WIPRO.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Wipro earnings (WIPRO.NS)
+DESCRIPTION:Wipro (WIPRO) reported Q2 FY27 on 2026-10-15: Quarterly results
+  published\; stock moved +6.0%.\nTiming: Reported 2026-10-15\nTrack record
+ : Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
+ ps://www.nseindia.com/get-quotes/equity?symbol=WIPRO
+URL:https://www.nseindia.com/get-quotes/equity?symbol=WIPRO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:AXISBANK.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Axis Bank earnings (AXISBANK.NS)
+DESCRIPTION:Axis Bank (AXISBANK) reported Q2 FY27 on 2026-10-17: Quarterly 
+ results published\; stock moved -4.2%.\nTiming: Reported 2026-10-17\nTrack
+  record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=AXISBANK
+URL:https://www.nseindia.com/get-quotes/equity?symbol=AXISBANK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:HDFCBANK.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:HDFC Bank earnings (HDFCBANK.NS)
+DESCRIPTION:HDFC Bank (HDFCBANK) reported Q2 FY27 on 2026-10-17: Quarterly 
+ results published\; stock moved -0.7%.\nTiming: Reported 2026-10-17\nTrack
+  record: Rose 0 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=HDFCBANK
+URL:https://www.nseindia.com/get-quotes/equity?symbol=HDFCBANK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ICICIBANK.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ICICI Bank earnings (ICICIBANK.NS)
+DESCRIPTION:ICICI Bank (ICICIBANK) reported Q2 FY27 on 2026-10-17: Quarterl
+ y results published\; stock moved +0.3%.\nTiming: Reported 2026-10-17\nTra
+ ck record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial 
+ link: https://www.nseindia.com/get-quotes/equity?symbol=ICICIBANK
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ICICIBANK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:BAJFINANCE.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Bajaj Finance earnings (BAJFINANCE.NS)
+DESCRIPTION:Bajaj Finance (BAJFINANCE) reported Q2 FY27 on 2026-10-19: Quar
+ terly results published\; stock moved -3.3%.\nTiming: Reported 2026-10-19\
+ nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=BAJFINANCE
+URL:https://www.nseindia.com/get-quotes/equity?symbol=BAJFINANCE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ULTRACEMCO.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:UltraTech Cement earnings (ULTRACEMCO.NS)
+DESCRIPTION:UltraTech Cement (ULTRACEMCO) reported Q2 FY27 on 2026-10-19: Q
+ uarterly results published\; stock moved +1.9%.\nTiming: Reported 2026-10-
+ 19\nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOf
+ ficial link: https://www.nseindia.com/get-quotes/equity?symbol=ULTRACEMCO
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ULTRACEMCO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ETERNAL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Eternal (Zomato) earnings (ETERNAL.NS)
+DESCRIPTION:Eternal (Zomato) (ETERNAL) reported Q2 FY27 on 2026-10-21: Quar
+ terly results published\; stock moved -2.5%.\nTiming: Reported 2026-10-21\
+ nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=ETERNAL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ETERNAL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:COFORGE.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Coforge earnings (COFORGE.NS)
+DESCRIPTION:Coforge (COFORGE) reported Q2 FY27 on 2026-10-23: Quarterly res
+ ults published\; stock moved +4.9%.\nTiming: Reported 2026-10-23\nTrack re
+ cord: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link:
+  https://www.nseindia.com/get-quotes/equity?symbol=COFORGE
+URL:https://www.nseindia.com/get-quotes/equity?symbol=COFORGE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:INFY.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Infosys (NSE) earnings (INFY.NS)
+DESCRIPTION:Infosys (NSE) (INFY) reported Q2 FY27 on 2026-10-23: Quarterly 
+ results published\; stock moved +1.1%.\nTiming: Reported 2026-10-23\nTrack
+  record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=INFY
+URL:https://www.nseindia.com/get-quotes/equity?symbol=INFY
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:JSWSTEEL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:JSW Steel earnings (JSWSTEEL.NS)
+DESCRIPTION:JSW Steel (JSWSTEEL) reported Q2 FY27 on 2026-10-23: Quarterly 
+ results published\; stock moved +6.3%.\nTiming: Reported 2026-10-23\nTrack
+  record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=JSWSTEEL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=JSWSTEEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:KOTAKBANK.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Kotak Mahindra Bank earnings (KOTAKBANK.NS)
+DESCRIPTION:Kotak Mahindra Bank (KOTAKBANK) reported Q2 FY27 on 2026-10-24:
+  Quarterly results published\; stock moved +2.4%.\nTiming: Reported 2026-1
+ 0-24\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\n
+ Official link: https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBANK
+URL:https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBANK
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:LT.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Larsen & Toubro earnings (LT.NS)
+DESCRIPTION:Larsen & Toubro (LT) reported Q2 FY27 on 2026-10-27: Quarterly 
+ results published\; stock moved +3.7%.\nTiming: Reported 2026-10-27\nTrack
+  record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=LT
+URL:https://www.nseindia.com/get-quotes/equity?symbol=LT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:MARUTI.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Maruti Suzuki India earnings (MARUTI.NS)
+DESCRIPTION:Maruti Suzuki India (MARUTI) reported Q2 FY27 on 2026-10-27: Qu
+ arterly results published\; stock moved +1.1%.\nTiming: Reported 2026-10-2
+ 7\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOff
+ icial link: https://www.nseindia.com/get-quotes/equity?symbol=MARUTI
+URL:https://www.nseindia.com/get-quotes/equity?symbol=MARUTI
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ADANIENT.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Adani Enterprises earnings (ADANIENT.NS)
+DESCRIPTION:Adani Enterprises (ADANIENT) reported Q2 FY27 on 2026-10-28: Qu
+ arterly results published\; stock moved +5.2%.\nTiming: Reported 2026-10-2
+ 8\nTrack record: Rose 4 of last 4 earnings\nSource: NSE India Filings\nOff
+ icial link: https://www.nseindia.com/get-quotes/equity?symbol=ADANIENT
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ADANIENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ADANIPORTS.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Adani Ports and SEZ earnings (ADANIPORTS.NS)
+DESCRIPTION:Adani Ports and SEZ (ADANIPORTS) reported Q2 FY27 on 2026-10-28
+ : Quarterly results published\; stock moved +6.3%.\nTiming: Reported 2026-
+ 10-28\nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\
+ nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=ADANIPOR
+ TS
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ADANIPORTS
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:HINDUNILVR.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Hindustan Unilever earnings (HINDUNILVR.NS)
+DESCRIPTION:Hindustan Unilever (HINDUNILVR) reported Q2 FY27 on 2026-10-28:
+  Quarterly results published\; stock moved +2.3%.\nTiming: Reported 2026-1
+ 0-28\nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\n
+ Official link: https://www.nseindia.com/get-quotes/equity?symbol=HINDUNILV
+ R
+URL:https://www.nseindia.com/get-quotes/equity?symbol=HINDUNILVR
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ASIANPAINT.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Asian Paints earnings (ASIANPAINT.NS)
+DESCRIPTION:Asian Paints (ASIANPAINT) reported Q2 FY27 on 2026-10-29: Quart
+ erly results published\; stock moved +0.8%.\nTiming: Reported 2026-10-29\n
+ Track record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOffici
+ al link: https://www.nseindia.com/get-quotes/equity?symbol=ASIANPAINT
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ASIANPAINT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:COALINDIA.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Coal India earnings (COALINDIA.NS)
+DESCRIPTION:Coal India (COALINDIA) reported Q2 FY27 on 2026-10-29: Quarterl
+ y results published\; stock moved -1.0%.\nTiming: Reported 2026-10-29\nTra
+ ck record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial 
+ link: https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA
+URL:https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:INDIGO.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:InterGlobe Aviation (IndiGo) earnings (INDIGO.NS)
+DESCRIPTION:InterGlobe Aviation (IndiGo) (INDIGO) reported Q2 FY27 on 2026-
+ 10-29: Quarterly results published\; stock moved +4.3%.\nTiming: Reported 
+ 2026-10-29\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Fil
+ ings\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=IND
+ IGO
+URL:https://www.nseindia.com/get-quotes/equity?symbol=INDIGO
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:TRENT.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Trent earnings (TRENT.NS)
+DESCRIPTION:Trent (TRENT) reported Q2 FY27 on 2026-10-29: Quarterly results
+  published\; stock moved +5.4%.\nTiming: Reported 2026-10-29\nTrack record
+ : Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
+ ps://www.nseindia.com/get-quotes/equity?symbol=TRENT
+URL:https://www.nseindia.com/get-quotes/equity?symbol=TRENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:BEL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Bharat Electronics earnings (BEL.NS)
+DESCRIPTION:Bharat Electronics (BEL) reported Q2 FY27 on 2026-10-30: Quarte
+ rly results published\; stock moved +1.8%.\nTiming: Reported 2026-10-30\nT
+ rack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficia
+ l link: https://www.nseindia.com/get-quotes/equity?symbol=BEL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=BEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:RELIANCE.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Reliance Industries earnings (RELIANCE.NS)
+DESCRIPTION:Reliance Industries (RELIANCE) reported Q2 FY27 on 2026-10-30: 
+ Quarterly results published\; stock moved +11.6%.\nTiming: Reported 2026-1
+ 0-30\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\n
+ Official link: https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE
+URL:https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:SUNPHARMA.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Sun Pharmaceutical earnings (SUNPHARMA.NS)
+DESCRIPTION:Sun Pharmaceutical (SUNPHARMA) reported Q2 FY27 on 2026-10-30: 
+ Quarterly results published\; stock moved -0.4%.\nTiming: Reported 2026-10
+ -30\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nO
+ fficial link: https://www.nseindia.com/get-quotes/equity?symbol=SUNPHARMA
+URL:https://www.nseindia.com/get-quotes/equity?symbol=SUNPHARMA
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:NTPC.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:NTPC earnings (NTPC.NS)
+DESCRIPTION:NTPC (NTPC) reported Q2 FY27 on 2026-10-31: Quarterly results p
+ ublished\; stock moved +2.1%.\nTiming: Reported 2026-10-31\nTrack record: 
+ Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https
+ ://www.nseindia.com/get-quotes/equity?symbol=NTPC
+URL:https://www.nseindia.com/get-quotes/equity?symbol=NTPC
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:POWERGRID.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Power Grid Corp of India earnings (POWERGRID.NS)
+DESCRIPTION:Power Grid Corp of India (POWERGRID) reported Q2 FY27 on 2026-1
+ 1-01: Quarterly results published\; stock moved -3.0%.\nTiming: Reported 2
+ 026-11-01\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Fili
+ ngs\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=POWE
+ RGRID
+URL:https://www.nseindia.com/get-quotes/equity?symbol=POWERGRID
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ITC.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:ITC earnings (ITC.NS)
+DESCRIPTION:ITC (ITC) reported Q2 FY27 on 2026-11-02: Quarterly results pub
+ lished\; stock moved +2.8%.\nTiming: Reported 2026-11-02\nTrack record: Ro
+ se 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https:/
+ /www.nseindia.com/get-quotes/equity?symbol=ITC
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ITC
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:SBIN.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:State Bank of India earnings (SBIN.NS)
+DESCRIPTION:State Bank of India (SBIN) reported Q2 FY27 on 2026-11-03: Quar
+ terly results published\; stock moved -1.7%.\nTiming: Reported 2026-11-03\
+ nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=SBIN
+URL:https://www.nseindia.com/get-quotes/equity?symbol=SBIN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:BSE.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:BSE earnings (BSE.NS)
+DESCRIPTION:BSE (BSE) reported Q2 FY27 on 2026-11-04: Quarterly results pub
+ lished\; stock moved +5.2%.\nTiming: Reported 2026-11-04\nTrack record: Ro
+ se 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https:/
+ /www.nseindia.com/get-quotes/equity?symbol=BSE
+URL:https://www.nseindia.com/get-quotes/equity?symbol=BSE
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:BHARTIARTL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Bharti Airtel earnings (BHARTIARTL.NS)
+DESCRIPTION:Bharti Airtel (BHARTIARTL) reported Q2 FY27 on 2026-11-05: Quar
+ terly results published\; stock moved +2.5%.\nTiming: Reported 2026-11-05\
+ nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=BHARTIARTL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=BHARTIARTL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:%c2f934e0079cc95001b61451b3e1196724844d5f41ae5164274ac67cd9382fad@finca
+ l.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Mahindra & Mahindra earnings (M&M.NS)
+DESCRIPTION:Mahindra & Mahindra (M&M) reported Q2 FY27 on 2026-11-05: Quart
+ erly results published\; stock moved +5.1%.\nTiming: Reported 2026-11-05\n
+ Track record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffici
+ al link: https://www.nseindia.com/get-quotes/equity?symbol=M&M
+URL:https://www.nseindia.com/get-quotes/equity?symbol=M&M
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:ONGC.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Oil & Natural Gas earnings (ONGC.NS)
+DESCRIPTION:Oil & Natural Gas (ONGC) reported Q2 FY27 on 2026-11-05: Quarte
+ rly results published\; stock moved +0.8%.\nTiming: Reported 2026-11-05\nT
+ rack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficia
+ l link: https://www.nseindia.com/get-quotes/equity?symbol=ONGC
+URL:https://www.nseindia.com/get-quotes/equity?symbol=ONGC
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:TITAN.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Titan earnings (TITAN.NS)
+DESCRIPTION:Titan (TITAN) reported Q2 FY27 on 2026-11-05: Quarterly results
+  published\; stock moved +3.4%.\nTiming: Reported 2026-11-05\nTrack record
+ : Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
+ ps://www.nseindia.com/get-quotes/equity?symbol=TITAN
+URL:https://www.nseindia.com/get-quotes/equity?symbol=TITAN
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:BOSCHLTD.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Bosch India earnings (BOSCHLTD.NS)
+DESCRIPTION:Bosch India (BOSCHLTD) reported Q2 FY27 on 2026-11-06: Quarterl
+ y results published\; stock moved -2.3%.\nTiming: Reported 2026-11-06\nTra
+ ck record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial 
+ link: https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
+URL:https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:TATASTEEL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Tata Steel earnings (TATASTEEL.NS)
+DESCRIPTION:Tata Steel (TATASTEEL) reported Q2 FY27 on 2026-11-07: Quarterl
+ y results published\; stock moved -0.8%.\nTiming: Reported 2026-11-07\nTra
+ ck record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial 
+ link: https://www.nseindia.com/get-quotes/equity?symbol=TATASTEEL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=TATASTEEL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:earn:HAL.NS:release:fy2027_q2@fincal.app
+DTSTAMP:20261219T115333Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Hindustan Aeronautics earnings (HAL.NS)
+DESCRIPTION:Hindustan Aeronautics (HAL) reported Q2 FY27 on 2026-11-12: Qua
+ rterly results published\; stock moved -2.1%.\nTiming: Reported 2026-11-12
+ \nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffi
+ cial link: https://www.nseindia.com/get-quotes/equity?symbol=HAL
+URL:https://www.nseindia.com/get-quotes/equity?symbol=HAL
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_gdp:2026-11-30:india_gdp_2026_11_30@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -31,7 +540,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:split:TECHM.NS:bonus:1_1:2026-11-30@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
@@ -43,8 +552,22 @@ URL:https://www.nseindia.com/get-quotes/equity?symbol=TECHM
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2026-12-01:india_pmi_mfg_2026_12_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20261201T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: 10:30 AM IST\nResul
+ t: India Nov Manufacturing PMI rose to 55.7 — 55.7 (Prev 54.7)\nSource: 
+ S&P Global / HSBC India\nOfficial link: https://www.rbi.org.in/scripts/BS_
+ PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-01@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261201T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -57,7 +580,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-03@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261203T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -84,7 +607,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-08@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261208T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -97,7 +620,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-10@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261210T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -124,7 +647,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-15@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:2
 DTSTART:20261215T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -137,7 +660,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo:appl_containers:ipo_pricing:2026-12-17@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261222
@@ -151,7 +674,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo:carlsberg_india:ipo_pricing:2026-12-17@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261222
@@ -165,7 +688,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo:hotel_polo_towers:ipo_pricing:2026-12-17@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261222
@@ -179,7 +702,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-17@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261217T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -193,7 +716,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo:ujin_pharma:ipo_pricing:2026-12-17@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261222
@@ -207,7 +730,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ipo:anjali_labtech:ipo_pricing:2026-12-18@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261223
@@ -220,8 +743,23 @@ URL:https://www.nseindia.com/market-data/all-upcoming-issues-ipo
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_mpc_minutes:2026-12-18:india_mpc_minutes_2026_12_18@fincal.ap
+ p
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20261218T113000Z
+SUMMARY:RBI MPC meeting minutes
+DESCRIPTION:Detailed voting rationale and inflation-growth assessments from
+  each RBI MPC member.\nTiming: 5:00 PM IST\nResult: Dec MPC Minutes publis
+ hed · 5–1 hawkish tilt — 6.00% repo (Prev 5.50% repo)\nSource: Reserv
+ e Bank of India\nOfficial link: https://www.rbi.org.in/scripts/BS_PressRel
+ easeDisplay.aspx?prid=64220
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-22@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261222T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -234,7 +772,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:split:BOSCHLTD.NS:trade:5_1:2026-12-23@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -249,7 +787,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-24@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261224T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -275,7 +813,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-29@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261229T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Dec 2026) (NIFTY)
@@ -288,7 +826,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-31@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20261231T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Dec 2026)
@@ -301,8 +839,34 @@ URL:https://www.bseindia.com/markets/Derivatives/DeriReports/DeriEquity.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_gst:2027-01-01:india_gst_2027_01_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270101T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-01-01:india_pmi_mfg_2027_01_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270101T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-05@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270105T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -327,7 +891,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-07@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270107T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -353,7 +917,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-12@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270112T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -366,7 +930,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:INFY.NS:release:2027_q1@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -379,8 +943,21 @@ URL:https://www.nseindia.com/get-quotes/equity?symbol=INFY
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-01-14:india_wpi_2027_01_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270114T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-14@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270114T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -394,7 +971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ULTRACEMCO.NS:release:2027_q1@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -408,7 +985,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-19@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270119T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -421,7 +998,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-21@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270121T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -435,7 +1012,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:COFORGE.NS:release:2027_q1@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -449,7 +1026,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-25@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270125T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Jan 2027) (NIFTY)
@@ -462,7 +1039,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-28@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270128T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Jan 2027)
@@ -487,6 +1064,32 @@ URL:https://www.mospi.gov.in/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_gst:2027-02-01:india_gst_2027_02_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270201T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-02-01:india_pmi_mfg_2027_02_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270201T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_budget:2027-02-01:india_budget_2027_02_01@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -500,7 +1103,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-02@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270202T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -513,21 +1116,21 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:BOSCHLTD.NS:release:2027_q1@fincal.app
-DTSTAMP:20261219T104944Z
-SEQUENCE:1
+DTSTAMP:20261219T115333Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Bosch India earnings (BOSCHLTD.NS)
 DESCRIPTION:Bosch India (BOSCHLTD) board meets on 3 Feb 2027 to consider an
- d approve financial results.\nTiming: Board meeting on 3 Feb 2027\nSource:
-  NSE India Filings\nOfficial link: https://www.nseindia.com/get-quotes/equ
- ity?symbol=BOSCHLTD
+ d approve financial results.\nTiming: Board meeting on 3 Feb 2027\nTrack r
+ ecord: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial link
+ : https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
 URL:https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-04@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270204T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -554,7 +1157,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-09@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270209T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -567,7 +1170,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-11@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270211T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -592,8 +1195,21 @@ URL:https://www.mospi.gov.in/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-02-15:india_wpi_2027_02_15@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270215T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-16@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270216T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -606,7 +1222,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-18@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270218T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -619,8 +1235,22 @@ URL:https://www.bseindia.com/markets/Derivatives/DeriReports/DeriEquity.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_mpc_minutes:2027-02-19:india_mpc_minutes_2027_02_19@fincal.ap
+ p
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270219T113000Z
+SUMMARY:RBI MPC meeting minutes
+DESCRIPTION:Detailed voting rationale and inflation-growth assessments from
+  each RBI MPC member.\nTiming: 5:00 PM IST\nSource: Reserve Bank of India\
+ nOfficial link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx
+ ?prid=64220
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-23@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270223T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Feb 2027) (NIFTY)
@@ -633,7 +1263,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-25@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270225T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Feb 2027)
@@ -670,8 +1300,34 @@ URL:https://www.mospi.gov.in/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_gst:2027-03-01:india_gst_2027_03_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270301T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-03-01:india_pmi_mfg_2027_03_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270301T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-02@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270302T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -684,7 +1340,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-04@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270304T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -698,7 +1354,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-09@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270309T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -711,7 +1367,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-11@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270311T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -736,8 +1392,21 @@ URL:https://www.mospi.gov.in/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-03-15:india_wpi_2027_03_15@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270315T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-16@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270316T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -750,7 +1419,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-18@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270318T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -764,7 +1433,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-22@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270322T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -777,7 +1446,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-25@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270325T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Mar 2027)
@@ -791,7 +1460,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-30@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270330T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Mar 2027) (NIFTY)
@@ -803,8 +1472,34 @@ URL:https://www.nseindia.com/market-data/equity-derivatives-watch
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_gst:2027-04-01:india_gst_2027_04_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270401T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-04-01:india_pmi_mfg_2027_04_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270401T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-01@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270401T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -818,7 +1513,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-04-06@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270406T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -831,7 +1526,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-08@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270408T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -857,7 +1552,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-04-13@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270413T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -870,7 +1565,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-13@fincal.app
-DTSTAMP:20261219T104944Z
+DTSTAMP:20261219T115333Z
 SEQUENCE:1
 DTSTART:20270413T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -883,6 +1578,45 @@ URL:https://www.bseindia.com/markets/Derivatives/DeriReports/DeriEquity.asp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-04-16:india_wpi_2027_04_16@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270416T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-05-01:india_gst_2027_05_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270501T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-05-03:india_pmi_mfg_2027_05_03@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270503T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_cpi:2027-05-12:india_cpi_2027_05_12@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -892,6 +1626,45 @@ DESCRIPTION:MoSPI measures year-on-year retail consumer inflation across In
  dia.\nTiming: Expected 4:00 PM IST (12th of month rule)\nSource: MoSPI (In
  dia)\nOfficial link: https://www.mospi.gov.in/
 URL:https://www.mospi.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_wpi:2027-05-14:india_wpi_2027_05_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270514T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-06-01:india_gst_2027_06_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270601T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-06-01:india_pmi_mfg_2027_06_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270601T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -907,6 +1680,45 @@ URL:https://www.mospi.gov.in/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-06-14:india_wpi_2027_06_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270614T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-07-01:india_gst_2027_07_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270701T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-07-01:india_pmi_mfg_2027_07_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270701T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_cpi:2027-07-12:india_cpi_2027_07_12@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -916,6 +1728,45 @@ DESCRIPTION:MoSPI measures year-on-year retail consumer inflation across In
  dia.\nTiming: Expected 4:00 PM IST (12th of month rule)\nSource: MoSPI (In
  dia)\nOfficial link: https://www.mospi.gov.in/
 URL:https://www.mospi.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_wpi:2027-07-14:india_wpi_2027_07_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270714T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-08-01:india_gst_2027_08_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270801T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-08-02:india_pmi_mfg_2027_08_02@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270802T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -931,6 +1782,45 @@ URL:https://www.mospi.gov.in/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-08-16:india_wpi_2027_08_16@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270816T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-09-01:india_gst_2027_09_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270901T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-09-01:india_pmi_mfg_2027_09_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270901T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_cpi:2027-09-13:india_cpi_2027_09_13@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -940,6 +1830,45 @@ DESCRIPTION:MoSPI measures year-on-year retail consumer inflation across In
  dia.\nTiming: Expected 4:00 PM IST (12th of month rule)\nSource: MoSPI (In
  dia)\nOfficial link: https://www.mospi.gov.in/
 URL:https://www.mospi.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_wpi:2027-09-14:india_wpi_2027_09_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20270914T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-10-01:india_gst_2027_10_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271001T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-10-01:india_pmi_mfg_2027_10_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271001T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -955,6 +1884,45 @@ URL:https://www.mospi.gov.in/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-10-14:india_wpi_2027_10_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271014T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-11-01:india_gst_2027_11_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271101T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-11-01:india_pmi_mfg_2027_11_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271101T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_cpi:2027-11-12:india_cpi_2027_11_12@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -964,6 +1932,45 @@ DESCRIPTION:MoSPI measures year-on-year retail consumer inflation across In
  dia.\nTiming: Expected 4:00 PM IST (12th of month rule)\nSource: MoSPI (In
  dia)\nOfficial link: https://www.mospi.gov.in/
 URL:https://www.mospi.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_wpi:2027-11-15:india_wpi_2027_11_15@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271115T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2027-12-01:india_gst_2027_12_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271201T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2027-12-01:india_pmi_mfg_2027_12_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271201T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
@@ -979,6 +1986,45 @@ URL:https://www.mospi.gov.in/
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+UID:eco:india_wpi:2027-12-14:india_wpi_2027_12_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20271214T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_gst:2028-01-01:india_gst_2028_01_01@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20280101T063000Z
+SUMMARY:India GST collections
+DESCRIPTION:Monthly national indirect tax collection gauge reflecting domes
+ tic consumption and compliance momentum.\nTiming: Expected 12:00 PM IST (1
+ 2th of month rule)\nSource: Ministry of Finance (India)\nOfficial link: ht
+ tps://www.pib.gov.in/
+URL:https://www.pib.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_pmi_mfg:2028-01-03:india_pmi_mfg_2028_01_03@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20280103T050000Z
+SUMMARY:India Manufacturing PMI
+DESCRIPTION:Monthly factory activity survey covering orders\, output\, hiri
+ ng\, and input prices (above 50 = expansion).\nTiming: Expected 10:30 AM I
+ ST (12th of month rule)\nSource: S&P Global / HSBC India\nOfficial link: h
+ ttps://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+URL:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 UID:eco:india_cpi:2028-01-12:india_cpi_2028_01_12@fincal.app
 DTSTAMP:20261218T060000Z
 SEQUENCE:1
@@ -988,6 +2034,19 @@ DESCRIPTION:MoSPI measures year-on-year retail consumer inflation across In
  dia.\nTiming: Expected 4:00 PM IST (12th of month rule)\nSource: MoSPI (In
  dia)\nOfficial link: https://www.mospi.gov.in/
 URL:https://www.mospi.gov.in/
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:eco:india_wpi:2028-01-14:india_wpi_2028_01_14@fincal.app
+DTSTAMP:20261218T060000Z
+SEQUENCE:1
+DTSTART:20280114T063000Z
+SUMMARY:India wholesale inflation (WPI)
+DESCRIPTION:Tracks factory-gate and wholesale commodity price pressures acr
+ oss primary articles\, fuel\, and manufactured goods.\nTiming: Expected 12
+ :00 PM IST (12th of month rule)\nSource: Ministry of Commerce & Industry (
+ India)\nOfficial link: https://eaindustry.nic.in/
+URL:https://eaindustry.nic.in/
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR
