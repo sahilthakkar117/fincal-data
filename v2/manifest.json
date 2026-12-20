@@ -1,16 +1,16 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1797764241702,
+    "generatedAtEpochMs": 1797799209148,
     "keyId": "fincal-snapshot-p256-v1",
     "payloadSha256": "f40e1638397d70e7176c39cb364b0f22b847b6e06d4e4a6139d867b56b38da8e",
-    "payloadSignatureBase64": "MEQCIA7latJk9Q2tGIN1Zb2ZO7jSLdQNU7nS6hzhkXb/zCKiAiA5WE5+W1ex052D2754XIIDRakoIr2ieigHNf8ECIR5eQ==",
+    "payloadSignatureBase64": "MEQCIAHD59AcqiLyMMIerkZNQwvUajN7yo/0rHXBoCGp6oT4AiBSNO6qJAeGxmwTeZ719BDzj9hEBQTKrrC1fbKBqgg8eA==",
     "payloadFileName": "snapshot-f40e1638397d70e7176c39cb364b0f22b847b6e06d4e4a6139d867b56b38da8e.json",
     "eventCount": 1215,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 88,
-    "checkedAtEpochMs": 1797764241702,
+    "publicationSequence": 89,
+    "checkedAtEpochMs": 1797799209148,
     "contentChangedAtEpochMs": 1797764241702,
     "payloadBytes": 1810939,
     "semanticSha256": "813a9689d0c60c5b60aa38f6e703671b3730904ad979b7becf28a251c84bacf6",
@@ -18,7 +18,7 @@
         "prn_earnings": "OK (20)",
         "nse_corporate": "OK (13 filings, 5 IPOs, 2 INR divs)",
         "fed_fomc": "OK (3)",
-        "earnings_history": "OK (54 tracked [IN=39]; 5 live, 49 cached)",
+        "earnings_history": "OK (53 tracked [IN=39]; 5 live, 48 cached)",
         "iposcoop_calendar": "OK (0)",
         "reviewed_issuer_dates": "REVIEWED 2026-12-03 (1)",
         "prn_conf_calls": "OK (20)",
@@ -39,7 +39,7 @@
         "eia_outcomes": "OK (oil=7, gas=1)",
         "nasdaq_splits_calendar": "FALLBACK_STOCKANALYSIS (23)",
         "rbi_rss": "OK (10 items, 0 MPC)",
-        "nasdaq_dividend_calendar": "ERROR (0/46 days, 194 records)",
+        "nasdaq_dividend_calendar": "ERROR (0/6 days, 194 records)",
         "retained_events": "CACHED (29)",
         "nse_holidays": "OK (16)",
         "india_directory": "OK (120)",
@@ -49,7 +49,7 @@
         "nasdaq_ca_105": "OK (22)",
         "energy_desk": "OK (650)",
         "ice_calendar_sha256": "eaad9d5a7da8b089722ddaba7ed5b9795474aa042128a6498b28c44afc0f411d",
-        "wire_archive_sha256": "39393c7fe8e82a9e239ff29f8def214e395fa2464c200663d3d9e929a72c4141"
+        "wire_archive_sha256": "c2153b614ff78f4dc819cb488001640f5be8acb23fb9610d7258c882d5dcdc72"
     },
-    "manifestSignatureBase64": "MEUCIQD7okPd/+SxfqKeaVOCY7ZUTBYVdrWv4Z2FJC5i1Wpu7AIgMOabOyUeahKf3r6cCd/4UHIHI/FPUc+t3H+0prmGiOU="
+    "manifestSignatureBase64": "MEUCIQC16gQZLQ4u0WtVYWAp+pW6UDrLYMPd0lUD6GyiKoluMwIgHXmQSO4lo1QlVOmeWxyVMN4irVOhk3indoGwfXdvBmg="
 }
