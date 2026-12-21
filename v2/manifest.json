@@ -1,25 +1,25 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1797884624184,
+    "generatedAtEpochMs": 1797890199104,
     "keyId": "fincal-snapshot-p256-v1",
-    "payloadSha256": "df7527264707382e2833b072e6b0abb25019b8a0eba4d7e1cc6c030600da20c2",
-    "payloadSignatureBase64": "MEUCIQCVWdOeW055DPQ8BemC9pc9G6SZnhPxOmvIRBoqPdh40wIgJ8vzEzvLmmdRCLrnXIfTTQhqnVXtrm/QDLv5DHnyvts=",
-    "payloadFileName": "snapshot-df7527264707382e2833b072e6b0abb25019b8a0eba4d7e1cc6c030600da20c2.json",
-    "eventCount": 1211,
+    "payloadSha256": "26047160377ef2587e1946f069dd96b0300d7c223b9fb0d6249d76d6cc7f4742",
+    "payloadSignatureBase64": "MEQCIHIu7wCBQ6Ld0fwJYYY9tltuC9PRnNzU+YzNh+rhersUAiAibqtHhvkEl67pRMMLwedJZjxa33BD/3ogK8efblFM1Q==",
+    "payloadFileName": "snapshot-26047160377ef2587e1946f069dd96b0300d7c223b9fb0d6249d76d6cc7f4742.json",
+    "eventCount": 1213,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 92,
-    "checkedAtEpochMs": 1797884624184,
-    "contentChangedAtEpochMs": 1797884624184,
-    "payloadBytes": 1806464,
-    "semanticSha256": "47927bedcd00cb075c00303f11c3edfdf9219b502f3ccb769326daf2afc94090",
+    "publicationSequence": 93,
+    "checkedAtEpochMs": 1797890199104,
+    "contentChangedAtEpochMs": 1797890199104,
+    "payloadBytes": 1809035,
+    "semanticSha256": "33f78be54c53a07f993ec9e217891f8cd5b858e14e8b2f437ae4bde1b3164136",
     "perSourceHealth": {
         "prn_earnings": "OK (20)",
         "nse_corporate": "OK (22 filings, 4 IPOs, 2 INR divs)",
         "fed_fomc": "OK (3)",
-        "earnings_history": "OK (53 tracked [IN=39]; 4 live, 49 cached)",
-        "iposcoop_calendar": "OK (0)",
+        "earnings_history": "OK (53 tracked [IN=39]; 6 live, 47 cached)",
+        "iposcoop_calendar": "ERROR (timeout)",
         "reviewed_issuer_dates": "REVIEWED 2026-12-03 (1)",
         "prn_conf_calls": "OK (20)",
         "nasdaq_ipo_calendar": "FALLBACK_STOCKANALYSIS (0)",
@@ -49,7 +49,7 @@
         "nasdaq_ca_105": "OK (10)",
         "energy_desk": "OK (650)",
         "ice_calendar_sha256": "eaad9d5a7da8b089722ddaba7ed5b9795474aa042128a6498b28c44afc0f411d",
-        "wire_archive_sha256": "0253c92f07d9e2a3703d8cfd5558f96f9a9bee787f494a3b802291a8aeefe640"
+        "wire_archive_sha256": "5fbfc13d451bfabfab216a8406f148d4b1d5d46b3ac510d263fea72eab3b96c3"
     },
-    "manifestSignatureBase64": "MEQCICEGq8ZY3AS2GZcOsPkABTowICMiAt9okXwY6T47VKznAiAmnWrxj3gOclVzG2ObNmO9LDknn9aE6L9FxYuGdw09lQ=="
+    "manifestSignatureBase64": "MEUCIQCA3O1VIQpY/FbrYMiy3IFqd/pjmHkPLszkJsDSINZRaQIgJ2sD4WcrPYBGD4fIru2fGLY4y156PrQMzW9AdwkzE2I="
 }
