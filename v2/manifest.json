@@ -1,16 +1,16 @@
 {
     "snapshotVersion": 2,
-    "generatedAtEpochMs": 1798141520225,
+    "generatedAtEpochMs": 1798163485408,
     "keyId": "fincal-snapshot-p256-v1",
     "payloadSha256": "30e24518b076d65dc987c1a9daa329f22ad012069ab45afe194fb6f348367516",
-    "payloadSignatureBase64": "MEYCIQDZfenB7LTl+tC3qXbHr65NtlyMrlP4BIA0sQZuPSZMmQIhAPW2FkjoYd0jUnmWHjJKq+4kr5d1Un0tOiJ8Fq44bq1B",
+    "payloadSignatureBase64": "MEQCIB9TrqeL7e+ECfLpWoOICTvTbXLRV0u8cfzcGTI1RMZUAiAxItBulXCZN2lA1Y/SEZ/EIAV+QJ0e9PssejxIAiUcZw==",
     "payloadFileName": "snapshot-30e24518b076d65dc987c1a9daa329f22ad012069ab45afe194fb6f348367516.json",
     "eventCount": 1208,
     "issuerCount": 24,
     "minSupportedAppVersionCode": 1,
     "forceFallbackToLiveOnly": false,
-    "publicationSequence": 106,
-    "checkedAtEpochMs": 1798141520225,
+    "publicationSequence": 107,
+    "checkedAtEpochMs": 1798163485408,
     "contentChangedAtEpochMs": 1798141520225,
     "payloadBytes": 1808952,
     "semanticSha256": "1646dfbc69f05b821d96dd4210e10b52d775c1f2735f5861152883fa5af7e802",
@@ -49,7 +49,7 @@
         "nasdaq_ca_105": "OK (29)",
         "energy_desk": "OK (650)",
         "ice_calendar_sha256": "4d35cef819744268559047c203472761bcea4653e4ee70a293dc7761cc9bc5ca",
-        "wire_archive_sha256": "2711c7ccfc6306292a31d97602be7406835e6e5958ce326b27d3168973e72ce3"
+        "wire_archive_sha256": "8c42823a99543e1d4c6cb4cd127af5257ef5b0b3868b3a8b31590041a61aa265"
     },
-    "manifestSignatureBase64": "MEQCIDDY2f5ou55F3QJbHQTyHmTpl2PgcYgGREaP0h8U1vFzAiAp02Bghk5CGiaP1+YbnQ2HU1R8bDtazu+enzC9WLllSg=="
+    "manifestSignatureBase64": "MEYCIQDsWnuZWxo2H1m5qcPFYhMV59G6RUDmlOXJgSE0uyeR0gIhAKISyN+I4jBt4lh8PTnmnQfDo0vfcb8m0kKNN88GfMFp"
 }
