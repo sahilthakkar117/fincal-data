@@ -5,383 +5,384 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:FinCal India Markets
 BEGIN:VEVENT
 UID:earn:COFORGE.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Coforge earnings (COFORGE.NS)
 DESCRIPTION:Coforge (COFORGE) reported Q2 FY27 on 2026-10-23: Quarterly res
- ults published\; stock moved +4.9%.\nTiming: Reported 2026-10-23\nTrack re
- cord: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link:
-  https://www.nseindia.com/get-quotes/equity?symbol=COFORGE
+ ults published · stock moved +4.9%.\nTiming: Reported 2026-10-23\nTrack r
+ ecord: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link
+ : https://www.nseindia.com/get-quotes/equity?symbol=COFORGE
 URL:https://www.nseindia.com/get-quotes/equity?symbol=COFORGE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:DRREDDY.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Dr. Reddy's Laboratories earnings (DRREDDY.NS)
 DESCRIPTION:Dr. Reddy's Laboratories (DRREDDY) reported Q2 FY27 on 2026-10-
- 23: Quarterly results published\; stock moved +6.6%.\nTiming: Reported 202
- 6-10-23\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filing
- s\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=DRREDD
- Y
+ 23: Quarterly results published · stock moved +6.6%.\nTiming: Reported 20
+ 26-10-23\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filin
+ gs\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=DRRED
+ DY
 URL:https://www.nseindia.com/get-quotes/equity?symbol=DRREDDY
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:INDUSINDBK.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:IndusInd Bank earnings (INDUSINDBK.NS)
 DESCRIPTION:IndusInd Bank (INDUSINDBK) reported Q2 FY27 on 2026-10-23: Quar
- terly results published\; stock moved +1.1%.\nTiming: Reported 2026-10-23\
- nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffic
- ial link: https://www.nseindia.com/get-quotes/equity?symbol=INDUSINDBK
+ terly results published · stock moved +1.1%.\nTiming: Reported 2026-10-23
+ \nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffi
+ cial link: https://www.nseindia.com/get-quotes/equity?symbol=INDUSINDBK
 URL:https://www.nseindia.com/get-quotes/equity?symbol=INDUSINDBK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:INFY.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Infosys (NSE) earnings (INFY.NS)
 DESCRIPTION:Infosys (NSE) (INFY) reported Q2 FY27 on 2026-10-23: Quarterly 
- results published\; stock moved +1.1%.\nTiming: Reported 2026-10-23\nTrack
-  record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial li
- nk: https://www.nseindia.com/get-quotes/equity?symbol=INFY
+ results published · stock moved +1.1%.\nTiming: Reported 2026-10-23\nTrac
+ k record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial l
+ ink: https://www.nseindia.com/get-quotes/equity?symbol=INFY
 URL:https://www.nseindia.com/get-quotes/equity?symbol=INFY
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:KOTAKBANK.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Kotak Mahindra Bank earnings (KOTAKBANK.NS)
 DESCRIPTION:Kotak Mahindra Bank (KOTAKBANK) reported Q2 FY27 on 2026-10-24:
-  Quarterly results published\; stock moved +2.4%.\nTiming: Reported 2026-1
- 0-24\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\n
- Official link: https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBANK
+  Quarterly results published · stock moved +2.4%.\nTiming: Reported 2026-
+ 10-24\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\
+ nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBAN
+ K
 URL:https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBANK
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:MANKIND.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Mankind Pharma earnings (MANKIND.NS)
 DESCRIPTION:Mankind Pharma (MANKIND) reported Q2 FY27 on 2026-10-26: Quarte
- rly results published\; stock moved +8.2%.\nTiming: Reported 2026-10-26\nT
- rack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficia
- l link: https://www.nseindia.com/get-quotes/equity?symbol=MANKIND
+ rly results published · stock moved +8.2%.\nTiming: Reported 2026-10-26\n
+ Track record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOffici
+ al link: https://www.nseindia.com/get-quotes/equity?symbol=MANKIND
 URL:https://www.nseindia.com/get-quotes/equity?symbol=MANKIND
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:CIPLA.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Cipla earnings (CIPLA.NS)
 DESCRIPTION:Cipla (CIPLA) reported Q2 FY27 on 2026-10-27: Quarterly results
-  published\; stock moved +1.2%.\nTiming: Reported 2026-10-27\nTrack record
- : Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
- ps://www.nseindia.com/get-quotes/equity?symbol=CIPLA
+  published · stock moved +1.2%.\nTiming: Reported 2026-10-27\nTrack recor
+ d: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: ht
+ tps://www.nseindia.com/get-quotes/equity?symbol=CIPLA
 URL:https://www.nseindia.com/get-quotes/equity?symbol=CIPLA
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:LT.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Larsen & Toubro earnings (LT.NS)
 DESCRIPTION:Larsen & Toubro (LT) reported Q2 FY27 on 2026-10-27: Quarterly 
- results published\; stock moved +3.7%.\nTiming: Reported 2026-10-27\nTrack
-  record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial li
- nk: https://www.nseindia.com/get-quotes/equity?symbol=LT
+ results published · stock moved +3.7%.\nTiming: Reported 2026-10-27\nTrac
+ k record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial l
+ ink: https://www.nseindia.com/get-quotes/equity?symbol=LT
 URL:https://www.nseindia.com/get-quotes/equity?symbol=LT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:MARUTI.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Maruti Suzuki India earnings (MARUTI.NS)
 DESCRIPTION:Maruti Suzuki India (MARUTI) reported Q2 FY27 on 2026-10-27: Qu
- arterly results published\; stock moved +1.1%.\nTiming: Reported 2026-10-2
- 7\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOff
- icial link: https://www.nseindia.com/get-quotes/equity?symbol=MARUTI
+ arterly results published · stock moved +1.1%.\nTiming: Reported 2026-10-
+ 27\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOf
+ ficial link: https://www.nseindia.com/get-quotes/equity?symbol=MARUTI
 URL:https://www.nseindia.com/get-quotes/equity?symbol=MARUTI
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HINDUNILVR.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Hindustan Unilever earnings (HINDUNILVR.NS)
 DESCRIPTION:Hindustan Unilever (HINDUNILVR) reported Q2 FY27 on 2026-10-28:
-  Quarterly results published\; stock moved +2.3%.\nTiming: Reported 2026-1
- 0-28\nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\n
- Official link: https://www.nseindia.com/get-quotes/equity?symbol=HINDUNILV
- R
+  Quarterly results published · stock moved +2.3%.\nTiming: Reported 2026-
+ 10-28\nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\
+ nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=HINDUNIL
+ VR
 URL:https://www.nseindia.com/get-quotes/equity?symbol=HINDUNILVR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ASIANPAINT.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Asian Paints earnings (ASIANPAINT.NS)
 DESCRIPTION:Asian Paints (ASIANPAINT) reported Q2 FY27 on 2026-10-29: Quart
- erly results published\; stock moved +0.8%.\nTiming: Reported 2026-10-29\n
- Track record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOffici
- al link: https://www.nseindia.com/get-quotes/equity?symbol=ASIANPAINT
+ erly results published · stock moved +0.8%.\nTiming: Reported 2026-10-29\
+ nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=ASIANPAINT
 URL:https://www.nseindia.com/get-quotes/equity?symbol=ASIANPAINT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:COALINDIA.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Coal India earnings (COALINDIA.NS)
 DESCRIPTION:Coal India (COALINDIA) reported Q2 FY27 on 2026-10-29: Quarterl
- y results published\; stock moved -1.0%.\nTiming: Reported 2026-10-29\nTra
- ck record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial 
- link: https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA
+ y results published · stock moved -1.0%.\nTiming: Reported 2026-10-29\nTr
+ ack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial
+  link: https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA
 URL:https://www.nseindia.com/get-quotes/equity?symbol=COALINDIA
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:TRENT.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:Trent earnings (TRENT.NS)
 DESCRIPTION:Trent (TRENT) reported Q2 FY27 on 2026-10-29: Quarterly results
-  published\; stock moved +5.4%.\nTiming: Reported 2026-10-29\nTrack record
- : Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
- ps://www.nseindia.com/get-quotes/equity?symbol=TRENT
+  published · stock moved +5.4%.\nTiming: Reported 2026-10-29\nTrack recor
+ d: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: ht
+ tps://www.nseindia.com/get-quotes/equity?symbol=TRENT
 URL:https://www.nseindia.com/get-quotes/equity?symbol=TRENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:RELIANCE.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Reliance Industries earnings (RELIANCE.NS)
 DESCRIPTION:Reliance Industries (RELIANCE) reported Q2 FY27 on 2026-10-30: 
- Quarterly results published\; stock moved +11.6%.\nTiming: Reported 2026-1
- 0-30\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\n
- Official link: https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE
+ Quarterly results published · stock moved +11.6%.\nTiming: Reported 2026-
+ 10-30\nTrack record: Rose 2 of last 4 earnings\nSource: NSE India Filings\
+ nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE
 URL:https://www.nseindia.com/get-quotes/equity?symbol=RELIANCE
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:SUNPHARMA.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Sun Pharmaceutical earnings (SUNPHARMA.NS)
 DESCRIPTION:Sun Pharmaceutical (SUNPHARMA) reported Q2 FY27 on 2026-10-30: 
- Quarterly results published\; stock moved -0.4%.\nTiming: Reported 2026-10
- -30\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nO
- fficial link: https://www.nseindia.com/get-quotes/equity?symbol=SUNPHARMA
+ Quarterly results published · stock moved -0.4%.\nTiming: Reported 2026-1
+ 0-30\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\n
+ Official link: https://www.nseindia.com/get-quotes/equity?symbol=SUNPHARMA
 URL:https://www.nseindia.com/get-quotes/equity?symbol=SUNPHARMA
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:NTPC.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:NTPC earnings (NTPC.NS)
 DESCRIPTION:NTPC (NTPC) reported Q2 FY27 on 2026-10-31: Quarterly results p
- ublished\; stock moved +2.1%.\nTiming: Reported 2026-10-31\nTrack record: 
- Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https
- ://www.nseindia.com/get-quotes/equity?symbol=NTPC
+ ublished · stock moved +2.1%.\nTiming: Reported 2026-10-31\nTrack record:
+  Rose 3 of last 4 earnings\nSource: NSE India Filings\nOfficial link: http
+ s://www.nseindia.com/get-quotes/equity?symbol=NTPC
 URL:https://www.nseindia.com/get-quotes/equity?symbol=NTPC
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:POWERGRID.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Power Grid Corp of India earnings (POWERGRID.NS)
 DESCRIPTION:Power Grid Corp of India (POWERGRID) reported Q2 FY27 on 2026-1
- 1-01: Quarterly results published\; stock moved -3.0%.\nTiming: Reported 2
- 026-11-01\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Fili
- ngs\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=POWE
- RGRID
+ 1-01: Quarterly results published · stock moved -3.0%.\nTiming: Reported 
+ 2026-11-01\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Fil
+ ings\nOfficial link: https://www.nseindia.com/get-quotes/equity?symbol=POW
+ ERGRID
 URL:https://www.nseindia.com/get-quotes/equity?symbol=POWERGRID
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ITC.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:ITC earnings (ITC.NS)
 DESCRIPTION:ITC (ITC) reported Q2 FY27 on 2026-11-02: Quarterly results pub
- lished\; stock moved +2.8%.\nTiming: Reported 2026-11-02\nTrack record: Ro
- se 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https:/
- /www.nseindia.com/get-quotes/equity?symbol=ITC
+ lished · stock moved +2.8%.\nTiming: Reported 2026-11-02\nTrack record: R
+ ose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: https:
+ //www.nseindia.com/get-quotes/equity?symbol=ITC
 URL:https://www.nseindia.com/get-quotes/equity?symbol=ITC
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:SBIN.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:State Bank of India earnings (SBIN.NS)
 DESCRIPTION:State Bank of India (SBIN) reported Q2 FY27 on 2026-11-03: Quar
- terly results published\; stock moved -1.7%.\nTiming: Reported 2026-11-03\
- nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffic
- ial link: https://www.nseindia.com/get-quotes/equity?symbol=SBIN
+ terly results published · stock moved -1.7%.\nTiming: Reported 2026-11-03
+ \nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffi
+ cial link: https://www.nseindia.com/get-quotes/equity?symbol=SBIN
 URL:https://www.nseindia.com/get-quotes/equity?symbol=SBIN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:DABUR.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Dabur India earnings (DABUR.NS)
 DESCRIPTION:Dabur India (DABUR) reported Q2 FY27 on 2026-11-04: Quarterly r
- esults published\; stock moved -2.5%.\nTiming: Reported 2026-11-04\nTrack 
- record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial lin
- k: https://www.nseindia.com/get-quotes/equity?symbol=DABUR
+ esults published · stock moved -2.5%.\nTiming: Reported 2026-11-04\nTrack
+  record: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial li
+ nk: https://www.nseindia.com/get-quotes/equity?symbol=DABUR
 URL:https://www.nseindia.com/get-quotes/equity?symbol=DABUR
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:BHARTIARTL.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Bharti Airtel earnings (BHARTIARTL.NS)
 DESCRIPTION:Bharti Airtel (BHARTIARTL) reported Q2 FY27 on 2026-11-05: Quar
- terly results published\; stock moved +2.5%.\nTiming: Reported 2026-11-05\
- nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffic
- ial link: https://www.nseindia.com/get-quotes/equity?symbol=BHARTIARTL
+ terly results published · stock moved +2.5%.\nTiming: Reported 2026-11-05
+ \nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffi
+ cial link: https://www.nseindia.com/get-quotes/equity?symbol=BHARTIARTL
 URL:https://www.nseindia.com/get-quotes/equity?symbol=BHARTIARTL
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:%c2f934e0079cc95001b61451b3e1196724844d5f41ae5164274ac67cd9382fad@finca
  l.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Mahindra & Mahindra earnings (M&M.NS)
 DESCRIPTION:Mahindra & Mahindra (M&M) reported Q2 FY27 on 2026-11-05: Quart
- erly results published\; stock moved +5.1%.\nTiming: Reported 2026-11-05\n
- Track record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffici
- al link: https://www.nseindia.com/get-quotes/equity?symbol=M&M
+ erly results published · stock moved +5.1%.\nTiming: Reported 2026-11-05\
+ nTrack record: Rose 3 of last 4 earnings\nSource: NSE India Filings\nOffic
+ ial link: https://www.nseindia.com/get-quotes/equity?symbol=M&M
 URL:https://www.nseindia.com/get-quotes/equity?symbol=M&M
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ONGC.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Oil & Natural Gas earnings (ONGC.NS)
 DESCRIPTION:Oil & Natural Gas (ONGC) reported Q2 FY27 on 2026-11-05: Quarte
- rly results published\; stock moved +0.8%.\nTiming: Reported 2026-11-05\nT
- rack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficia
- l link: https://www.nseindia.com/get-quotes/equity?symbol=ONGC
+ rly results published · stock moved +0.8%.\nTiming: Reported 2026-11-05\n
+ Track record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffici
+ al link: https://www.nseindia.com/get-quotes/equity?symbol=ONGC
 URL:https://www.nseindia.com/get-quotes/equity?symbol=ONGC
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:TITAN.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Titan earnings (TITAN.NS)
 DESCRIPTION:Titan (TITAN) reported Q2 FY27 on 2026-11-05: Quarterly results
-  published\; stock moved +3.4%.\nTiming: Reported 2026-11-05\nTrack record
- : Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: htt
- ps://www.nseindia.com/get-quotes/equity?symbol=TITAN
+  published · stock moved +3.4%.\nTiming: Reported 2026-11-05\nTrack recor
+ d: Rose 2 of last 4 earnings\nSource: NSE India Filings\nOfficial link: ht
+ tps://www.nseindia.com/get-quotes/equity?symbol=TITAN
 URL:https://www.nseindia.com/get-quotes/equity?symbol=TITAN
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:BOSCHLTD.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Bosch India earnings (BOSCHLTD.NS)
 DESCRIPTION:Bosch India (BOSCHLTD) reported Q2 FY27 on 2026-11-06: Quarterl
- y results published\; stock moved -2.3%.\nTiming: Reported 2026-11-06\nTra
- ck record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial 
- link: https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
+ y results published · stock moved -2.3%.\nTiming: Reported 2026-11-06\nTr
+ ack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOfficial
+  link: https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
 URL:https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HINDALCO.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Hindalco Industries earnings (HINDALCO.NS)
 DESCRIPTION:Hindalco Industries (HINDALCO) reported Q2 FY27 on 2026-11-06: 
- Quarterly results published\; stock moved +0.2%.\nTiming: Reported 2026-11
- -06\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nO
- fficial link: https://www.nseindia.com/get-quotes/equity?symbol=HINDALCO
+ Quarterly results published · stock moved +0.2%.\nTiming: Reported 2026-1
+ 1-06\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\n
+ Official link: https://www.nseindia.com/get-quotes/equity?symbol=HINDALCO
 URL:https://www.nseindia.com/get-quotes/equity?symbol=HINDALCO
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HAL.NS:release:fy2027_q2@fincal.app
-DTSTAMP:20261226T001406Z
-SEQUENCE:1
+DTSTAMP:20261226T114525Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Hindustan Aeronautics earnings (HAL.NS)
 DESCRIPTION:Hindustan Aeronautics (HAL) reported Q2 FY27 on 2026-11-12: Qua
- rterly results published\; stock moved -2.1%.\nTiming: Reported 2026-11-12
- \nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOffi
- cial link: https://www.nseindia.com/get-quotes/equity?symbol=HAL
+ rterly results published · stock moved -2.1%.\nTiming: Reported 2026-11-1
+ 2\nTrack record: Rose 1 of last 4 earnings\nSource: NSE India Filings\nOff
+ icial link: https://www.nseindia.com/get-quotes/equity?symbol=HAL
 URL:https://www.nseindia.com/get-quotes/equity?symbol=HAL
 STATUS:CONFIRMED
 END:VEVENT
@@ -412,7 +413,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:split:TECHM.NS:bonus:1_1:2026-11-30@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
@@ -439,7 +440,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-01@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261201T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -452,7 +453,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-03@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261203T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -480,7 +481,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-08@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261208T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -493,7 +494,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-10@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261210T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -520,7 +521,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-15@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:2
 DTSTART:20261215T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -533,7 +534,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-17@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261217T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -562,7 +563,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-22@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:2
 DTSTART:20261222T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -575,7 +576,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:split:BOSCHLTD.NS:trade:5_1:2026-12-23@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
@@ -590,7 +591,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-24@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:2
 DTSTART:20261224T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -616,7 +617,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2026-12-29@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261229T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Dec 2026) (NIFTY)
@@ -629,7 +630,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2026-12-31@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20261231T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Dec 2026)
@@ -669,7 +670,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-05@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270105T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -694,7 +695,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-07@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270107T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -708,7 +709,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HCLTECH.NS:release:fy2027_q3@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -734,7 +735,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-12@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270112T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -747,7 +748,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:TCS.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
@@ -761,7 +762,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ICICIGI.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -776,7 +777,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:INFY.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
@@ -803,7 +804,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-14@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270114T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -817,7 +818,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:AXISBANK.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -831,7 +832,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HDFCBANK.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -845,7 +846,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ICICIBANK.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
@@ -859,7 +860,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:ULTRACEMCO.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
@@ -873,7 +874,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-19@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270119T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -886,7 +887,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:DRREDDY.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -900,7 +901,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:MANKIND.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -914,7 +915,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-21@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270121T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -928,7 +929,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:CIPLA.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -942,7 +943,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:COFORGE.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
@@ -956,7 +957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:INDUSINDBK.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -970,7 +971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:KOTAKBANK.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
@@ -984,7 +985,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-01-25@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270125T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Jan 2027) (NIFTY)
@@ -997,7 +998,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-01-28@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270128T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Jan 2027)
@@ -1023,7 +1024,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:DABUR.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -1037,7 +1038,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:NESTLEIND.NS:release:fy2027_q3@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
@@ -1090,7 +1091,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:%4bfe5313a8e8c22e5072ba07fba2b2c621c42672933e395fc14d1eafde98900c@finca
  l.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
@@ -1104,7 +1105,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-02@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270202T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1117,7 +1118,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:BOSCHLTD.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:2
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
@@ -1131,7 +1132,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-04@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270204T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1158,7 +1159,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-09@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270209T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1171,7 +1172,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-11@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270211T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1185,7 +1186,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:earn:HINDALCO.NS:release:2027_q1@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -1224,7 +1225,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-16@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270216T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1237,7 +1238,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-18@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270218T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1265,7 +1266,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-02-23@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270223T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Feb 2027) (NIFTY)
@@ -1278,7 +1279,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-02-25@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270225T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Feb 2027)
@@ -1342,7 +1343,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-02@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270302T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1355,7 +1356,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-04@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270304T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1369,7 +1370,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-09@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270309T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1382,7 +1383,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-11@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270311T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1421,7 +1422,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-16@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270316T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1434,7 +1435,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-18@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270318T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1448,7 +1449,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-23@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270323T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1461,7 +1462,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-03-25@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270325T100000Z
 SUMMARY:BSE Monthly Sensex F&O Expiry (Mar 2027)
@@ -1475,7 +1476,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-03-30@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270330T100000Z
 SUMMARY:NSE Monthly F&O Expiry (Mar 2027) (NIFTY)
@@ -1514,7 +1515,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-01@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270401T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1528,7 +1529,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-04-06@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270406T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1541,7 +1542,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-08@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270408T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1567,7 +1568,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-04-13@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270413T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1580,7 +1581,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-13@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270413T100000Z
 SUMMARY:Sensex Weekly Expiry
@@ -1607,7 +1608,7 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:nse_fno_expiry:NIFTY:2027-04-20@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270420T100000Z
 SUMMARY:Nifty 50 Weekly Expiry
@@ -1620,7 +1621,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cme:bse_sensex_expiry:SENSEX:2027-04-22@fincal.app
-DTSTAMP:20261226T001406Z
+DTSTAMP:20261226T114525Z
 SEQUENCE:1
 DTSTART:20270422T100000Z
 SUMMARY:Sensex Weekly Expiry
